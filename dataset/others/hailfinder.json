@@ -1,0 +1,669 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks for forecasting severe weather events",
+  "KNOWLEDGE_AREA": "weather forecast",
+  "short2clear_nodes_dict": {
+    "ScenRelAMCIN": "relationship between the scenario and the morning convective inhibition",
+    "MorningCIN": "level of morning convective inhibition",
+    "AMCINInScen": "morning convective inhibition in the given scenario",
+    "AMDewptCalPl": "atmospheric moisture conditions",
+    "ScenRelAMIns": "relationship between the scenario and the morning atmospheric instability",
+    "LIfr12ZDENSd": "Lifted Index (LI) and density relationship",
+    "AMInsWliScen": "morning atmospheric instability in the given scenario",
+    "AMInstabMt": "morning atmospheric instability",
+    "CombVerMo": "combined vertical motion",
+    "AreaMeso_ALS": "mesoscale area",
+    "CombMoisture": "combined moisture conditions",
+    "AreaMoDryAir": "area of dry air",
+    "OutflowFrMt": "outflow from the mountains",
+    "WndHodograph": "wind hodograph",
+    "MorningBound": "morning boundaries",
+    "Boundaries": "overall boundaries",
+    "CompPlFcst": " Composite Planetary Forecast",
+    "CapChange": "Convective Available Potential Energy (CAPE) Change",
+    "CapInScen": "Convective Available Potential Energy (CAPE) in Scenario",
+    "InsInMt": " Instability in Mountainous Terrain",
+    "CldShadeConv": "Cloud Shade due to Convection",
+    "CombClouds": "Combined Clouds",
+    "CldShadeOth": "Other Cloud Shade",
+    "VISCloudCov": "Visible Cloud Cover",
+    "IRCloudCover": "Infrared Cloud Cover",
+    "SatContMoist": "Saturation Content Moisture",
+    "RaoContMoist": "Rao Content Moisture",
+    "N0_7muVerMo": "0.7 Micrometer Vertical Motion",
+    "SubjVertMo": "Subjective Vertical Motion",
+    "QGVertMotion": " Quasi-Geostrophic Vertical Motion",
+    "LatestCIN": " Latest Convective Available Potential Energy (CAPE) Inhibition",
+    "LLIW": "Lifted Level Index Weighted",
+    "CurPropConv": " Current Propagation of Convection",
+    "Date": "Date of Weather Forecast",
+    "Scenario": "Weather Scenario",
+    "Dewpoints": "Atmospheric Dewpoints",
+    "LoLevMoistAd": " Low-Level Moisture Advection",
+    "InsChange": "Instability Change",
+    "InsSclInScen": "Instability Scale in Scenario",
+    "LowLLapse": "Low-Level Lapse Rate",
+    "MeanRH": "Mean Relative Humidity",
+    "MidLLapse": "Mid-Level Lapse Rate",
+    "MountainFcst": "Mountainous Forecast",
+    "MvmtFeatures": "Movement Features",
+    "ScenRel3_4": "Scenario Relative to 3-4",
+    "PlainsFcst": "Plains Forecast",
+    "N34StarFcst": "North 34-Star Forecast",
+    "ScnRelPlFcst": "Scenario Relative Planetary Forecast",
+    "R5Fcst": "Region 5 Forecast",
+    "RHRatio": "Relative Humidity Ratio",
+    "SfcWndShfDis": "Surface Wind Shift Distance",
+    "SynForcng": "Synoptic Forcing",
+    "TempDis": "Temperature Distribution",
+    "WindAloft": "Wind Aloft",
+    "WindFieldMt": "Wind Field in Mountainous Terrain",
+    "WindFieldPln": "Wind Field in Plains"
+  },
+  "states": {
+    "ScenRelAMCIN": [
+      "AB",
+      "CThruK"
+    ],
+    "MorningCIN": [
+      "None",
+      "PartInhibit",
+      "Stifling",
+      "TotalInhibit"
+    ],
+    "AMCINInScen": [
+      "LessThanAve",
+      "Average",
+      "MoreThanAve"
+    ],
+    "AMDewptCalPl": [
+      "Instability",
+      "Neutral",
+      "Stability"
+    ],
+    "ScenRelAMIns": [
+      "ABI",
+      "CDEJ",
+      "F",
+      "G",
+      "H",
+      "K"
+    ],
+    "LIfr12ZDENSd": [
+      "LIGt0",
+      "N1GtLIGt_4",
+      "N5GtLIGt_8",
+      "LILt_8"
+    ],
+    "AMInsWliScen": [
+      "LessUnstable",
+      "Average",
+      "MoreUnstable"
+    ],
+    "AMInstabMt": [
+      "None",
+      "Weak",
+      "Strong"
+    ],
+    "CombVerMo": [
+      "StrongUp",
+      "WeakUp",
+      "Neutral",
+      "Down"
+    ],
+    "AreaMeso_ALS": [
+      "StrongUp",
+      "WeakUp",
+      "Neutral",
+      "Down"
+    ],
+    "CombMoisture": [
+      "VeryWet",
+      "Wet",
+      "Neutral",
+      "Dry"
+    ],
+    "AreaMoDryAir": [
+      "VeryWet",
+      "Wet",
+      "Neutral",
+      "Dry"
+    ],
+    "OutflowFrMt": [
+      "None",
+      "Weak",
+      "Strong"
+    ],
+    "WndHodograph": [
+      "DCVZFavor",
+      "StrongWest",
+      "Westerly",
+      "Other"
+    ],
+    "MorningBound": [
+      "None",
+      "Weak",
+      "Strong"
+    ],
+    "Boundaries": [
+      "None",
+      "Weak",
+      "Strong"
+    ],
+    "CompPlFcst": [
+      "IncCapDecIns",
+      "LittleChange",
+      "DecCapIncIns"
+    ],
+    "CapChange": [
+      "Decreasing",
+      "LittleChange",
+      "Increasing"
+    ],
+    "CapInScen": [
+      "LessThanAve",
+      "Average",
+      "MoreThanAve"
+    ],
+    "InsInMt": [
+      "None",
+      "Weak",
+      "Strong"
+    ],
+    "CldShadeConv": [
+      "None",
+      "Some",
+      "Marked"
+    ],
+    "CombClouds": [
+      "Cloudy",
+      "PC",
+      "Clear"
+    ],
+    "CldShadeOth": [
+      "Cloudy",
+      "PC",
+      "Clear"
+    ],
+    "VISCloudCov": [
+      "Cloudy",
+      "PC",
+      "Clear"
+    ],
+    "IRCloudCover": [
+      "Cloudy",
+      "PC",
+      "Clear"
+    ],
+    "SatContMoist": [
+      "VeryWet",
+      "Wet",
+      "Neutral",
+      "Dry"
+    ],
+    "RaoContMoist": [
+      "VeryWet",
+      "Wet",
+      "Neutral",
+      "Dry"
+    ],
+    "N0_7muVerMo": [
+      "StrongUp",
+      "WeakUp",
+      "Neutral",
+      "Down"
+    ],
+    "SubjVertMo": [
+      "StronUp",
+      "WeakUp",
+      "Neutral",
+      "Down"
+    ],
+    "QGVertMotion": [
+      "StrongUp",
+      "WeakUp",
+      "Neutral",
+      "Down"
+    ],
+    "LatestCIN": [
+      "None",
+      "PartInhibit",
+      "Stifling",
+      "TotalInhibit"
+    ],
+    "LLIW": [
+      "Unfavorable",
+      "Weak",
+      "Moderate",
+      "Strong"
+    ],
+    "CurPropConv": [
+      "None",
+      "Slight",
+      "Moderate",
+      "Strong"
+    ],
+    "Date": [
+      "May15_Jun14",
+      "Jun15_Jul1",
+      "Jul2_Jul15",
+      "Jul16_Aug10",
+      "Aug11_Aug20",
+      "Aug20_Sep15"
+    ],
+    "Scenario": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "Dewpoints": [
+      "LowEvrywhere",
+      "LowAtStation",
+      "LowSHighN",
+      "LowNHighS",
+      "LowMtsHighPl",
+      "HighEvrywher",
+      "Other"
+    ],
+    "LoLevMoistAd": [
+      "StrongPos",
+      "WeakPos",
+      "Neutral",
+      "Negative"
+    ],
+    "InsChange": [
+      "Decreasing",
+      "LittleChange",
+      "Increasing"
+    ],
+    "InsSclInScen": [
+      "LessUnstable",
+      "Average",
+      "MoreUnstable"
+    ],
+    "LowLLapse": [
+      "CloseToDryAd",
+      "Steep",
+      "ModerateOrLe",
+      "Stable"
+    ],
+    "MeanRH": [
+      "VeryMoist",
+      "Average",
+      "Dry"
+    ],
+    "MidLLapse": [
+      "CloseToDryAd",
+      "Steep",
+      "ModerateOrLe"
+    ],
+    "MountainFcst": [
+      "XNIL",
+      "SIG",
+      "SVR"
+    ],
+    "MvmtFeatures": [
+      "StrongFront",
+      "MarkedUpper",
+      "OtherRapid",
+      "NoMajor"
+    ],
+    "ScenRel3_4": [
+      "ACEFK",
+      "B",
+      "D",
+      "GJ",
+      "HI"
+    ],
+    "PlainsFcst": [
+      "XNIL",
+      "SIG",
+      "SVR"
+    ],
+    "N34StarFcst": [
+      "XNIL",
+      "SIG",
+      "SVR"
+    ],
+    "ScnRelPlFcst": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "R5Fcst": [
+      "XNIL",
+      "SIG",
+      "SVR"
+    ],
+    "RHRatio": [
+      "MoistMDryL",
+      "DryMMoistL",
+      "Other"
+    ],
+    "SfcWndShfDis": [
+      "DenvCyclone",
+      "E_W_N",
+      "E_W_S",
+      "MovingFtorOt",
+      "DryLine",
+      "None",
+      "Other"
+    ],
+    "SynForcng": [
+      "SigNegative",
+      "NegToPos",
+      "SigPositive",
+      "PosToNeg",
+      "LittleChange"
+    ],
+    "TempDis": [
+      "QStationary",
+      "Moving",
+      "None",
+      "Other"
+    ],
+    "WindAloft": [
+      "LV",
+      "SWQuad",
+      "NWQuad",
+      "AllElse"
+    ],
+    "WindFieldMt": [
+      "Westerly",
+      "LVorOther"
+    ],
+    "WindFieldPln": [
+      "LV",
+      "DenvCyclone",
+      "LongAnticyc",
+      "E_NE",
+      "SEQuad",
+      "WidespdDnsl"
+    ]
+  },
+  "structure": [
+    [
+      "N0_7muVerMo",
+      "CombVerMo"
+    ],
+    [
+      "SubjVertMo",
+      "CombVerMo"
+    ],
+    [
+      "QGVertMotion",
+      "CombVerMo"
+    ],
+    [
+      "CombVerMo",
+      "AreaMeso_ALS"
+    ],
+    [
+      "AreaMeso_ALS",
+      "AreaMoDryAir"
+    ],
+    [
+      "AreaMeso_ALS",
+      "CldShadeOth"
+    ],
+    [
+      "AreaMeso_ALS",
+      "CompPlFcst"
+    ],
+    [
+      "SatContMoist",
+      "CombMoisture"
+    ],
+    [
+      "RaoContMoist",
+      "CombMoisture"
+    ],
+    [
+      "CombMoisture",
+      "AreaMoDryAir"
+    ],
+    [
+      "AreaMoDryAir",
+      "CldShadeOth"
+    ],
+    [
+      "VISCloudCov",
+      "CombClouds"
+    ],
+    [
+      "IRCloudCover",
+      "CombClouds"
+    ],
+    [
+      "CombClouds",
+      "CldShadeOth"
+    ],
+    [
+      "CldShadeOth",
+      "InsInMt"
+    ],
+    [
+      "CldShadeOth",
+      "CompPlFcst"
+    ],
+    [
+      "AMInstabMt",
+      "InsInMt"
+    ],
+    [
+      "InsInMt",
+      "OutflowFrMt"
+    ],
+    [
+      "InsInMt",
+      "CldShadeConv"
+    ],
+    [
+      "InsInMt",
+      "MountainFcst"
+    ],
+    [
+      "WndHodograph",
+      "OutflowFrMt"
+    ],
+    [
+      "WndHodograph",
+      "Boundaries"
+    ],
+    [
+      "WndHodograph",
+      "CldShadeConv"
+    ],
+    [
+      "OutflowFrMt",
+      "Boundaries"
+    ],
+    [
+      "MorningBound",
+      "Boundaries"
+    ],
+    [
+      "Boundaries",
+      "CompPlFcst"
+    ],
+    [
+      "CldShadeConv",
+      "CompPlFcst"
+    ],
+    [
+      "CompPlFcst",
+      "CapChange"
+    ],
+    [
+      "CompPlFcst",
+      "InsChange"
+    ],
+    [
+      "CapChange",
+      "CapInScen"
+    ],
+    [
+      "LoLevMoistAd",
+      "InsChange"
+    ],
+    [
+      "InsChange",
+      "InsSclInScen"
+    ],
+    [
+      "MountainFcst",
+      "R5Fcst"
+    ],
+    [
+      "Date",
+      "Scenario"
+    ],
+    [
+      "Scenario",
+      "ScenRelAMCIN"
+    ],
+    [
+      "Scenario",
+      "ScenRelAMIns"
+    ],
+    [
+      "Scenario",
+      "ScenRel3_4"
+    ],
+    [
+      "Scenario",
+      "ScnRelPlFcst"
+    ],
+    [
+      "Scenario",
+      "Dewpoints"
+    ],
+    [
+      "Scenario",
+      "LowLLapse"
+    ],
+    [
+      "Scenario",
+      "MeanRH"
+    ],
+    [
+      "Scenario",
+      "MidLLapse"
+    ],
+    [
+      "Scenario",
+      "MvmtFeatures"
+    ],
+    [
+      "Scenario",
+      "RHRatio"
+    ],
+    [
+      "Scenario",
+      "SfcWndShfDis"
+    ],
+    [
+      "Scenario",
+      "SynForcng"
+    ],
+    [
+      "Scenario",
+      "TempDis"
+    ],
+    [
+      "Scenario",
+      "WindAloft"
+    ],
+    [
+      "Scenario",
+      "WindFieldMt"
+    ],
+    [
+      "Scenario",
+      "WindFieldPln"
+    ],
+    [
+      "ScenRelAMCIN",
+      "AMCINInScen"
+    ],
+    [
+      "MorningCIN",
+      "AMCINInScen"
+    ],
+    [
+      "AMCINInScen",
+      "CapInScen"
+    ],
+    [
+      "CapInScen",
+      "PlainsFcst"
+    ],
+    [
+      "ScenRelAMIns",
+      "AMInsWliScen"
+    ],
+    [
+      "LIfr12ZDENSd",
+      "AMInsWliScen"
+    ],
+    [
+      "AMDewptCalPl",
+      "AMInsWliScen"
+    ],
+    [
+      "AMInsWliScen",
+      "InsSclInScen"
+    ],
+    [
+      "InsSclInScen",
+      "PlainsFcst"
+    ],
+    [
+      "ScenRel3_4",
+      "N34StarFcst"
+    ],
+    [
+      "LatestCIN",
+      "CurPropConv"
+    ],
+    [
+      "LLIW",
+      "CurPropConv"
+    ],
+    [
+      "CurPropConv",
+      "PlainsFcst"
+    ],
+    [
+      "ScnRelPlFcst",
+      "PlainsFcst"
+    ],
+    [
+      "PlainsFcst",
+      "N34StarFcst"
+    ],
+    [
+      "N34StarFcst",
+      "R5Fcst"
+    ]
+  ],
+  "source": {
+    "website": "https://www.bnlearn.com/bnrepository/discrete-large.html#hailfinder",
+    "paper": "B. Abramson, J. Brown, W. Edwards, A. Murphy, and R. L. Winkler. Hailfinder: A Bayesian system for forecasting severe weather. International Journal of Forecasting, 12(1):57-71, 1996."
+  }
+}

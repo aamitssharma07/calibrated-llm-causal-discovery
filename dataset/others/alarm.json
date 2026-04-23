@@ -1,0 +1,414 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks analysing state of the patient in the hospital under intensive care",
+  "KNOWLEDGE_AREA": "medicine,reanimation",
+  "short2clear_nodes_dict": {
+    "ANAPHYLAXIS": "the patient is experiencing anaphylaxis",
+    "VENTALV": "level of ventilation",
+    "ARTCO2": "level of arterial carbon dioxide",
+    "CO": "cardiac output",
+    "TPR": "total peripheral resistance",
+    "BP": "blood pressure",
+    "INSUFFANESTH": "insufficient anesthesia",
+    "SAO2": "arterial oxygen saturation",
+    "CATECHOL": "level of catecholamines",
+    "HR": "heart rate",
+    "STROKEVOLUME": "stroke volume of the heart",
+    "LVEDVOLUME": "left ventricular end-diastolic volume",
+    "CVP": "central venous pressure",
+    "DISCONNECT": "disconnection of the patient",
+    "ERRCAUTER": "error related to cauterization",
+    "ERRLOWOUTPUT": "error related to low output",
+    "VENTLUNG": "level of lung ventilation",
+    "EXPCO2": "level of expired carbon dioxide",
+    "FIO2": "fraction of inspired oxygen",
+    "LVFAILURE": "left ventricular failure",
+    "HISTORY": "relevant medical history",
+    "HRBP": "relationship between heart rate and blood pressure",
+    "HREKG": "relationship between heart rate and electrocardiogram",
+    "HRSAT": "relationship between heart rate and oxygen saturation",
+    "HYPOVOLEMIA": "hypovolemia",
+    "INTUBATION": "type of intubation",
+    "KINKEDTUBE": "kinked tube",
+    "MINVOL": "minimum ventilation volume",
+    "MINVOLSET": "set minimum ventilation volume",
+    "PULMEMBOLUS": "pulmonary embolism",
+    "PAP": "pulmonary artery pressure",
+    "PCWP": "pulmonary capillary wedge pressure",
+    "VENTTUBE": "level of ventilation through the tube",
+    "PRESS": "level of pressure",
+    "PVSAT": "pulmonary venous oxygen saturation",
+    "SHUNT": "presence of a shunt",
+    "VENTMACH": "level of mechanical ventilation"
+  },
+  "states": {
+    "ANAPHYLAXIS": [
+      "TRUE",
+      "FALSE"
+    ],
+    "VENTALV": [
+      "ZERO",
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "ARTCO2": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "CO": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "TPR": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "BP": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "INSUFFANESTH": [
+      "TRUE",
+      "FALSE"
+    ],
+    "SAO2": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "CATECHOL": [
+      "NORMAL",
+      "HIGH"
+    ],
+    "HR": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "STROKEVOLUME": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "LVEDVOLUME": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "CVP": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "DISCONNECT": [
+      "TRUE",
+      "FALSE"
+    ],
+    "ERRCAUTER": [
+      "TRUE",
+      "FALSE"
+    ],
+    "ERRLOWOUTPUT": [
+      "TRUE",
+      "FALSE"
+    ],
+    "VENTLUNG": [
+      "ZERO",
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "EXPCO2": [
+      "ZERO",
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "FIO2": [
+      "LOW",
+      "NORMAL"
+    ],
+    "LVFAILURE": [
+      "TRUE",
+      "FALSE"
+    ],
+    "HISTORY": [
+      "TRUE",
+      "FALSE"
+    ],
+    "HRBP": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "HREKG": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "HRSAT": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "HYPOVOLEMIA": [
+      "TRUE",
+      "FALSE"
+    ],
+    "INTUBATION": [
+      "NORMAL",
+      "ESOPHAGEAL",
+      "ONESIDED"
+    ],
+    "KINKEDTUBE": [
+      "TRUE",
+      "FALSE"
+    ],
+    "MINVOL": [
+      "ZERO",
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "MINVOLSET": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "PULMEMBOLUS": [
+      "TRUE",
+      "FALSE"
+    ],
+    "PAP": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "PCWP": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "VENTTUBE": [
+      "ZERO",
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "PRESS": [
+      "ZERO",
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "PVSAT": [
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ],
+    "SHUNT": [
+      "NORMAL",
+      "HIGH"
+    ],
+    "VENTMACH": [
+      "ZERO",
+      "LOW",
+      "NORMAL",
+      "HIGH"
+    ]
+  },
+  "structure": [
+    [
+      "HYPOVOLEMIA",
+      "LVEDVOLUME"
+    ],
+    [
+      "HYPOVOLEMIA",
+      "STROKEVOLUME"
+    ],
+    [
+      "LVEDVOLUME",
+      "CVP"
+    ],
+    [
+      "LVEDVOLUME",
+      "PCWP"
+    ],
+    [
+      "LVFAILURE",
+      "HISTORY"
+    ],
+    [
+      "LVFAILURE",
+      "LVEDVOLUME"
+    ],
+    [
+      "LVFAILURE",
+      "STROKEVOLUME"
+    ],
+    [
+      "STROKEVOLUME",
+      "CO"
+    ],
+    [
+      "ERRLOWOUTPUT",
+      "HRBP"
+    ],
+    [
+      "ERRCAUTER",
+      "HREKG"
+    ],
+    [
+      "ERRCAUTER",
+      "HRSAT"
+    ],
+    [
+      "INSUFFANESTH",
+      "CATECHOL"
+    ],
+    [
+      "ANAPHYLAXIS",
+      "TPR"
+    ],
+    [
+      "TPR",
+      "CATECHOL"
+    ],
+    [
+      "TPR",
+      "BP"
+    ],
+    [
+      "KINKEDTUBE",
+      "PRESS"
+    ],
+    [
+      "KINKEDTUBE",
+      "VENTLUNG"
+    ],
+    [
+      "FIO2",
+      "PVSAT"
+    ],
+    [
+      "PVSAT",
+      "SAO2"
+    ],
+    [
+      "SAO2",
+      "CATECHOL"
+    ],
+    [
+      "PULMEMBOLUS",
+      "PAP"
+    ],
+    [
+      "PULMEMBOLUS",
+      "SHUNT"
+    ],
+    [
+      "SHUNT",
+      "SAO2"
+    ],
+    [
+      "INTUBATION",
+      "MINVOL"
+    ],
+    [
+      "INTUBATION",
+      "SHUNT"
+    ],
+    [
+      "INTUBATION",
+      "PRESS"
+    ],
+    [
+      "INTUBATION",
+      "VENTLUNG"
+    ],
+    [
+      "INTUBATION",
+      "VENTALV"
+    ],
+    [
+      "DISCONNECT",
+      "VENTTUBE"
+    ],
+    [
+      "MINVOLSET",
+      "VENTMACH"
+    ],
+    [
+      "VENTMACH",
+      "VENTTUBE"
+    ],
+    [
+      "VENTTUBE",
+      "PRESS"
+    ],
+    [
+      "VENTTUBE",
+      "VENTLUNG"
+    ],
+    [
+      "VENTLUNG",
+      "EXPCO2"
+    ],
+    [
+      "VENTLUNG",
+      "MINVOL"
+    ],
+    [
+      "VENTLUNG",
+      "VENTALV"
+    ],
+    [
+      "VENTALV",
+      "PVSAT"
+    ],
+    [
+      "VENTALV",
+      "ARTCO2"
+    ],
+    [
+      "ARTCO2",
+      "EXPCO2"
+    ],
+    [
+      "ARTCO2",
+      "CATECHOL"
+    ],
+    [
+      "CATECHOL",
+      "HR"
+    ],
+    [
+      "HR",
+      "HRBP"
+    ],
+    [
+      "HR",
+      "HREKG"
+    ],
+    [
+      "HR",
+      "HRSAT"
+    ],
+    [
+      "HR",
+      "CO"
+    ],
+    [
+      "CO",
+      "BP"
+    ]
+  ],
+  "source": {
+    "website": "bnlearn.com/bnrepository/discrete-medium.html",
+    "paper": "I. A. Beinlich, H. J. Suermondt, R. M. Chavez, and G. F. Cooper. The ALARM Monitoring System: A Case Study with Two Probabilistic Inference Techniques for Belief Networks. In Proceedings of the 2nd European Conference on Artificial Intelligence in Medicine, pages 247-256. Springer-Verlag, 1989."
+  }
+}

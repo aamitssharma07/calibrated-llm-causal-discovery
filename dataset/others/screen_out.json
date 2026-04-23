@@ -1,0 +1,177 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks for Risk Assessment and Management of Premature Screen-Out during Hydraulic Fracturing",
+  "KNOWLEDGE_AREA": "engineering, oil and gas production, hydraulic fracturing",
+  "short2clear_nodes_dict": {
+    "Closure gradient": "pressure at the bottom of the wellbore compared to the pressure at the surface",
+    "max treat pressure": "maximum pressure that can be applied during hydraulic fracturing operations",
+    "Poor erosion": "evidence of erosion in the wellbore or surrounding equipment",
+    "Perforation friction": "amount of friction encountered during the perforation process",
+    "Degree of tortuosity": "level of tortuosity, or the degree of twisting or winding in the wellbore",
+    "NWB friction": "amount of friction encountered in the near-wellbore area",
+    "Pump proppunt slugs": "proppant slugs are being pumped during the fracturing process",
+    "Multiple fractures": "multiple fractures are created during the fracturing process",
+    "Reduced fracture geometry": "geometry of the fractures created is reduced or altered",
+    "Natural_fractures": "natural fractures are present in the reservoi",
+    "Pad volume": "volume of the pad fluid used during hydraulic fracturing operations",
+    "Premature screen out": "premature screen out is occurring during the fracturing process",
+    "Fluid efficiency": "efficiency of the fracturing fluid in carrying proppant and creating fractures",
+    "Exessive leak off": "excessive leak off of fracturing fluid into the formation",
+    "High permeability zones": "high permeability zones are present in the reservoir",
+    "Fluid viscocity": "viscosity of the fracturing fluid"
+  },
+  "states": {
+    "Closure gradient": [
+      "High",
+      "Low"
+    ],
+    "max treat pressure": [
+      "High",
+      "Low"
+    ],
+    "Poor erosion": [
+      "Yes",
+      "No"
+    ],
+    "Perforation friction": [
+      "High",
+      "Low"
+    ],
+    "Degree of tortuosity": [
+      "High",
+      "Low"
+    ],
+    "NWB friction": [
+      "High",
+      "Low"
+    ],
+    "Pump proppunt slugs": [
+      "Yes",
+      "No"
+    ],
+    "Multiple fractures": [
+      "Yes",
+      "No"
+    ],
+    "Reduced fracture geometry": [
+      "Yes",
+      "No"
+    ],
+    "Natural_fractures": [
+      "Yes",
+      "No"
+    ],
+    "Pad volume": [
+      "Insuff",
+      "Suff"
+    ],
+    "Premature screen out": [
+      "Yes",
+      "No"
+    ],
+    "Fluid efficiency": [
+      "High",
+      "Low"
+    ],
+    "Exessive leak off": [
+      "Yes",
+      "No"
+    ],
+    "High permeability zones": [
+      "Yes",
+      "No"
+    ],
+    "Fluid viscocity": [
+      "Insuff",
+      "Suff"
+    ]
+  },
+  "structure": [
+    [
+      "Closure gradient",
+      "max treat pressure"
+    ],
+    [
+      "max treat pressure",
+      "Premature screen out"
+    ],
+    [
+      "Poor erosion",
+      "max treat pressure"
+    ],
+    [
+      "Poor erosion",
+      "Premature screen out"
+    ],
+    [
+      "Perforation friction",
+      "Degree of tortuosity"
+    ],
+    [
+      "Degree of tortuosity",
+      "Pump proppunt slugs"
+    ],
+    [
+      "Degree of tortuosity",
+      "Multiple fractures"
+    ],
+    [
+      "Degree of tortuosity",
+      "Reduced fracture geometry"
+    ],
+    [
+      "Degree of tortuosity",
+      "Premature screen out"
+    ],
+    [
+      "NWB friction",
+      "Degree of tortuosity"
+    ],
+    [
+      "Multiple fractures",
+      "Reduced fracture geometry"
+    ],
+    [
+      "Multiple fractures",
+      "Premature screen out"
+    ],
+    [
+      "Reduced fracture geometry",
+      "Premature screen out"
+    ],
+    [
+      "Natural_fractures",
+      "Reduced fracture geometry"
+    ],
+    [
+      "Natural_fractures",
+      "Exessive leak off"
+    ],
+    [
+      "Pad volume",
+      "Reduced fracture geometry"
+    ],
+    [
+      "Fluid efficiency",
+      "Premature screen out"
+    ],
+    [
+      "Exessive leak off",
+      "Premature screen out"
+    ],
+    [
+      "Exessive leak off",
+      "Fluid efficiency"
+    ],
+    [
+      "High permeability zones",
+      "Exessive leak off"
+    ],
+    [
+      "Fluid viscocity",
+      "Fluid efficiency"
+    ]
+  ],
+  "source": {
+    "paper": "A Bayesian Belief Network Model for the Risk Assessment and Management of Premature Screen-Out during Hydraulic Fracturing"
+  }
+}

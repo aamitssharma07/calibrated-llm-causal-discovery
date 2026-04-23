@@ -1,0 +1,122 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks for investigation of the nature of the recovered material in forensic cases",
+  "KNOWLEDGE_AREA": "Forensics, criminology,biology,chemistry,medicine,genetics,statistics",
+  "short2clear_nodes_dict": {
+    "AZO": "Is azoospermia present?",
+    "CT": "Spermatozoa detection test (e.g. Christmas tree)",
+    "Concentration_EPI": "total concentration of male DNA in non sperm fraction",
+    "Concentration_SP": "total concentration of male DNA in sperm fraction",
+    "Concentration_Total": "total concentration of male DNA",
+    "Location": "Location of the stain",
+    "Nature_of_stain": "Nature of stain",
+    "PSA": "seminal fluid test (e.g. prostate-specific antigen)",
+    "Sperm": "Is the sperm present in the stain?"
+  },
+  "states": {
+    "AZO": [
+      "Azoospermic",
+      "Non azoospermic"
+    ],
+    "CT": [
+      "Positive",
+      "Negative",
+      "1 spz",
+      "Possible spz"
+    ],
+    "Concentration_EPI": [
+      "0 - 0.0002",
+      "0.0002 - 0.0005",
+      "0.0005 - 0.001",
+      "0.001 - 0.002",
+      "0.002 - 0.004",
+      "0.004 - 0.01",
+      "0.01 - 0.02",
+      "0.02 - inf"
+    ],
+    "Concentration_SP": [
+      "0 - 0.0002",
+      "0.0002 - 0.0005",
+      "0.0005 - 0.001",
+      "0.001 - 0.002",
+      "0.002 - 0.004",
+      "0.004 - 0.01",
+      "0.01 - 0.02",
+      "0.02 - inf"
+    ],
+    "Concentration_Total": [
+      "0 - 0.0002",
+      "0.0002 - 0.0005",
+      "0.0005 - 0.001",
+      "0.001 - 0.002",
+      "0.002 - 0.004",
+      "0.004 - 0.01",
+      "0.01 - 0.02",
+      "0.02 - inf"
+    ],
+    "Location": [
+      "Vaginal, condom, panties",
+      "Other"
+    ],
+    "Nature_of_stain": [
+      "At least Sperm",
+      "Lubricant, urine, vaginal secretion",
+      "Other"
+    ],
+    "PSA": [
+      "Positive",
+      "Negative",
+      "Weak positive"
+    ],
+    "Sperm": [
+      "Yes",
+      "No"
+    ]
+  },
+  "structure": [
+    [
+      "Sperm",
+      "Nature_of_stain"
+    ],
+    [
+      "Concentration_SP",
+      "Concentration_Total"
+    ],
+    [
+      "Concentration_EPI",
+      "Concentration_Total"
+    ],
+    [
+      "Nature_of_stain",
+      "PSA"
+    ],
+    [
+      "AZO",
+      "Concentration_SP"
+    ],
+    [
+      "Concentration_Total",
+      "CT"
+    ],
+    [
+      "Sperm",
+      "Concentration_SP"
+    ],
+    [
+      "AZO",
+      "CT"
+    ],
+    [
+      "Sperm",
+      "CT"
+    ],
+    [
+      "Location",
+      "Nature_of_stain"
+    ],
+    [
+      "Concentration_Total",
+      "PSA"
+    ]
+  ],
+  "source": {"paper": "Use of Bayesian Networks for the investigation of the nature of biological material in casework"}
+}

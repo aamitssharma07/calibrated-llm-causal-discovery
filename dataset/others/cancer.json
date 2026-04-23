@@ -1,0 +1,55 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network models the causal factors and symptoms associated with a particular disease, considering environmental and behavioral risks. It is designed to estimate the likelihood of disease presence based on indirect indicators and observable symptoms. This aids in diagnosing and understanding disease dynamics.",
+    "KNOWLEDGE_AREA":"Environmental health, behavioral science, medical diagnosis, disease modeling, artificial intelligence",
+  "short2clear_nodes_dict": {
+    "Pollution": "Level of environment pollution",
+    "Smoker": "The patient is a smoker",
+    "Cancer": "The patient has lung cancer",
+    "Dyspnoea": "The patient has dyspnoea",
+    "Xray": "The patient has an abnormal X-ray"
+  },
+  "structure": [
+    [
+      "Pollution",
+      "Cancer"
+    ],
+    [
+      "Smoker",
+      "Cancer"
+    ],
+    [
+      "Cancer",
+      "Xray"
+    ],
+    [
+      "Cancer",
+      "Dyspnoea"
+    ]
+  ],
+  "states": {
+    "Pollution": [
+      "low",
+      "high"
+    ],
+    "Smoker": [
+      "True",
+      "False"
+    ],
+    "Cancer": [
+      "True",
+      "False"
+    ],
+    "Dyspnoea": [
+      "True",
+      "False"
+    ],
+    "Xray": [
+      "positive",
+      "negative"
+    ]
+  },
+  "source": {
+    "paper": "K. B. Korb, A. E. Nicholson. Bayesian Artificial Intelligence, 2nd edition, Section 2.2.2. CRC Press, 2010.",
+    "website": "https://www.bnlearn.com/bnrepository/discrete-small.html#cancer"
+  }
+}

@@ -1,0 +1,2656 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Network for electromyography assistance",
+  "KNOWLEDGE_AREA": "electromyography,medicine,skeletal muscles,Nerve Conduction Studies",
+  "short2clear_nodes_dict": {
+    "DIFFN_DISTR": "Differentiation Distribution",
+    "DIFFN_SEV": "Differentiation Severity",
+    "DIFFN_TYPE": "Differentiation Type",
+    "DIFFN_MOT_SEV": "Differentiation Motor Severity",
+    "DIFFN_M_SEV_DIST": "Differentiation Motor Severity at Distal",
+    "DIFFN_M_SEV_PROX": "Differentiation Motor Severity at Proximal",
+    "DIFFN_PATHO": "Differentiation Pathology",
+    "DIFFN_SENS_SEV": "Differentiation Sensory Severity",
+    "DIFFN_S_SEV_DIST": "Differentiation Sensory Severity at Distal",
+    "DIFFN_TIME": "Differentiation Timeframe",
+    "R_APB_EFFMUS": "APB Affected Muscle Efficiency",
+    "R_APB_MULOSS": "APB Muscle Loss",
+    "R_APB_ALLAMP_WA": "APB All Amplitude, Weakness Assessment",
+    "R_MUSCLE_APB_DENERV": "Muscle APB Denervation",
+    "R_LNL_DIFFN_APB_DENERV": "Linen Differential APB Denervation",
+    "R_APB_DENERV": "APB Denervation",
+    "R_LNL_DIFFN_APB_DE_REGEN": "Linen Differential APB De-Regeneration",
+    "R_MYOP_MYDY_APB_DE_REGEN": "Myopathy and Myodystrophy in APB De-Regeneration",
+    "R_APB_DE_REGEN": "APB De-Regeneration",
+    "R_APB_NMT": "APB Neuromuscular Transmission",
+    "R_APB_MUSIZE": "Right Abductor Pollicis Brevis Muscle Size",
+    "R_APB_VOL_ACT": "Right Abductor Pollicis Brevis Voluntary Activation",
+    "R_APB_FORCE": "Right Abductor Pollicis Brevis Force",
+    "R_LNLT1_LP_BE_APB_MALOSS": "Longitudinal Nerve Loss Test 1 Before Abductor Pollicis Brevis Muscle Atrophy Loss",
+    "R_DIFFN_LNLW_APB_MALOSS": "Difference in Long Nerve Latency Wave Abductor Pollicis Brevis Muscle Atrophy Loss",
+    "R_APB_MALOSS": "Right Abductor Pollicis Brevis Muscle Atrophy Loss",
+    "R_LNL_DIFFN_APB_MUDENS": "Longitudinal Nerve Latency Difference Abductor Pollicis Brevis Motor Unit Density",
+    "R_MUSCLE_APB_MUDENS": "Right Muscle Abductor Pollicis Brevis Motor Unit Density",
+    "R_APB_MUDENS": "Right Abductor Pollicis Brevis Motor Unit Density",
+    "R_MED_BLOCK_WA": "Right Median Nerve Block With Anesthesia",
+    "R_APB_MUPAMP": "Right Abductor Pollicis Brevis Motor Unit Potential Amplitude",
+    "R_APB_MUPDUR": "Right Abductor Pollicis Brevis Motor Unit Potential Duration",
+    "R_APB_MUPINSTAB": "Right Abductor Pollicis Brevis Motor Unit Potential Instability",
+    "R_APB_MUPSATEL": "Right Abductor Pollicis Brevis Motor Unit Potential Satellite Potentials",
+    "R_APB_MUSCLE_VOL": "Right Abductor Pollicis Brevis Muscle Volume",
+    "R_MYOP_MYDY_APB_MUSIZE": "Myopathy Muscular Dystrophy Right Abductor Pollicis Brevis Muscle Size",
+    "R_LNL_DIFFN_APB_MUSIZE": "Longitudinal Nerve Latency Difference Abductor Pollicis Brevis Muscle Size",
+    "R_APB_MVA_AMP": "Right Abductor Pollicis Brevis Maximal Voluntary Activity Amplitude",
+    "R_APB_MVA_RECRUIT": "Right Abductor Pollicis Brevis Maximal Voluntary Activity Recruitment",
+    "R_LNLT1_LP_BE_APB_NEUR_ACT": "Longitudinal Nerve Latency Test 1 Before Abductor Pollicis Brevis Neuronal Activity",
+    "R_DIFFN_LNLW_APB_NEUR_ACT": "Fibrillation or fasciculation activity in APB",
+    "R_APB_NEUR_ACT": "Neural activity type in APB",
+    "R_DE_REGEN_APB_NMT": "Degree of reinnervation or regeneration in APB neuromuscular transmission",
+    "R_MYAS_APB_NMT": "Myasthenic symptoms in APB neuromuscular transmission",
+    "R_APB_QUAL_MUPAMP": "Quality of motor unit potential amplitude in APB",
+    "R_APB_QUAL_MUPDUR": "Quality of motor unit potential duration in APB",
+    "R_APB_QUAN_MUPPOLY": "Quantitative polyphasic motor unit potentials in APB",
+    "R_APB_QUAL_MUPPOLY": "Quality of polyphasic motor unit potentials in APB",
+    "R_APB_QUAN_MUPAMP": "Quantitative motor unit potential amplitude in APB",
+    "R_APB_QUAN_MUPDUR": "Quantitative motor unit potential duration in APB",
+    "R_APB_REPSTIM_CMAPAMP": "Compound muscle action potential amplitude with repetitive stimulation in APB",
+    "R_APB_REPSTIM_DECR": "Decrease in response to repetitive stimulation in APB",
+    "R_APB_REPSTIM_FACILI": "Facilitation with repetitive stimulation in APB",
+    "R_APB_REPSTIM_POST_DECR": "Post-exercise decrement in response to repetitive stimulation in APB",
+    "R_APB_SF_DENSITY": "Single fiber density in APB",
+    "R_APB_SF_JITTER": "Jitter in single fiber electromyography of APB",
+    "R_APB_SPONT_DENERV_ACT": "Spontaneous denervation activity in APB",
+    "R_APB_SPONT_HF_DISCH": "High-frequency discharges spontaneously in APB",
+    "R_APB_SPONT_INS_ACT": "Spontaneous insertional activity in APB",
+    "R_APB_SPONT_NEUR_DISCH": "Spontaneous neural discharges in APB",
+    "R_APB_TA_CONCL": "Right Abductor Pollicis Brevis Terminal Assessment Conclusion",
+    "R_DIFFN_APB_DENERV": "Right Differential Abductor Pollicis Brevis Denervation",
+    "R_DIFFN_APB_DE_REGEN": "Right Differential Abductor Pollicis Brevis Denervation Regeneration",
+    "R_DIFFN_APB_MALOSS": "Right Differential Abductor Pollicis Brevis Motor Axonal Loss",
+    "R_DIFFN_APB_MUDENS": "Right Differential Abductor Pollicis Brevis Motor Unit Density",
+    "R_DIFFN_APB_MUSIZE": "Right Differential Abductor Pollicis Brevis Motor Unit Size",
+    "R_DIFFN_APB_NEUR_ACT": "Right Differential Abductor Pollicis Brevis Neural Activity",
+    "R_LNLW_APB_DENERV": "Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation",
+    "R_DIFFN_LNLW_APB_DENERV": "Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation",
+    "R_LNLW_APB_DE_REGEN": "Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation Regeneration",
+    "R_DIFFN_LNLW_APB_DE_REGEN": "Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation Regeneration",
+    "R_LNLW_APB_MALOSS": "Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Axonal Loss",
+    "R_LNLW_APB_MUDENS": "Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Density",
+    "R_DIFFN_LNLW_APB_MUDENS": "Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Density",
+    "R_LNLW_APB_MUSIZE": "Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Size",
+    "R_DIFFN_LNLW_APB_MUSIZE": "Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Size",
+    "R_LNLW_APB_NEUR_ACT": "Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Neural Activity",
+    "R_LNLW_MEDD2_DISP_WD": "Right Longitudinal Nerve Line Width MEDD2 Displacement Width",
+    "R_DIFFN_MEDD2_DISP": "Right Differential MEDD2 Displacement",
+    "R_DIFFN_LNLW_MEDD2_DISP_WD": "Right Differential Longitudinal Nerve Line Width MEDD2 Displacement Width",
+    "R_LNLW_MEDD2_SALOSS_WD": "Lumbar Nerve Lower Showed Muscle Strength Loss Severity",
+    "R_DIFFN_MEDD2_SALOSS": "Difference in Median Nerve Muscle Strength Loss",
+    "R_DIFFN_LNLW_MEDD2_SALOSS": "Difference in Lumbar Nerve Lower Showed Median Nerve Muscle Strength Loss",
+    "R_DIFFN_MEDD2_BLOCK": "Difference in Median Nerve Conduction Block",
+    "R_DIFFN_MEDD2_DIFSLOW": "Difference in Median Nerve Conduction Slowing",
+    "R_DIFFN_MED_BLOCK": "Difference in Median Nerve Blockage",
+    "R_DIFFN_MED_DIFSLOW": "Difference in Median Nerve Slowing",
+    "R_LNLBE_MED_SEV": "Lumbar Nerve Lower Showed Median Nerve Severity",
+    "R_LNLBE_MED_TIME": "Lumbar Nerve Lower Exposed to Median Condition Duration",
+    "R_LNLBE_MED_PATHO": "Lumbar Nerve Lower Exposed to Median Pathology",
+    "R_LNLBE_APB_DENERV": "Lumbar Nerve Lower Thenar Muscle Denervation",
+    "R_LNLBE_APB_DE_REGEN": "Lumbar Nerve Lower Thenar Muscle Denervation Regeneration",
+    "R_LNLBE_APB_MALOSS": "Lumbar Nerve Lower Thenar Muscle Mass Loss",
+    "R_LNLBE_APB_MUDENS": "Lumbar Nerve Lower Thenar Muscle Unit Density",
+    "R_LNLBE_APB_MUSIZE": "Lumbar Nerve Lower Thenar Muscle Size",
+    "R_LNLBE_APB_NEUR_ACT": "Lumbar Nerve Lower Thenar Neuromuscular Activity",
+    "R_LNLBE_MEDD2_BLOCK_EW": "Lumbar Nerve Lower Showed Median Nerve Conduction Block in Electrical Wave",
+    "R_LNLBE_MEDD2_DIFSLOW_WD": "Lumbar Nerve Lower Showed Median Nerve Conduction Slowing with Denervation",
+    "R_LNLBE_MEDD2_DISP_EW": "Lumbar Nerve Lower Showed Median Nerve Dispersion in Electrical Wave",
+    "R_LNLBE_MEDD2_LD_EW": "Lumbar Nerve Lower Showed Median Nerve Latency Delay in Electrical Wave",
+    "R_LNLBE_MEDD2_RD_EW": "Root Level Neurological Lower Back Extremity Medical Loss Degree 2 Radiculopathy Electro Weakness",
+    "R_LNLBE_MEDD2_SALOSS_EW": "Root Level Neurological Lower Back Extremity Medical Loss Degree 2 Sensory And Loss Electro Weakness",
+    "R_LNLBE_MED_BLOCK": "Root Level Neurological Lower Back Extremity Medical Block",
+    "R_LNLBE_MED_DIFSLOW": "Root Level Neurological Lower Back Extremity Medical Differential Slowing",
+    "R_LNLLP_APB_DENERV": "Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Denervation",
+    "R_LNLLP_APB_DE_REGEN": "Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Denervation Regeneration",
+    "R_LNLLP_APB_MALOSS": "Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Muscle Atrophy Loss",
+    "R_LNLLP_APB_MUDENS": "Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Motor Unit Density",
+    "R_LNLLP_APB_MUSIZE": "Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Muscle Size",
+    "R_LNLLP_APB_NEUR_ACT": "Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Neural Activity",
+    "R_LNLT1_APB_DENERV": "Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Denervation",
+    "R_LNLT1_APB_DE_REGEN": "Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Denervation Regeneration",
+    "R_LNLT1_APB_MALOSS": "Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Muscle Atrophy Loss",
+    "R_LNLT1_APB_MUDENS": "Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Motor Unit Density",
+    "R_LNLT1_APB_MUSIZE": "Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Muscle Size",
+    "R_LNLT1_APB_NEUR_ACT": "Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Neural Activity",
+    "R_LNLT1_LP_APB_DENERV": "Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Denervation",
+    "R_LNLT1_LP_APB_DE_REGEN": "Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Denervation Regeneration",
+    "R_LNLT1_LP_APB_MALOSS": "Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Muscle Atrophy Loss",
+    "R_LNLT1_LP_APB_MUDENS": "Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Motor Unit Density",
+    "R_LNLT1_LP_APB_MUSIZE": "APB Motor Unit Size",
+    "R_LNLT1_LP_APB_NEUR_ACT": "APB Neurological Activity",
+    "R_LNLT1_LP_BE_APB_DENERV": "APB Denervation",
+    "R_LNLT1_LP_BE_APB_DE_REGEN": "APB Denervation with Regeneration",
+    "R_LNLT1_LP_BE_APB_MUDENS": "APB Motor Unit Density",
+    "R_LNLT1_LP_BE_APB_MUSIZE": "APB Muscle Fiber Size",
+    "R_LNLW_MED_SEV": "Median Nerve Lesion Severity",
+    "R_LNLW_MED_TIME": "Median Nerve Lesion Duration",
+    "R_LNLW_MED_PATHO": "Median Nerve Pathology Type",
+    "R_LNLW_MEDD2_BLOCK_WD": "Median Nerve Distal Block (Wrist Drop)",
+    "R_LNLW_MEDD2_LD_WD": "Median Nerve Lesion Degree (Wrist Drop)",
+    "R_LNLW_MEDD2_RD_WD": "Median Nerve Reaction Degree (Wrist Drop)",
+    "R_LNLW_MED_BLOCK": "Median Nerve Blockage",
+    "R_MEDD2_DISP_WD": "Median Nerve Distal Amplitude Dispersion (Wrist Drop)",
+    "R_MEDD2_EFFAXLOSS": "Effective Axonal Loss",
+    "R_MEDD2_ALLAMP_WD": "Overall Amplitude (Wrist Drop)",
+    "R_MEDD2_LSLOW_EW": "Latent Slowing (Elbow to Wrist)",
+    "R_MEDD2_DSLOW_EW": "Distal Slowing (Elbow to Wrist)",
+    "R_MEDD2_ALLCV_EW": "Overall Conduction Velocity (Elbow to Wrist)",
+    "R_MEDD2_LSLOW_WD": "Latent Slowing (Wrist Drop)",
+    "R_MEDD2_DSLOW_WD": "Distal Slowing in Wrist-to-Digit Segment",
+    "R_MEDD2_ALLCV_WD": "All Compound Velocity in Wrist-to-Digit Segment",
+    "R_MEDD2_DISP_EWD": "Distal Latency Dispersion in Elbow-to-Wrist-to-Digit Segment",
+    "R_MEDD2_BLOCK_EW": "Conduction Block in Elbow-to-Wrist Segment",
+    "R_MEDD2_AMPR_EW": "Amplitude Reduction in Elbow-to-Wrist Segment",
+    "R_MEDD2_AMP_WD": "Amplitude in Wrist-to-Digit Segment",
+    "R_MEDD2_BLOCK_WD": "Conduction Block in Wrist-to-Digit Segment",
+    "R_MEDD2_CV_EW": "Conduction Velocity in Elbow-to-Wrist Segment",
+    "R_MEDD2_CV_WD": "Conduction Velocity in Wrist-to-Digit Segment",
+    "R_MEDD2_DIFSLOW_EW": "Diffused Slowing in Elbow-to-Wrist Segment",
+    "R_MEDD2_DIFSLOW_WD": "Diffused Slowing in Wrist-to-Digit Segment",
+    "R_MEDD2_DISP_EW": "Dispersion in Elbow-to-Wrist Segment",
+    "R_MEDD2_SALOSS": "Sensory Amplitude Loss",
+    "R_MEDD2_LD_EW": "Latency Discrepancy in Elbow-to-Wrist Segment",
+    "R_MEDD2_LD_WD": "Latency Discrepancy in Wrist-to-Digit Segment",
+    "R_MEDD2_RD_EW": "Response Discrepancy in Elbow-to-Wrist Segment",
+    "R_MEDD2_RD_WD": "Response Discrepancy in Wrist-to-Digit Segment",
+    "R_MED_DCV_EW": "Decrement in Conduction Velocity in Elbow-to-Wrist Segment",
+    "R_MED_RDLDCV_EW": "Reduction in Latency and Conduction Velocity in Elbow-to-Wrist Segment",
+    "R_MED_ALLCV_EW": "All Compound Velocity in Elbow-to-Wrist Segment",
+    "R_MED_RDLDDEL": "Right Median Nerve Relative Distal Latency Difference in Delayed Response",
+    "R_MED_DCV_WA": "Right Median Nerve Distal Conduction Velocity With Anomalies",
+    "R_MED_ALLDEL_WA": "Right Median Nerve All Delayed Responses With Anomalies",
+    "R_MED_BLOCK_EW": "Right Median Nerve Conduction Block Severity in Elbow to Wrist segment",
+    "R_MED_AMPR_EW": "Right Median Nerve Amplitude Reduction in Elbow to Wrist segment",
+    "R_MED_AMP_WA": "Right Median Nerve Amplitude With Anomalies",
+    "R_MED_CV_EW": "Right Median Nerve Conduction Velocity in Elbow to Wrist segment",
+    "R_MED_DIFSLOW_EW": "Right Median Nerve Diffuse Slowing in Elbow to Wrist segment",
+    "R_MED_DIFSLOW_WA": "Right Median Nerve Diffuse Slowing With Anomalies",
+    "R_MED_LAT_WA": "Right Median Nerve Latency With Anomalies",
+    "R_MED_LD_EW": "Right Median Nerve Latency Delay in Elbow to Wrist segment",
+    "R_MED_LD_WA": "Right Median Nerve Latency Delay With Anomalies",
+    "R_MED_RD_EW": "Right Median Nerve Relative Delay in Elbow to Wrist segment",
+    "R_MED_RD_WA": "Right Median Nerve Relative Delay With Anomalies",
+    "R_MYOP_MYDY_APB_DENERV": "Right Myopathy and Myopathy-like Denervation in APB (Abductor Pollicis Brevis) Muscle",
+    "R_NMT_APB_DENERV": "Right NeuroMuscular Transmission Abnormalities with Denervation in APB Muscle",
+    "R_MYOP_MYDY_APB_MUDENS": "Right Myopathy and Myopathy-like MU (Motor Unit) Density in APB Muscle",
+    "R_MYAS_APB_MUDENS": "Right Myasthenic Syndrome Motor Unit Density in APB Muscle",
+    "R_MYDY_APB_DENERV": "Right Myopathic Denervation in APB Muscle",
+    "R_MYDY_APB_DE_REGEN": "Right Myopathic Denervation Regeneration in APB Muscle",
+    "R_MYDY_APB_MUDENS": "Recruitment Density of Motor Units in Dynamic EMG of APB",
+    "R_MYDY_APB_MUSIZE": "Motor Unit Size in Dynamic EMG of APB",
+    "R_MYOP_APB_DENERV": "Denervation Degree in Myopathic EMG of APB",
+    "R_MYOP_APB_DE_REGEN": "Denervation-Regeneration Evidence in Myopathic EMG of APB",
+    "R_MYOP_APB_MUDENS": "Motor Unit Density in Myopathic EMG of APB",
+    "R_MYOP_APB_MUSIZE": "Motor Unit Size in Myopathic EMG of APB"
+  },
+  "states": {
+    "DIFFN_DISTR": [
+      "DIST",
+      "PROX",
+      "RANDOM"
+    ],
+    "DIFFN_SEV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "DIFFN_TYPE": [
+      "MOTOR",
+      "MIXED",
+      "SENS"
+    ],
+    "DIFFN_MOT_SEV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "DIFFN_M_SEV_DIST": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "DIFFN_M_SEV_PROX": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "DIFFN_PATHO": [
+      "DEMY",
+      "BLOCK",
+      "AXONAL",
+      "V_E_REIN",
+      "E_REIN"
+    ],
+    "DIFFN_SENS_SEV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "DIFFN_S_SEV_DIST": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "DIFFN_TIME": [
+      "ACUTE",
+      "SUBACUTE",
+      "CHRONIC",
+      "OLD"
+    ],
+    "R_APB_EFFMUS": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE",
+      "OTHER"
+    ],
+    "R_APB_MULOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL",
+      "OTHER"
+    ],
+    "R_APB_ALLAMP_WA": [
+      "ZERO",
+      "A0_01",
+      "A0_10",
+      "A0_30",
+      "A0_70",
+      "A1_00",
+      "A2_00",
+      "A4_00",
+      "A8_00"
+    ],
+    "R_MUSCLE_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNL_DIFFN_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNL_DIFFN_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_MYOP_MYDY_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_APB_NMT": [
+      "NO",
+      "MOD_PRE",
+      "SEV_PRE",
+      "MLD_POST",
+      "MOD_POST",
+      "SEV_POST",
+      "MIXED"
+    ],
+    "R_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE",
+      "OTHER"
+    ],
+    "R_APB_VOL_ACT": [
+      "NORMAL",
+      "REDUCED",
+      "V_RED",
+      "ABSENT"
+    ],
+    "R_APB_FORCE": [
+      "5",
+      "4",
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "R_LNLT1_LP_BE_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_DIFFN_LNLW_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL",
+      "OTHER"
+    ],
+    "R_LNL_DIFFN_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_MUSCLE_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_MED_BLOCK_WA": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_APB_MUPAMP": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE",
+      "OTHER"
+    ],
+    "R_APB_MUPDUR": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE",
+      "OTHER"
+    ],
+    "R_APB_MUPINSTAB": [
+      "NO",
+      "YES"
+    ],
+    "R_APB_MUPSATEL": [
+      "NO",
+      "YES"
+    ],
+    "R_APB_MUSCLE_VOL": [
+      "ATROPHIC",
+      "NORMAL"
+    ],
+    "R_MYOP_MYDY_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_LNL_DIFFN_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_APB_MVA_AMP": [
+      "INCR",
+      "NORMAL",
+      "REDUCED"
+    ],
+    "R_APB_MVA_RECRUIT": [
+      "FULL",
+      "REDUCED",
+      "DISCRETE",
+      "NO_UNITS"
+    ],
+    "R_LNLT1_LP_BE_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_DIFFN_LNLW_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_DE_REGEN_APB_NMT": [
+      "NO",
+      "MOD_PRE",
+      "SEV_PRE",
+      "MLD_POST",
+      "MOD_POST",
+      "SEV_POST",
+      "MIXED"
+    ],
+    "R_MYAS_APB_NMT": [
+      "NO",
+      "MOD_PRE",
+      "SEV_PRE",
+      "MLD_POST",
+      "MOD_POST",
+      "SEV_POST",
+      "MIXED"
+    ],
+    "R_APB_QUAL_MUPAMP": [
+      "V_RED",
+      "REDUCED",
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_APB_QUAL_MUPDUR": [
+      "SMALL",
+      "NORMAL",
+      "INCR"
+    ],
+    "R_APB_QUAN_MUPPOLY": [
+      "__12_",
+      "12_24_",
+      "__24_"
+    ],
+    "R_APB_QUAL_MUPPOLY": [
+      "NORMAL",
+      "INCR"
+    ],
+    "R_APB_QUAN_MUPAMP": [
+      "UV34",
+      "UV44",
+      "UV58",
+      "UV74",
+      "UV94",
+      "UV122",
+      "UV156",
+      "UV200",
+      "UV260",
+      "UV330",
+      "UV420",
+      "UV540",
+      "UV700",
+      "UV900",
+      "UV1150",
+      "UV1480",
+      "UV1900",
+      "UV2440",
+      "UV3130",
+      "UV4020"
+    ],
+    "R_APB_QUAN_MUPDUR": [
+      "MS3",
+      "MS4",
+      "MS5",
+      "MS6",
+      "MS7",
+      "MS8",
+      "MS9",
+      "MS10",
+      "MS11",
+      "MS12",
+      "MS13",
+      "MS14",
+      "MS15",
+      "MS16",
+      "MS17",
+      "MS18",
+      "MS19",
+      "MS20",
+      "MS_20"
+    ],
+    "R_APB_REPSTIM_CMAPAMP": [
+      "MV_000",
+      "MV_032",
+      "MV_044",
+      "MV_063",
+      "MV_088",
+      "MV_13",
+      "MV_18",
+      "MV_25",
+      "MV_35",
+      "MV_5",
+      "MV_71",
+      "MV1",
+      "MV1_4",
+      "MV2",
+      "MV2_8",
+      "MV4",
+      "MV5_6",
+      "MV8",
+      "MV11_3",
+      "MV16",
+      "MV22_6"
+    ],
+    "R_APB_REPSTIM_DECR": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "INCON"
+    ],
+    "R_APB_REPSTIM_FACILI": [
+      "NO",
+      "MOD",
+      "SEV",
+      "REDUCED"
+    ],
+    "R_APB_REPSTIM_POST_DECR": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "INCON"
+    ],
+    "R_APB_SF_DENSITY": [
+      "__2SD",
+      "2_4SD",
+      "__4SD"
+    ],
+    "R_APB_SF_JITTER": [
+      "NORMAL",
+      "2_5",
+      "5_10",
+      "__10"
+    ],
+    "R_APB_SPONT_DENERV_ACT": [
+      "NO",
+      "SOME",
+      "MOD",
+      "ABUNDANT"
+    ],
+    "R_APB_SPONT_HF_DISCH": [
+      "NO",
+      "YES"
+    ],
+    "R_APB_SPONT_INS_ACT": [
+      "NORMAL",
+      "INCR"
+    ],
+    "R_APB_SPONT_NEUR_DISCH": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_APB_TA_CONCL": [
+      "__5ABOVE",
+      "2_5ABOVE",
+      "NORMAL",
+      "2_5BELOW",
+      "__5BELOW",
+      "OTHER"
+    ],
+    "R_DIFFN_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_DIFFN_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_DIFFN_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_DIFFN_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_DIFFN_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_DIFFN_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_LNLW_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_DIFFN_LNLW_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLW_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_DIFFN_LNLW_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_LNLW_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLW_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_DIFFN_LNLW_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_LNLW_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_DIFFN_LNLW_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_LNLW_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_LNLW_MEDD2_DISP_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_DIFFN_MEDD2_DISP": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_DIFFN_LNLW_MEDD2_DISP_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLW_MEDD2_SALOSS_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_DIFFN_MEDD2_SALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_DIFFN_LNLW_MEDD2_SALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_DIFFN_MEDD2_BLOCK": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_DIFFN_MEDD2_DIFSLOW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_DIFFN_MED_BLOCK": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_DIFFN_MED_DIFSLOW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLBE_MED_SEV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLBE_MED_TIME": [
+      "ACUTE",
+      "SUBACUTE",
+      "CHRONIC",
+      "OLD"
+    ],
+    "R_LNLBE_MED_PATHO": [
+      "DEMY",
+      "BLOCK",
+      "AXONAL",
+      "V_E_REIN",
+      "E_REIN"
+    ],
+    "R_LNLBE_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLBE_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_LNLBE_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLBE_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_LNLBE_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_LNLBE_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_LNLBE_MEDD2_BLOCK_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLBE_MEDD2_DIFSLOW_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLBE_MEDD2_DISP_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLBE_MEDD2_LD_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLBE_MEDD2_RD_EW": [
+      "NO",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLBE_MEDD2_SALOSS_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLBE_MED_BLOCK": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLBE_MED_DIFSLOW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLLP_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLLP_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_LNLLP_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLLP_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_LNLLP_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_LNLLP_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_LNLT1_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLT1_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_LNLT1_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLT1_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_LNLT1_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_LNLT1_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_LNLT1_LP_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLT1_LP_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_LNLT1_LP_APB_MALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLT1_LP_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_LNLT1_LP_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_LNLT1_LP_APB_NEUR_ACT": [
+      "NO",
+      "FASCIC",
+      "NEUROMYO",
+      "MYOKYMIA",
+      "TETANUS",
+      "OTHER"
+    ],
+    "R_LNLT1_LP_BE_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLT1_LP_BE_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_LNLT1_LP_BE_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_LNLT1_LP_BE_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_LNLW_MED_SEV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLW_MED_TIME": [
+      "ACUTE",
+      "SUBACUTE",
+      "CHRONIC",
+      "OLD"
+    ],
+    "R_LNLW_MED_PATHO": [
+      "DEMY",
+      "BLOCK",
+      "AXONAL",
+      "V_E_REIN",
+      "E_REIN"
+    ],
+    "R_LNLW_MEDD2_BLOCK_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_LNLW_MEDD2_LD_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLW_MEDD2_RD_WD": [
+      "NO",
+      "MOD",
+      "SEV"
+    ],
+    "R_LNLW_MED_BLOCK": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_MEDD2_DISP_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MEDD2_EFFAXLOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_MEDD2_ALLAMP_WD": [
+      "ZERO",
+      "A0_01",
+      "A0_10",
+      "A0_30",
+      "A0_70",
+      "A1_00"
+    ],
+    "R_MEDD2_LSLOW_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "V_SEV"
+    ],
+    "R_MEDD2_DSLOW_EW": [
+      "M_S60",
+      "M_S52",
+      "M_S44",
+      "M_S36",
+      "M_S28",
+      "M_S20",
+      "M_S14",
+      "M_S08",
+      "M_S00"
+    ],
+    "R_MEDD2_ALLCV_EW": [
+      "M_S60",
+      "M_S52",
+      "M_S44",
+      "M_S36",
+      "M_S28",
+      "M_S20",
+      "M_S14",
+      "M_S08",
+      "M_S00"
+    ],
+    "R_MEDD2_LSLOW_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "V_SEV"
+    ],
+    "R_MEDD2_DSLOW_WD": [
+      "M_S60",
+      "M_S52",
+      "M_S44",
+      "M_S36",
+      "M_S28",
+      "M_S20",
+      "M_S14",
+      "M_S08",
+      "M_S00"
+    ],
+    "R_MEDD2_ALLCV_WD": [
+      "M_S60",
+      "M_S52",
+      "M_S44",
+      "M_S36",
+      "M_S28",
+      "M_S20",
+      "M_S14",
+      "M_S08",
+      "M_S00"
+    ],
+    "R_MEDD2_DISP_EWD": [
+      "R0_15",
+      "R0_25",
+      "R0_35",
+      "R0_45",
+      "R0_55",
+      "R0_65",
+      "R0_75",
+      "R0_85",
+      "R0_95"
+    ],
+    "R_MEDD2_BLOCK_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_MEDD2_AMPR_EW": [
+      "R0_0",
+      "R0_1",
+      "R0_2",
+      "R0_3",
+      "R0_4",
+      "R0_5",
+      "R0_6",
+      "R0_7",
+      "R0_8",
+      "R0_9",
+      "R1_0",
+      "R_1_1"
+    ],
+    "R_MEDD2_AMP_WD": [
+      "UV_0_63",
+      "UV0_88",
+      "UV1_25",
+      "UV1_77",
+      "UV2_50",
+      "UV3_50",
+      "UV5_00",
+      "UV7_10",
+      "UV10_0",
+      "UV14_0",
+      "UV20_0",
+      "UV28_0",
+      "UV40_0",
+      "UV57_0",
+      "UV_80_0"
+    ],
+    "R_MEDD2_BLOCK_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_MEDD2_CV_EW": [
+      "M_S00",
+      "M_S04",
+      "M_S08",
+      "M_S12",
+      "M_S16",
+      "M_S20",
+      "M_S24",
+      "M_S28",
+      "M_S32",
+      "M_S36",
+      "M_S40",
+      "M_S44",
+      "M_S48",
+      "M_S52",
+      "M_S56",
+      "M_S60",
+      "M_S64",
+      "M_S68",
+      "M_S72",
+      "M_S_76"
+    ],
+    "R_MEDD2_CV_WD": [
+      "M_S00",
+      "M_S04",
+      "M_S08",
+      "M_S12",
+      "M_S16",
+      "M_S20",
+      "M_S24",
+      "M_S28",
+      "M_S32",
+      "M_S36",
+      "M_S40",
+      "M_S44",
+      "M_S48",
+      "M_S52",
+      "M_S56",
+      "M_S60",
+      "M_S64",
+      "M_S68",
+      "M_S_72"
+    ],
+    "R_MEDD2_DIFSLOW_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MEDD2_DIFSLOW_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MEDD2_DISP_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MEDD2_SALOSS": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_MEDD2_LD_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MEDD2_LD_WD": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MEDD2_RD_EW": [
+      "NO",
+      "MOD",
+      "SEV"
+    ],
+    "R_MEDD2_RD_WD": [
+      "NO",
+      "MOD",
+      "SEV"
+    ],
+    "R_MED_DCV_EW": [
+      "M_S60",
+      "M_S56",
+      "M_S52",
+      "M_S44",
+      "M_S36",
+      "M_S28",
+      "M_S20",
+      "M_S14",
+      "M_S08",
+      "M_S00"
+    ],
+    "R_MED_RDLDCV_EW": [
+      "M_S60",
+      "M_S52",
+      "M_S44",
+      "M_S27",
+      "M_S15",
+      "M_S07"
+    ],
+    "R_MED_ALLCV_EW": [
+      "M_S60",
+      "M_S56",
+      "M_S52",
+      "M_S44",
+      "M_S36",
+      "M_S28",
+      "M_S20",
+      "M_S14",
+      "M_S08",
+      "M_S00"
+    ],
+    "R_MED_RDLDDEL": [
+      "MS3_1",
+      "MS3_9",
+      "MS4_7",
+      "MS10_1",
+      "MS20_1"
+    ],
+    "R_MED_DCV_WA": [
+      "M_S60",
+      "M_S52",
+      "M_S44",
+      "M_S36",
+      "M_S28",
+      "M_S20",
+      "M_S14",
+      "M_S08",
+      "M_S00"
+    ],
+    "R_MED_ALLDEL_WA": [
+      "MS0_0",
+      "MS0_4",
+      "MS0_8",
+      "MS1_6",
+      "MS3_2",
+      "MS6_4",
+      "MS12_8",
+      "MS25_6",
+      "INFIN"
+    ],
+    "R_MED_BLOCK_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV",
+      "TOTAL"
+    ],
+    "R_MED_AMPR_EW": [
+      "R_1_1",
+      "R1_0",
+      "R0_9",
+      "R0_8",
+      "R0_7",
+      "R0_6",
+      "R0_5",
+      "R0_4",
+      "R0_3",
+      "R0_2",
+      "R0_1",
+      "R0_0"
+    ],
+    "R_MED_AMP_WA": [
+      "MV_000",
+      "MV_13",
+      "MV_18",
+      "MV_25",
+      "MV_35",
+      "MV_5",
+      "MV_71",
+      "MV1",
+      "MV1_4",
+      "MV2",
+      "MV2_8",
+      "MV4",
+      "MV5_6",
+      "MV8",
+      "MV11_3",
+      "MV16",
+      "MV22_6"
+    ],
+    "R_MED_CV_EW": [
+      "M_S00",
+      "M_S04",
+      "M_S08",
+      "M_S12",
+      "M_S16",
+      "M_S20",
+      "M_S24",
+      "M_S28",
+      "M_S32",
+      "M_S36",
+      "M_S40",
+      "M_S44",
+      "M_S48",
+      "M_S52",
+      "M_S56",
+      "M_S60",
+      "M_S64",
+      "M_S68",
+      "M_S72"
+    ],
+    "R_MED_DIFSLOW_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MED_DIFSLOW_WA": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MED_LAT_WA": [
+      "MS2_3",
+      "MS2_7",
+      "MS3_1",
+      "MS3_5",
+      "MS3_9",
+      "MS4_3",
+      "MS4_7",
+      "MS5_3",
+      "MS5_9",
+      "MS6_5",
+      "MS7_1",
+      "MS8_0",
+      "MS9_0",
+      "MS10_0",
+      "MS12_0",
+      "MS14_0",
+      "MS16_0",
+      "MS18_0",
+      "INFIN"
+    ],
+    "R_MED_LD_EW": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MED_LD_WA": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MED_RD_EW": [
+      "NO",
+      "MOD",
+      "SEV"
+    ],
+    "R_MED_RD_WA": [
+      "NO",
+      "MOD",
+      "SEV"
+    ],
+    "R_MYOP_MYDY_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_NMT_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MYOP_MYDY_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_MYAS_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_MYDY_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MYDY_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_MYDY_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_MYDY_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ],
+    "R_MYOP_APB_DENERV": [
+      "NO",
+      "MILD",
+      "MOD",
+      "SEV"
+    ],
+    "R_MYOP_APB_DE_REGEN": [
+      "NO",
+      "YES"
+    ],
+    "R_MYOP_APB_MUDENS": [
+      "NORMAL",
+      "INCR",
+      "V_INCR"
+    ],
+    "R_MYOP_APB_MUSIZE": [
+      "V_SMALL",
+      "SMALL",
+      "NORMAL",
+      "INCR",
+      "LARGE",
+      "V_LARGE"
+    ]
+  },
+  "structure": [
+    [
+      "R_LNLT1_APB_DENERV",
+      "R_LNLT1_LP_APB_DENERV"
+    ],
+    [
+      "R_LNLT1_APB_NEUR_ACT",
+      "R_LNLT1_LP_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLT1_APB_MUDENS",
+      "R_LNLT1_LP_APB_MUDENS"
+    ],
+    [
+      "R_LNLT1_APB_DE_REGEN",
+      "R_LNLT1_LP_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLT1_APB_MUSIZE",
+      "R_LNLT1_LP_APB_MUSIZE"
+    ],
+    [
+      "R_LNLT1_APB_MALOSS",
+      "R_LNLT1_LP_APB_MALOSS"
+    ],
+    [
+      "DIFFN_TYPE",
+      "DIFFN_MOT_SEV"
+    ],
+    [
+      "DIFFN_TYPE",
+      "DIFFN_SENS_SEV"
+    ],
+    [
+      "DIFFN_SEV",
+      "DIFFN_MOT_SEV"
+    ],
+    [
+      "DIFFN_SEV",
+      "DIFFN_SENS_SEV"
+    ],
+    [
+      "DIFFN_MOT_SEV",
+      "DIFFN_M_SEV_PROX"
+    ],
+    [
+      "DIFFN_MOT_SEV",
+      "DIFFN_M_SEV_DIST"
+    ],
+    [
+      "DIFFN_DISTR",
+      "DIFFN_M_SEV_PROX"
+    ],
+    [
+      "DIFFN_DISTR",
+      "DIFFN_M_SEV_DIST"
+    ],
+    [
+      "DIFFN_DISTR",
+      "DIFFN_S_SEV_DIST"
+    ],
+    [
+      "DIFFN_SENS_SEV",
+      "DIFFN_S_SEV_DIST"
+    ],
+    [
+      "R_LNLLP_APB_DENERV",
+      "R_LNLT1_LP_APB_DENERV"
+    ],
+    [
+      "R_LNLLP_APB_NEUR_ACT",
+      "R_LNLT1_LP_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLLP_APB_MUDENS",
+      "R_LNLT1_LP_APB_MUDENS"
+    ],
+    [
+      "R_LNLLP_APB_DE_REGEN",
+      "R_LNLT1_LP_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLW_MED_TIME",
+      "R_LNLW_APB_DENERV"
+    ],
+    [
+      "R_LNLW_MED_TIME",
+      "R_LNLW_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLW_MED_TIME",
+      "R_LNLW_APB_MUDENS"
+    ],
+    [
+      "R_LNLW_MED_TIME",
+      "R_LNLW_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLW_MED_TIME",
+      "R_LNLW_APB_MUSIZE"
+    ],
+    [
+      "DIFFN_TIME",
+      "R_DIFFN_APB_DENERV"
+    ],
+    [
+      "DIFFN_TIME",
+      "R_DIFFN_APB_NEUR_ACT"
+    ],
+    [
+      "DIFFN_TIME",
+      "R_DIFFN_APB_MUDENS"
+    ],
+    [
+      "DIFFN_TIME",
+      "R_DIFFN_APB_DE_REGEN"
+    ],
+    [
+      "DIFFN_TIME",
+      "R_DIFFN_APB_MUSIZE"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_APB_DENERV"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_APB_NEUR_ACT"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_APB_MUDENS"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_APB_DE_REGEN"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_APB_MUSIZE"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_APB_MALOSS"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_MED_DIFSLOW"
+    ],
+    [
+      "DIFFN_M_SEV_DIST",
+      "R_DIFFN_MED_BLOCK"
+    ],
+    [
+      "R_LNLBE_MED_TIME",
+      "R_LNLBE_APB_DENERV"
+    ],
+    [
+      "R_LNLBE_MED_TIME",
+      "R_LNLBE_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLBE_MED_TIME",
+      "R_LNLBE_APB_MUDENS"
+    ],
+    [
+      "R_LNLBE_MED_TIME",
+      "R_LNLBE_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLBE_MED_TIME",
+      "R_LNLBE_APB_MUSIZE"
+    ],
+    [
+      "R_LNLLP_APB_MUSIZE",
+      "R_LNLT1_LP_APB_MUSIZE"
+    ],
+    [
+      "R_LNLLP_APB_MALOSS",
+      "R_LNLT1_LP_APB_MALOSS"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_APB_DENERV"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_APB_MUDENS"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_APB_DE_REGEN"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_MEDD2_SALOSS"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_APB_MUSIZE"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_APB_MALOSS"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_MED_DIFSLOW"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_MED_BLOCK"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_MEDD2_DIFSLOW"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_MEDD2_BLOCK"
+    ],
+    [
+      "DIFFN_PATHO",
+      "R_DIFFN_MEDD2_DISP"
+    ],
+    [
+      "DIFFN_S_SEV_DIST",
+      "R_DIFFN_MEDD2_SALOSS"
+    ],
+    [
+      "DIFFN_S_SEV_DIST",
+      "R_DIFFN_MEDD2_DIFSLOW"
+    ],
+    [
+      "DIFFN_S_SEV_DIST",
+      "R_DIFFN_MEDD2_BLOCK"
+    ],
+    [
+      "DIFFN_S_SEV_DIST",
+      "R_DIFFN_MEDD2_DISP"
+    ],
+    [
+      "R_MYDY_APB_DENERV",
+      "R_MYOP_MYDY_APB_DENERV"
+    ],
+    [
+      "R_MYOP_APB_DENERV",
+      "R_MYOP_MYDY_APB_DENERV"
+    ],
+    [
+      "R_LNLW_APB_DENERV",
+      "R_DIFFN_LNLW_APB_DENERV"
+    ],
+    [
+      "R_DIFFN_APB_DENERV",
+      "R_DIFFN_LNLW_APB_DENERV"
+    ],
+    [
+      "R_LNLBE_APB_DENERV",
+      "R_LNLT1_LP_BE_APB_DENERV"
+    ],
+    [
+      "R_LNLT1_LP_APB_DENERV",
+      "R_LNLT1_LP_BE_APB_DENERV"
+    ],
+    [
+      "R_LNLW_APB_NEUR_ACT",
+      "R_DIFFN_LNLW_APB_NEUR_ACT"
+    ],
+    [
+      "R_DIFFN_APB_NEUR_ACT",
+      "R_DIFFN_LNLW_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLBE_APB_NEUR_ACT",
+      "R_LNLT1_LP_BE_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLT1_LP_APB_NEUR_ACT",
+      "R_LNLT1_LP_BE_APB_NEUR_ACT"
+    ],
+    [
+      "R_MYDY_APB_MUDENS",
+      "R_MYOP_MYDY_APB_MUDENS"
+    ],
+    [
+      "R_MYOP_APB_MUDENS",
+      "R_MYOP_MYDY_APB_MUDENS"
+    ],
+    [
+      "R_LNLW_APB_MUDENS",
+      "R_DIFFN_LNLW_APB_MUDENS"
+    ],
+    [
+      "R_DIFFN_APB_MUDENS",
+      "R_DIFFN_LNLW_APB_MUDENS"
+    ],
+    [
+      "R_LNLBE_APB_MUDENS",
+      "R_LNLT1_LP_BE_APB_MUDENS"
+    ],
+    [
+      "R_LNLT1_LP_APB_MUDENS",
+      "R_LNLT1_LP_BE_APB_MUDENS"
+    ],
+    [
+      "R_MYDY_APB_DE_REGEN",
+      "R_MYOP_MYDY_APB_DE_REGEN"
+    ],
+    [
+      "R_MYOP_APB_DE_REGEN",
+      "R_MYOP_MYDY_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLW_APB_DE_REGEN",
+      "R_DIFFN_LNLW_APB_DE_REGEN"
+    ],
+    [
+      "R_DIFFN_APB_DE_REGEN",
+      "R_DIFFN_LNLW_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLBE_APB_DE_REGEN",
+      "R_LNLT1_LP_BE_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLT1_LP_APB_DE_REGEN",
+      "R_LNLT1_LP_BE_APB_DE_REGEN"
+    ],
+    [
+      "R_MYOP_APB_MUSIZE",
+      "R_MYOP_MYDY_APB_MUSIZE"
+    ],
+    [
+      "R_MYDY_APB_MUSIZE",
+      "R_MYOP_MYDY_APB_MUSIZE"
+    ],
+    [
+      "R_LNLW_MEDD2_DISP_WD",
+      "R_DIFFN_LNLW_MEDD2_DISP_WD"
+    ],
+    [
+      "R_DIFFN_MEDD2_SALOSS",
+      "R_DIFFN_LNLW_MEDD2_SALOSS"
+    ],
+    [
+      "R_LNLW_MEDD2_SALOSS_WD",
+      "R_DIFFN_LNLW_MEDD2_SALOSS"
+    ],
+    [
+      "R_NMT_APB_DENERV",
+      "R_MUSCLE_APB_DENERV"
+    ],
+    [
+      "R_MYOP_MYDY_APB_DENERV",
+      "R_MUSCLE_APB_DENERV"
+    ],
+    [
+      "R_DIFFN_LNLW_APB_DENERV",
+      "R_LNL_DIFFN_APB_DENERV"
+    ],
+    [
+      "R_LNLT1_LP_BE_APB_DENERV",
+      "R_LNL_DIFFN_APB_DENERV"
+    ],
+    [
+      "R_MYAS_APB_MUDENS",
+      "R_MUSCLE_APB_MUDENS"
+    ],
+    [
+      "R_MYOP_MYDY_APB_MUDENS",
+      "R_MUSCLE_APB_MUDENS"
+    ],
+    [
+      "R_DIFFN_LNLW_APB_MUDENS",
+      "R_LNL_DIFFN_APB_MUDENS"
+    ],
+    [
+      "R_LNLT1_LP_BE_APB_MUDENS",
+      "R_LNL_DIFFN_APB_MUDENS"
+    ],
+    [
+      "R_DIFFN_LNLW_APB_DE_REGEN",
+      "R_LNL_DIFFN_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLT1_LP_BE_APB_DE_REGEN",
+      "R_LNL_DIFFN_APB_DE_REGEN"
+    ],
+    [
+      "R_DIFFN_APB_MUSIZE",
+      "R_DIFFN_LNLW_APB_MUSIZE"
+    ],
+    [
+      "R_LNLW_APB_MUSIZE",
+      "R_DIFFN_LNLW_APB_MUSIZE"
+    ],
+    [
+      "R_DIFFN_APB_MALOSS",
+      "R_DIFFN_LNLW_APB_MALOSS"
+    ],
+    [
+      "R_LNLW_APB_MALOSS",
+      "R_DIFFN_LNLW_APB_MALOSS"
+    ],
+    [
+      "R_LNLT1_LP_APB_MUSIZE",
+      "R_LNLT1_LP_BE_APB_MUSIZE"
+    ],
+    [
+      "R_LNLBE_APB_MUSIZE",
+      "R_LNLT1_LP_BE_APB_MUSIZE"
+    ],
+    [
+      "R_LNLBE_APB_MALOSS",
+      "R_LNLT1_LP_BE_APB_MALOSS"
+    ],
+    [
+      "R_LNLT1_LP_APB_MALOSS",
+      "R_LNLT1_LP_BE_APB_MALOSS"
+    ],
+    [
+      "R_LNLT1_LP_BE_APB_MUSIZE",
+      "R_LNL_DIFFN_APB_MUSIZE"
+    ],
+    [
+      "R_DIFFN_LNLW_APB_MUSIZE",
+      "R_LNL_DIFFN_APB_MUSIZE"
+    ],
+    [
+      "R_LNL_DIFFN_APB_DENERV",
+      "R_APB_DENERV"
+    ],
+    [
+      "R_MUSCLE_APB_DENERV",
+      "R_APB_DENERV"
+    ],
+    [
+      "R_DIFFN_LNLW_APB_NEUR_ACT",
+      "R_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLT1_LP_BE_APB_NEUR_ACT",
+      "R_APB_NEUR_ACT"
+    ],
+    [
+      "R_MUSCLE_APB_MUDENS",
+      "R_APB_MUDENS"
+    ],
+    [
+      "R_LNL_DIFFN_APB_MUDENS",
+      "R_APB_MUDENS"
+    ],
+    [
+      "R_MYOP_MYDY_APB_DE_REGEN",
+      "R_APB_DE_REGEN"
+    ],
+    [
+      "R_LNL_DIFFN_APB_DE_REGEN",
+      "R_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_APB_DENERV"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_APB_MUDENS"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_MEDD2_DISP_WD"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_MEDD2_SALOSS_WD"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_APB_MUSIZE"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_APB_MALOSS"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_MED_BLOCK"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_MEDD2_LD_WD"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_LNLW_MEDD2_BLOCK_WD"
+    ],
+    [
+      "R_LNLW_MED_SEV",
+      "R_MED_LD_WA"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_APB_DENERV"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_APB_MUDENS"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_MEDD2_DISP_WD"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_MEDD2_SALOSS_WD"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_APB_MUSIZE"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_APB_MALOSS"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_MED_BLOCK"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_MEDD2_RD_WD"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_MEDD2_LD_WD"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_LNLW_MEDD2_BLOCK_WD"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_MED_RD_WA"
+    ],
+    [
+      "R_LNLW_MED_PATHO",
+      "R_MED_LD_WA"
+    ],
+    [
+      "R_LNLBE_MED_DIFSLOW",
+      "R_MED_DIFSLOW_WA"
+    ],
+    [
+      "R_LNLW_MED_BLOCK",
+      "R_MED_BLOCK_WA"
+    ],
+    [
+      "R_MYAS_APB_NMT",
+      "R_APB_NMT"
+    ],
+    [
+      "R_DE_REGEN_APB_NMT",
+      "R_APB_NMT"
+    ],
+    [
+      "R_LNL_DIFFN_APB_MUSIZE",
+      "R_APB_MUSIZE"
+    ],
+    [
+      "R_MYOP_MYDY_APB_MUSIZE",
+      "R_APB_MUSIZE"
+    ],
+    [
+      "R_DIFFN_LNLW_APB_MALOSS",
+      "R_APB_MALOSS"
+    ],
+    [
+      "R_LNLT1_LP_BE_APB_MALOSS",
+      "R_APB_MALOSS"
+    ],
+    [
+      "R_DIFFN_MED_DIFSLOW",
+      "R_MED_DIFSLOW_WA"
+    ],
+    [
+      "R_DIFFN_MED_DIFSLOW",
+      "R_MED_DIFSLOW_EW"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_APB_DENERV"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_APB_NEUR_ACT"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_APB_MUDENS"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_APB_MUSIZE"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_APB_MALOSS"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_MED_BLOCK"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_MEDD2_SALOSS_EW"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_MEDD2_LD_EW"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_MEDD2_BLOCK_EW"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_LNLBE_MEDD2_DISP_EW"
+    ],
+    [
+      "R_LNLBE_MED_SEV",
+      "R_MED_LD_EW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_APB_DENERV"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_APB_MUDENS"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_APB_DE_REGEN"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_APB_MUSIZE"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_APB_MALOSS"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MED_DIFSLOW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MED_BLOCK"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MEDD2_DIFSLOW_WD"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MEDD2_SALOSS_EW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MEDD2_RD_EW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MEDD2_LD_EW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MEDD2_BLOCK_EW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_LNLBE_MEDD2_DISP_EW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_MED_RD_EW"
+    ],
+    [
+      "R_LNLBE_MED_PATHO",
+      "R_MED_LD_EW"
+    ],
+    [
+      "R_LNLBE_MED_BLOCK",
+      "R_MED_BLOCK_EW"
+    ],
+    [
+      "R_DIFFN_MED_BLOCK",
+      "R_MED_BLOCK_WA"
+    ],
+    [
+      "R_DIFFN_MED_BLOCK",
+      "R_MED_BLOCK_EW"
+    ],
+    [
+      "R_LNLW_MEDD2_RD_WD",
+      "R_MEDD2_RD_WD"
+    ],
+    [
+      "R_LNLW_MEDD2_LD_WD",
+      "R_MEDD2_LD_WD"
+    ],
+    [
+      "R_LNLBE_MEDD2_DIFSLOW_WD",
+      "R_MEDD2_DIFSLOW_WD"
+    ],
+    [
+      "R_LNLW_MEDD2_BLOCK_WD",
+      "R_MEDD2_BLOCK_WD"
+    ],
+    [
+      "R_DIFFN_LNLW_MEDD2_DISP_WD",
+      "R_MEDD2_DISP_WD"
+    ],
+    [
+      "R_LNLBE_MEDD2_SALOSS_EW",
+      "R_MEDD2_SALOSS"
+    ],
+    [
+      "R_DIFFN_LNLW_MEDD2_SALOSS",
+      "R_MEDD2_SALOSS"
+    ],
+    [
+      "R_DIFFN_MEDD2_DIFSLOW",
+      "R_MEDD2_DIFSLOW_WD"
+    ],
+    [
+      "R_DIFFN_MEDD2_DIFSLOW",
+      "R_MEDD2_DIFSLOW_EW"
+    ],
+    [
+      "R_LNLBE_MEDD2_RD_EW",
+      "R_MEDD2_RD_EW"
+    ],
+    [
+      "R_LNLBE_MEDD2_LD_EW",
+      "R_MEDD2_LD_EW"
+    ],
+    [
+      "R_LNLBE_MEDD2_BLOCK_EW",
+      "R_MEDD2_BLOCK_EW"
+    ],
+    [
+      "R_DIFFN_MEDD2_BLOCK",
+      "R_MEDD2_BLOCK_WD"
+    ],
+    [
+      "R_DIFFN_MEDD2_BLOCK",
+      "R_MEDD2_BLOCK_EW"
+    ],
+    [
+      "R_LNLBE_MEDD2_DISP_EW",
+      "R_MEDD2_DISP_EW"
+    ],
+    [
+      "R_DIFFN_MEDD2_DISP",
+      "R_DIFFN_LNLW_MEDD2_DISP_WD"
+    ],
+    [
+      "R_DIFFN_MEDD2_DISP",
+      "R_MEDD2_DISP_EW"
+    ],
+    [
+      "R_MED_RD_WA",
+      "R_MED_RDLDDEL"
+    ],
+    [
+      "R_MED_LD_WA",
+      "R_MED_RDLDDEL"
+    ],
+    [
+      "R_MED_DIFSLOW_WA",
+      "R_MED_DCV_WA"
+    ],
+    [
+      "R_MED_BLOCK_WA",
+      "R_APB_MULOSS"
+    ],
+    [
+      "R_MED_DIFSLOW_EW",
+      "R_MED_DCV_EW"
+    ],
+    [
+      "R_MED_RD_EW",
+      "R_MED_RDLDCV_EW"
+    ],
+    [
+      "R_MED_LD_EW",
+      "R_MED_RDLDCV_EW"
+    ],
+    [
+      "R_MEDD2_RD_WD",
+      "R_MEDD2_LSLOW_WD"
+    ],
+    [
+      "R_MEDD2_LD_WD",
+      "R_MEDD2_LSLOW_WD"
+    ],
+    [
+      "R_MEDD2_DIFSLOW_WD",
+      "R_MEDD2_DSLOW_WD"
+    ],
+    [
+      "R_MEDD2_BLOCK_WD",
+      "R_MEDD2_EFFAXLOSS"
+    ],
+    [
+      "R_MEDD2_DIFSLOW_EW",
+      "R_MEDD2_DSLOW_EW"
+    ],
+    [
+      "R_MEDD2_SALOSS",
+      "R_MEDD2_DSLOW_EW"
+    ],
+    [
+      "R_MEDD2_SALOSS",
+      "R_MEDD2_DSLOW_WD"
+    ],
+    [
+      "R_MEDD2_SALOSS",
+      "R_MEDD2_EFFAXLOSS"
+    ],
+    [
+      "R_MEDD2_RD_EW",
+      "R_MEDD2_LSLOW_EW"
+    ],
+    [
+      "R_MEDD2_LD_EW",
+      "R_MEDD2_LSLOW_EW"
+    ],
+    [
+      "R_MED_DCV_WA",
+      "R_MED_ALLDEL_WA"
+    ],
+    [
+      "R_MED_RDLDDEL",
+      "R_MED_ALLDEL_WA"
+    ],
+    [
+      "R_MED_RDLDCV_EW",
+      "R_MED_ALLCV_EW"
+    ],
+    [
+      "R_MED_DCV_EW",
+      "R_MED_ALLCV_EW"
+    ],
+    [
+      "R_MEDD2_DSLOW_EW",
+      "R_MEDD2_ALLCV_EW"
+    ],
+    [
+      "R_MEDD2_LSLOW_EW",
+      "R_MEDD2_ALLCV_EW"
+    ],
+    [
+      "R_MEDD2_DSLOW_WD",
+      "R_MEDD2_ALLCV_WD"
+    ],
+    [
+      "R_MEDD2_LSLOW_WD",
+      "R_MEDD2_ALLCV_WD"
+    ],
+    [
+      "R_MEDD2_EFFAXLOSS",
+      "R_MEDD2_ALLAMP_WD"
+    ],
+    [
+      "R_MEDD2_DISP_EW",
+      "R_MEDD2_DISP_EWD"
+    ],
+    [
+      "R_MEDD2_DISP_WD",
+      "R_MEDD2_ALLAMP_WD"
+    ],
+    [
+      "R_MEDD2_DISP_WD",
+      "R_MEDD2_DISP_EWD"
+    ],
+    [
+      "R_APB_DENERV",
+      "R_APB_SPONT_INS_ACT"
+    ],
+    [
+      "R_APB_DENERV",
+      "R_APB_SPONT_HF_DISCH"
+    ],
+    [
+      "R_APB_DENERV",
+      "R_APB_SPONT_DENERV_ACT"
+    ],
+    [
+      "R_APB_NEUR_ACT",
+      "R_APB_SPONT_NEUR_DISCH"
+    ],
+    [
+      "R_APB_MUDENS",
+      "R_APB_SF_DENSITY"
+    ],
+    [
+      "R_APB_NMT",
+      "R_NMT_APB_DENERV"
+    ],
+    [
+      "R_APB_NMT",
+      "R_APB_SF_JITTER"
+    ],
+    [
+      "R_APB_NMT",
+      "R_APB_REPSTIM_POST_DECR"
+    ],
+    [
+      "R_APB_NMT",
+      "R_APB_REPSTIM_FACILI"
+    ],
+    [
+      "R_APB_NMT",
+      "R_APB_REPSTIM_DECR"
+    ],
+    [
+      "R_APB_NMT",
+      "R_APB_MUPINSTAB"
+    ],
+    [
+      "R_APB_NMT",
+      "R_APB_EFFMUS"
+    ],
+    [
+      "R_APB_DE_REGEN",
+      "R_DE_REGEN_APB_NMT"
+    ],
+    [
+      "R_APB_DE_REGEN",
+      "R_APB_MUPSATEL"
+    ],
+    [
+      "R_APB_DE_REGEN",
+      "R_APB_QUAN_MUPPOLY"
+    ],
+    [
+      "R_APB_QUAN_MUPPOLY",
+      "R_APB_QUAL_MUPPOLY"
+    ],
+    [
+      "R_APB_MUPDUR",
+      "R_APB_QUAL_MUPDUR"
+    ],
+    [
+      "R_APB_MUPDUR",
+      "R_APB_QUAN_MUPDUR"
+    ],
+    [
+      "R_APB_MUPAMP",
+      "R_APB_QUAL_MUPAMP"
+    ],
+    [
+      "R_APB_MUPAMP",
+      "R_APB_QUAN_MUPAMP"
+    ],
+    [
+      "R_APB_EFFMUS",
+      "R_APB_QUAN_MUPPOLY"
+    ],
+    [
+      "R_APB_EFFMUS",
+      "R_APB_MUPDUR"
+    ],
+    [
+      "R_APB_EFFMUS",
+      "R_APB_MUPAMP"
+    ],
+    [
+      "R_APB_EFFMUS",
+      "R_APB_TA_CONCL"
+    ],
+    [
+      "R_APB_EFFMUS",
+      "R_APB_MVA_AMP"
+    ],
+    [
+      "R_APB_EFFMUS",
+      "R_APB_ALLAMP_WA"
+    ],
+    [
+      "R_APB_MULOSS",
+      "R_APB_MVA_RECRUIT"
+    ],
+    [
+      "R_APB_MULOSS",
+      "R_APB_ALLAMP_WA"
+    ],
+    [
+      "R_APB_MALOSS",
+      "R_MED_DCV_WA"
+    ],
+    [
+      "R_APB_MALOSS",
+      "R_MED_DCV_EW"
+    ],
+    [
+      "R_APB_MALOSS",
+      "R_APB_MULOSS"
+    ],
+    [
+      "R_APB_MALOSS",
+      "R_APB_MUSCLE_VOL"
+    ],
+    [
+      "R_APB_MUSIZE",
+      "R_APB_EFFMUS"
+    ],
+    [
+      "R_APB_MUSIZE",
+      "R_APB_MUSCLE_VOL"
+    ],
+    [
+      "R_APB_VOL_ACT",
+      "R_APB_MVA_RECRUIT"
+    ],
+    [
+      "R_APB_VOL_ACT",
+      "R_APB_FORCE"
+    ],
+    [
+      "R_MED_ALLDEL_WA",
+      "R_MED_LAT_WA"
+    ],
+    [
+      "R_APB_ALLAMP_WA",
+      "R_APB_REPSTIM_CMAPAMP"
+    ],
+    [
+      "R_APB_ALLAMP_WA",
+      "R_APB_FORCE"
+    ],
+    [
+      "R_APB_ALLAMP_WA",
+      "R_MED_AMP_WA"
+    ],
+    [
+      "R_MED_ALLCV_EW",
+      "R_MED_CV_EW"
+    ],
+    [
+      "R_MED_BLOCK_EW",
+      "R_MED_AMPR_EW"
+    ],
+    [
+      "R_MEDD2_ALLCV_WD",
+      "R_MEDD2_CV_WD"
+    ],
+    [
+      "R_MEDD2_ALLAMP_WD",
+      "R_MEDD2_AMP_WD"
+    ],
+    [
+      "R_MEDD2_ALLCV_EW",
+      "R_MEDD2_CV_EW"
+    ],
+    [
+      "R_MEDD2_BLOCK_EW",
+      "R_MEDD2_AMPR_EW"
+    ],
+    [
+      "R_MEDD2_DISP_EWD",
+      "R_MEDD2_AMPR_EW"
+    ]
+  ],
+  "source": {
+    "website": "https://www.bnlearn.com/bnrepository/discrete-verylarge.html#munin4-1",
+    "paper": "MUNIN - an Expert EMG Assistant."
+  }
+}

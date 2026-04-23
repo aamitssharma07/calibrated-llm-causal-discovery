@@ -1,0 +1,59 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks analysing cancer,headaches and various factors related to them",
+  "KNOWLEDGE_AREA": "Oncology,Neurology,Headache Disorders,Neuroimaging,Palliative Care",
+  "short2clear_nodes_dict": {
+    "Brain Tumor": "Brain Tumor",
+    "Coma": "Coma",
+    "Increased Serum Calcium": "Increased Serum Calcium",
+    "Metastatic Cancer": "Metastatic Cancer",
+    "Severe Headaches": "Severe Headaches"
+  },
+  "states": {
+    "Brain Tumor": [
+      "present",
+      "absent"
+    ],
+    "Coma": [
+      "present",
+      "absent"
+    ],
+    "Increased Serum Calcium": [
+      "present",
+      "absent"
+    ],
+    "Metastatic Cancer": [
+      "present",
+      "absent"
+    ],
+    "Severe Headaches": [
+      "present",
+      "absent"
+    ]
+  },
+  "structure": [
+    [
+      "Metastatic Cancer",
+      "Brain Tumor"
+    ],
+    [
+      "Brain Tumor",
+      "Severe Headaches"
+    ],
+    [
+      "Increased Serum Calcium",
+      "Coma"
+    ],
+    [
+      "Metastatic Cancer",
+      "Increased Serum Calcium"
+    ],
+    [
+      "Brain Tumor",
+      "Coma"
+    ]
+  ],
+  "source": {
+    "website": "https://repo.bayesfusion.com/bayesbox.html",
+    "paper": "Greg Cooper's doctoral dissertation: Cooper Gregory (1984) NESTOR: A computer-based medical diagnostic aid that integrates causal and probabilistic knowledge. PhD thesis, Medical Information Sciences, Stanford University, Stanford, CA, 1984."
+  }
+}

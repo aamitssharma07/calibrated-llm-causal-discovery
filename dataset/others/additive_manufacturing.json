@@ -1,0 +1,171 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network is used to quantitatively analyze the causal relationships among various factors that influence the adaptability of additive manufacturing (AM) in an industrial setting. It models the probability of successfully implementing AM by considering the interdependencies between factors such as design, cost, supply chain, and sustainability, thereby providing a risk assessment tool for decision-makers. Additionally, the fuzzy set theory is applied to handle subjective expert judgments in the network's conditional probabilities",
+  "KNOWLEDGE_AREA": "Additive manufacturing, industrial adaptability, aerospace manufacturing, supply chain management, design optimization, manufacturing technologies, risk assessment, sustainability in manufacturing.",
+  "short2clear_nodes_dict": {
+    "Customer demand interactivity": "Interaction with customer demand",
+    "Function optimization": "Enhancing product functionality",
+    "Multiscale design": "Multiscale designs",
+    "Design flexibility": "Design flexibility",
+    "Design change": "Design change",
+    "Maintenance feasibility": "Maintenance feasibility",
+    "Multi-materials": "Use of different materials",
+    "Resolution": "Resolution in manufacturing",
+    "Part surface geometric accuracy": "Precision of part geometry",
+    "Manufacturing accuracy": "Precision in production",
+    "Printing time": "Time for 3D printing",
+    "Total number of parts": "Total number of parts produced",
+    "Structure volume": "Structure volume",
+    "Post processing time": "Post processing time",
+    "Supply chain time": "Supply chain time",
+    "Supply chain efficiency": "Supply chain efficiency",
+    "Mechanical properties": "Mechanical properties of material",
+    "Design customization": "Design customization",
+    "Weight-lightness design": "Minimizing product weight",
+    "Manufacturing cost": "Manufacturing cost",
+    "Tooling requirements": "Need for tools",
+    "Sustainability performance": "Sustainability performance",
+    "Wastes reduction": "Wastes reduction",
+    "AM's adaptiveness": "Adaptiveness of additive manufacturing"
+  },
+  "structure": [
+    [
+      "Customer demand interactivity",
+      "Function optimization"
+    ],
+    [
+      "Customer demand interactivity",
+      "Design flexibility"
+    ],
+    [
+      "Function optimization",
+      "Design change"
+    ],
+    [
+      "Multiscale design",
+      "Design flexibility"
+    ],
+    [
+      "Multiscale design",
+      "Mechanical properties"
+    ],
+    [
+      "Design flexibility",
+      "Design change"
+    ],
+    [
+      "Design flexibility",
+      "Supply chain time"
+    ],
+    [
+      "Design flexibility",
+      "AM's adaptiveness"
+    ],
+    [
+      "Design change",
+      "AM's adaptiveness"
+    ],
+    [
+      "Maintenance feasibility",
+      "Design change"
+    ],
+    [
+      "Multi-materials",
+      "Resolution"
+    ],
+    [
+      "Multi-materials",
+      "Mechanical properties"
+    ],
+    [
+      "Multi-materials",
+      "Weight-lightness design"
+    ],
+    [
+      "Resolution",
+      "Part surface geometric accuracy"
+    ],
+    [
+      "Part surface geometric accuracy",
+      "Printing time"
+    ],
+    [
+      "Manufacturing accuracy",
+      "Printing time"
+    ],
+    [
+      "Manufacturing accuracy",
+      "Post processing time"
+    ],
+    [
+      "Manufacturing accuracy",
+      "Manufacturing cost"
+    ],
+    [
+      "Printing time",
+      "Post processing time"
+    ],
+    [
+      "Total number of parts",
+      "Printing time"
+    ],
+    [
+      "Structure volume",
+      "Printing time"
+    ],
+    [
+      "Structure volume",
+      "Wastes reduction"
+    ],
+    [
+      "Post processing time",
+      "Supply chain time"
+    ],
+    [
+      "Post processing time",
+      "Manufacturing cost"
+    ],
+    [
+      "Supply chain time",
+      "Design customization"
+    ],
+    [
+      "Supply chain time",
+      "AM's adaptiveness"
+    ],
+    [
+      "Supply chain efficiency",
+      "Supply chain time"
+    ],
+    [
+      "Mechanical properties",
+      "Design customization"
+    ],
+    [
+      "Design customization",
+      "AM's adaptiveness"
+    ],
+    [
+      "Weight-lightness design",
+      "Manufacturing cost"
+    ],
+    [
+      "Manufacturing cost",
+      "AM's adaptiveness"
+    ],
+    [
+      "Tooling requirements",
+      "Manufacturing cost"
+    ],
+    [
+      "Sustainability performance",
+      "Wastes reduction"
+    ],
+    [
+      "Wastes reduction",
+      "AM's adaptiveness"
+    ]
+  ],
+  "source": {
+    "paper": "Additive manufacturing industrial adaptability analysis using fuzzy Bayesian Network"
+  }
+}

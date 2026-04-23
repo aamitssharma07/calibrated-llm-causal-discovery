@@ -1,0 +1,364 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Network models the failure risk of a coal gasifier",
+  "KNOWLEDGE_AREA": "Coal gasification process, Risk assessment in process systems, Expert elicitation techniques",
+  "short2clear_nodes_dict": {
+    "T": "Gasifier failure",
+    "T1": "Gasifier abnormality",
+    "T2": "Corrosion failure",
+    "T3": "Human organization factors",
+    "I1": "Pressure fluctuation",
+    "I2": "Abnormal liquid level",
+    "I3": "Abnormal temperature",
+    "I4": "Too-high temperature",
+    "I5": "Too-low temperature",
+    "I6": "Internal corrosion",
+    "I7": "Medium content",
+    "I8": "External corrosion",
+    "I9": "Unintentional destruction",
+    "X1": "Slag opening blocked by large pieces of slag",
+    "X2": "Slag opening blocked by molten furnace bricks",
+    "X3": "Low liquid level in quench chamber",
+    "X4": "Cracking in the quench ring or vertical pipe",
+    "X5": "Abnormal flow rate of quench water",
+    "X6": "Abnormal flow rate of coal water",
+    "X7": "Leakage of drain valve of quench water",
+    "X8": "Liquid-level gauge damaged by blockage",
+    "X9": "High oxygen-flow rate",
+    "X10": "Low flow rate of coal slurry",
+    "X11": "Low concentration of coal slurry",
+    "X12": "Burner damaged",
+    "X13": "Temperature sensor damaged",
+    "X14": "Low oxygen-flow rate",
+    "X15": "High flow rate of coal slurry",
+    "X16": "High concentration of coal slurry",
+    "X18": "High H2S content",
+    "X19": "High CO2content",
+    "X20": "High H2O content",
+    "X21": "High flow rate",
+    "X22": "Anti-corrosion layer damaged",
+    "X23": "Insulation layer damaged",
+    "X24": "Pre-job training is not up to standard",
+    "X25": "Improper operation",
+    "X26": "Unattended (unsafe supervision)",
+    "X27": "Deliberate destruction"
+  },
+  "structure": [
+    [
+      "X1",
+      "I1"
+    ],
+    [
+      "X2",
+      "I1"
+    ],
+    [
+      "X3",
+      "I1"
+    ],
+    [
+      "X4",
+      "I1"
+    ],
+    [
+      "X5",
+      "I2"
+    ],
+    [
+      "X6",
+      "I2"
+    ],
+    [
+      "X7",
+      "I2"
+    ],
+    [
+      "X8",
+      "I2"
+    ],
+    [
+      "X9",
+      "I4"
+    ],
+    [
+      "X10",
+      "I4"
+    ],
+    [
+      "X11",
+      "I4"
+    ],
+    [
+      "X12",
+      "I4"
+    ],
+    [
+      "X13",
+      "I4"
+    ],
+    [
+      "X13",
+      "I5"
+    ],
+    [
+      "X14",
+      "I5"
+    ],
+    [
+      "X15",
+      "I5"
+    ],
+    [
+      "X16",
+      "I5"
+    ],
+    [
+      "I4",
+      "I3"
+    ],
+    [
+      "I5",
+      "I3"
+    ],
+    [
+      "I1",
+      "T1"
+    ],
+    [
+      "I2",
+      "T1"
+    ],
+    [
+      "I3",
+      "T1"
+    ],
+    [
+      "T1",
+      "T"
+    ],
+    [
+      "X18",
+      "I7"
+    ],
+    [
+      "X19",
+      "I7"
+    ],
+    [
+      "X20",
+      "I7"
+    ],
+    [
+      "X21",
+      "I6"
+    ],
+    [
+      "I7",
+      "I6"
+    ],
+    [
+      "I6",
+      "T2"
+    ],
+    [
+      "X22",
+      "I8"
+    ],
+    [
+      "X23",
+      "I8"
+    ],
+    [
+      "I8",
+      "T2"
+    ],
+    [
+      "X24",
+      "I9"
+    ],
+    [
+      "X25",
+      "I9"
+    ],
+    [
+      "X26",
+      "I9"
+    ],
+    [
+      "X27",
+      "T3"
+    ],
+    [
+      "I9",
+      "T3"
+    ],
+    [
+      "T3",
+      "T"
+    ],
+    [
+      "T2",
+      "T"
+    ]
+  ],
+  "states": {
+    "T": [
+      "Occur",
+      "No"
+    ],
+    "T1": [
+      "Occur",
+      "No"
+    ],
+    "T2": [
+      "Occur",
+      "No"
+    ],
+    "T3": [
+      "Occur",
+      "No"
+    ],
+    "I1": [
+      "Occur",
+      "No"
+    ],
+    "I2": [
+      "Occur",
+      "No"
+    ],
+    "I3": [
+      "Occur",
+      "No"
+    ],
+    "I4": [
+      "Occur",
+      "No"
+    ],
+    "I5": [
+      "Occur",
+      "No"
+    ],
+    "I6": [
+      "Occur",
+      "No"
+    ],
+    "I7": [
+      "Occur",
+      "No"
+    ],
+    "I8": [
+      "Occur",
+      "No"
+    ],
+    "I9": [
+      "Occur",
+      "No"
+    ],
+    "X1": [
+      "Occur",
+      "No"
+    ],
+    "X2": [
+      "Occur",
+      "No"
+    ],
+    "X3": [
+      "Occur",
+      "No"
+    ],
+    "X4": [
+      "Occur",
+      "No"
+    ],
+    "X5": [
+      "Occur",
+      "No"
+    ],
+    "X6": [
+      "Occur",
+      "No"
+    ],
+    "X7": [
+      "Occur",
+      "No"
+    ],
+    "X8": [
+      "Occur",
+      "No"
+    ],
+    "X9": [
+      "Occur",
+      "No"
+    ],
+    "X10": [
+      "Occur",
+      "No"
+    ],
+    "X11": [
+      "Occur",
+      "No"
+    ],
+    "X12": [
+      "Occur",
+      "No"
+    ],
+    "X13": [
+      "Occur",
+      "No"
+    ],
+    "X14": [
+      "Occur",
+      "No"
+    ],
+    "X15": [
+      "Occur",
+      "No"
+    ],
+    "X16": [
+      "Occur",
+      "No"
+    ],
+    "X18": [
+      "Occur",
+      "No"
+    ],
+    "X19": [
+      "Occur",
+      "No"
+    ],
+    "X20": [
+      "Occur",
+      "No"
+    ],
+    "X21": [
+      "Occur",
+      "No"
+    ],
+    "X22": [
+      "Occur",
+      "No"
+    ],
+    "X23": [
+      "Occur",
+      "No"
+    ],
+    "X24": [
+      "Occur",
+      "No"
+    ],
+    "X25": [
+      "Occur",
+      "No"
+    ],
+    "X26": [
+      "Occur",
+      "No"
+    ],
+    "X27": [
+      "Occur",
+      "No"
+    ]
+  },
+  "source": {
+    "paper": "Failure Risk Assessment of Coal Gasifier Based on the Integration of Bayesian Network and Trapezoidal Intuitionistic Fuzzy Number-Based Similarity Aggregation Method (TpIFN-SAM)"
+  }
+}

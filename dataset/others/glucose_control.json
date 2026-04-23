@@ -1,0 +1,174 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network in this context is a probabilistic graphical model designed to support decision-making in the management of glucose control for gestational diabetes. It interprets frequent monitoring data, such as blood glucose levels, diet, and exercise, and uses this information to provide advice regarding treatment adherence or the need to schedule clinical appointments. The model aims to enhance patient autonomy and reduce unnecessary clinic visits by offering personalized recommendations based on expert-elicited knowledge and dynamic variables.",
+  "KNOWLEDGE_AREA": "Gestational diabetes management, chronic disease monitoring, clinical decision support systems, patient self-management, medical informatics, glucose control techniques, gestational diabetes treatment protocols, healthcare technologies, remote patient monitoring.",
+  "comment": "Only static part of the Bayesian Network presented in the paper used for the snippet",
+  "short2clear_nodes_dict": {
+      "Glycemic state": "Overall glucose condition",
+      "Trend": "Glucose level progression",
+      "BG average level": "Average blood glucose",
+      "Change": "Daily glucose variation",
+      "Underlying BGL": "Adjusted blood glucose",
+      "CBG measurement": "Capillary blood glucose",
+      "Carbohydrate intake": "Meal carbohydrate level",
+      "Glycemia explanation": "Cause of hyperglycemia",
+      "Exercise after meal": "Post-meal exercise amount",
+      "Diet adherence": "Consistency with diet",
+      "Exercise adherence": "Consistency with exercise",
+      "Data input": "Recorded patient information",
+      "Advice": "Recommended patient action",
+      "Treatment advice": "Improvement suggestions for treatment"
+    },
+  "states": {
+    "Glycemic state": [
+      "Alarm",
+      "Attention",
+      "Control"
+    ],
+    "Trend": [
+      "Increasing",
+      "Stable",
+      "Decreasing"
+    ],
+    "BG average level": [
+      "High",
+      "Normal",
+      "Low"
+    ],
+    "Change": [
+      "Increase",
+      "No change",
+      "Decrease"
+    ],
+    "Underlying BGL": [
+      "Very Low",
+      "Low",
+      "Medium - Low",
+      "Medium",
+      "Medium - High",
+      "High",
+      "Very High"
+    ],
+    "CBG measurement": [
+      "[0-3.7]",
+      "[3.7-4.3]",
+      "[4.3-5.6]",
+      "[5.6-6.7]",
+      "[6.7-8.3]",
+      "[8.3-20]"
+    ],
+    "Carbohydrate intake": [
+      "More than usual",
+      "Usual",
+      "Less than usual"
+    ],
+    "Glycemia explanation": [
+      "Hyperglycemia explanation",
+      "No explanation"
+    ],
+    "Exercise after meal": [
+      "More than usual",
+      "Usual",
+      "Less than usual"
+    ],
+    "Diet adherence": [
+      "Yes",
+      "No"
+    ],
+    "Exercise adherence": [
+      "Yes",
+      "No"
+    ],
+    "Data input": [
+      "Yes",
+      "No"
+    ],
+    "Advice": [
+      "Schedule an appointment",
+      "Treatment adherence",
+      "Monitor"
+    ],
+    "Treatment advice": [
+      "Improve Diet",
+      "Improve Exercise",
+      "Improve Diet + Exercise",
+      "Good work"
+    ]
+  },
+  "structure": [
+    [
+      "Trend",
+      "Glycemic state"
+    ],
+    [
+      "Glycemic state",
+      "Advice"
+    ],
+    [
+      "Change",
+      "Trend"
+    ],
+    [
+      "BG average level",
+      "Glycemic state"
+    ],
+    [
+      "Underlying BGL",
+      "BG average level"
+    ],
+    [
+      "Underlying BGL",
+      "Change"
+    ],
+    [
+      "CBG measurement",
+      "Underlying BGL"
+    ],
+    [
+      "Data input",
+      "CBG measurement"
+    ],
+    [
+      "Data input",
+      "Carbohydrate intake"
+    ],
+    [
+      "Data input",
+      "Exercise after meal"
+    ],
+    [
+      "Carbohydrate intake",
+      "Diet adherence"
+    ],
+    [
+      "Carbohydrate intake",
+      "Glycemia explanation"
+    ],
+    [
+      "Glycemia explanation",
+      "Underlying BGL"
+    ],
+    [
+      "Exercise after meal",
+      "Glycemia explanation"
+    ],
+    [
+      "Exercise after meal",
+      "Exercise adherence"
+    ],
+    [
+      "Diet adherence",
+      "Treatment advice"
+    ],
+    [
+      "Exercise adherence",
+      "Treatment advice"
+    ],
+    [
+      "Treatment advice",
+      "Advice"
+    ]
+  ],
+  "source": {
+    "paper": "Causal Dynamic Bayesian Networks for the Management of Glucose Control in Gestational Diabetes"
+  }
+}

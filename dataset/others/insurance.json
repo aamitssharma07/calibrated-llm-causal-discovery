@@ -1,0 +1,392 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian network illustrating factors that affect expected claim costs for a car insurance policyholder",
+  "KNOWLEDGE_AREA": "Actuarial Science, Insurance, Risk Management, Behavioral Economic, Automotive Engineering",
+  "short2clear_nodes_dict": {
+    "Age": "age of the driver",
+    "SocioEcon": "socioeconomic status of the driver",
+    "RiskAversion": "level of risk aversion of the driver",
+    "GoodStudent": "driver was a good student in driving classes",
+    "SeniorTrain": "driver received additional driving training",
+    "DrivingSkill": "driving skill of the driver",
+    "MedCost": "cost of medical treatment",
+    "OtherCar": "driver has another car",
+    "MakeModel": "insured car's model",
+    "VehicleYear": "year of vehicle",
+    "HomeBase": "secureness of neighbourhood type of the driver",
+    "AntiTheft": "insured car has anti-theft system",
+    "DrivHist": "driving history of the driver",
+    "DrivQuality": "driving quality of the driver",
+    "Airbag": "airbag is available in the insured car",
+    "Antilock": "ABS anti-lock system is available in the insured car",
+    "RuggedAuto": "ruggedness of the insured car",
+    "CarValue": "value of the insured car",
+    "Mileage": "how much mileage is on the insured car",
+    "Accident": "severity of the accident happened to the insured car",
+    "Cushioning": "quality of cushioning in the insured car",
+    "Theft": "theft occurred on the insured car",
+    "ILiCost": "insured car inspection cost",
+    "OtherCarCost": "cost of the other car involved in the accident",
+    "ThisCarDam": "level of damage to the insured car",
+    "ThisCarCost": "costs for the insured car",
+    "PropCost": "ratio of the costs of the insured car and other car involved in the accident"
+  },
+  "states": {
+    "Antilock": [
+      "True",
+      "False"
+    ],
+    "Mileage": [
+      "FiveThou",
+      "TwentyThou",
+      "FiftyThou",
+      "Domino"
+    ],
+    "DrivQuality": [
+      "Poor",
+      "Normal",
+      "Excellent"
+    ],
+    "Accident": [
+      "None",
+      "Mild",
+      "Moderate",
+      "Severe"
+    ],
+    "Age": [
+      "Adolescent",
+      "Adult",
+      "Senior"
+    ],
+    "MakeModel": [
+      "SportsCar",
+      "Economy",
+      "FamilySedan",
+      "Luxury",
+      "SuperLuxury"
+    ],
+    "VehicleYear": [
+      "Current",
+      "Older"
+    ],
+    "Airbag": [
+      "True",
+      "False"
+    ],
+    "RiskAversion": [
+      "Psychopath",
+      "Adventurous",
+      "Normal",
+      "Cautious"
+    ],
+    "SocioEcon": [
+      "Prole",
+      "Middle",
+      "UpperMiddle",
+      "Wealthy"
+    ],
+    "AntiTheft": [
+      "True",
+      "False"
+    ],
+    "CarValue": [
+      "FiveThou",
+      "TenThou",
+      "TwentyThou",
+      "FiftyThou",
+      "Million"
+    ],
+    "RuggedAuto": [
+      "EggShell",
+      "Football",
+      "Tank"
+    ],
+    "Cushioning": [
+      "Poor",
+      "Fair",
+      "Good",
+      "Excellent"
+    ],
+    "DrivingSkill": [
+      "SubStandard",
+      "Normal",
+      "Expert"
+    ],
+    "DrivHist": [
+      "Zero",
+      "One",
+      "Many"
+    ],
+    "SeniorTrain": [
+      "True",
+      "False"
+    ],
+    "GoodStudent": [
+      "True",
+      "False"
+    ],
+    "HomeBase": [
+      "Secure",
+      "City",
+      "Suburb",
+      "Rural"
+    ],
+    "ILiCost": [
+      "Thousand",
+      "TenThou",
+      "HundredThou",
+      "Million"
+    ],
+    "MedCost": [
+      "Thousand",
+      "TenThou",
+      "HundredThou",
+      "Million"
+    ],
+    "OtherCar": [
+      "True",
+      "False"
+    ],
+    "OtherCarCost": [
+      "Thousand",
+      "TenThou",
+      "HundredThou",
+      "Million"
+    ],
+    "ThisCarCost": [
+      "Thousand",
+      "TenThou",
+      "HundredThou",
+      "Million"
+    ],
+    "PropCost": [
+      "Thousand",
+      "TenThou",
+      "HundredThou",
+      "Million"
+    ],
+    "Theft": [
+      "True",
+      "False"
+    ],
+    "ThisCarDam": [
+      "None",
+      "Mild",
+      "Moderate",
+      "Severe"
+    ]
+  },
+  "structure": [
+    [
+      "Age",
+      "GoodStudent"
+    ],
+    [
+      "Age",
+      "SocioEcon"
+    ],
+    [
+      "Age",
+      "RiskAversion"
+    ],
+    [
+      "Age",
+      "DrivingSkill"
+    ],
+    [
+      "Age",
+      "SeniorTrain"
+    ],
+    [
+      "Age",
+      "MedCost"
+    ],
+    [
+      "SocioEcon",
+      "GoodStudent"
+    ],
+    [
+      "SocioEcon",
+      "RiskAversion"
+    ],
+    [
+      "SocioEcon",
+      "VehicleYear"
+    ],
+    [
+      "SocioEcon",
+      "MakeModel"
+    ],
+    [
+      "SocioEcon",
+      "HomeBase"
+    ],
+    [
+      "SocioEcon",
+      "AntiTheft"
+    ],
+    [
+      "SocioEcon",
+      "OtherCar"
+    ],
+    [
+      "RiskAversion",
+      "VehicleYear"
+    ],
+    [
+      "RiskAversion",
+      "MakeModel"
+    ],
+    [
+      "RiskAversion",
+      "DrivQuality"
+    ],
+    [
+      "RiskAversion",
+      "SeniorTrain"
+    ],
+    [
+      "RiskAversion",
+      "HomeBase"
+    ],
+    [
+      "RiskAversion",
+      "AntiTheft"
+    ],
+    [
+      "RiskAversion",
+      "DrivHist"
+    ],
+    [
+      "VehicleYear",
+      "RuggedAuto"
+    ],
+    [
+      "VehicleYear",
+      "Antilock"
+    ],
+    [
+      "VehicleYear",
+      "CarValue"
+    ],
+    [
+      "VehicleYear",
+      "Airbag"
+    ],
+    [
+      "ThisCarDam",
+      "ThisCarCost"
+    ],
+    [
+      "RuggedAuto",
+      "ThisCarDam"
+    ],
+    [
+      "RuggedAuto",
+      "OtherCarCost"
+    ],
+    [
+      "RuggedAuto",
+      "Cushioning"
+    ],
+    [
+      "Accident",
+      "ThisCarDam"
+    ],
+    [
+      "Accident",
+      "OtherCarCost"
+    ],
+    [
+      "Accident",
+      "MedCost"
+    ],
+    [
+      "Accident",
+      "ILiCost"
+    ],
+    [
+      "MakeModel",
+      "RuggedAuto"
+    ],
+    [
+      "MakeModel",
+      "Antilock"
+    ],
+    [
+      "MakeModel",
+      "CarValue"
+    ],
+    [
+      "MakeModel",
+      "Airbag"
+    ],
+    [
+      "DrivQuality",
+      "Accident"
+    ],
+    [
+      "Mileage",
+      "Accident"
+    ],
+    [
+      "Mileage",
+      "CarValue"
+    ],
+    [
+      "Antilock",
+      "Accident"
+    ],
+    [
+      "DrivingSkill",
+      "DrivQuality"
+    ],
+    [
+      "DrivingSkill",
+      "DrivHist"
+    ],
+    [
+      "SeniorTrain",
+      "DrivingSkill"
+    ],
+    [
+      "ThisCarCost",
+      "PropCost"
+    ],
+    [
+      "Theft",
+      "ThisCarCost"
+    ],
+    [
+      "CarValue",
+      "ThisCarCost"
+    ],
+    [
+      "CarValue",
+      "Theft"
+    ],
+    [
+      "HomeBase",
+      "Theft"
+    ],
+    [
+      "AntiTheft",
+      "Theft"
+    ],
+    [
+      "OtherCarCost",
+      "PropCost"
+    ],
+    [
+      "Cushioning",
+      "MedCost"
+    ],
+    [
+      "Airbag",
+      "Cushioning"
+    ]
+  ],
+  "source": {
+    "website": "https://www.bnlearn.com/bnrepository/discrete-medium.html#insurance",
+    "paper": "J. Binder, D. Koller, S. Russell, and K. Kanazawa. Adaptive Probabilistic Networks with Hidden Variables. Machine Learning, 29(2-3):213-244, 1997."
+  }
+}

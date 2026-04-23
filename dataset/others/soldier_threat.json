@@ -1,0 +1,185 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks for analysis of the threat assessment for soldiers in battlefield environments",
+  "KNOWLEDGE_AREA": "Threat Assessment, Combat Decision-Making, Simulation and Verification Methods, Battlefield Environment Analysis, Combat Capability Assessment, Environmental Security",
+  "short2clear_nodes_dict": {
+    "Ie": "Enemy intentions",
+    "SHe": "Enemy track",
+    "EAe": "Enemy entering position",
+    "EjC": "Electronic jamming capability",
+    "Ve": "Enemy speed",
+    "De": "Enemy distance",
+    "Sce": "Enemy scale",
+    "Ee": "Enemy equipment",
+    "CCe": "Enemy combat capability",
+    "As": "Ammunition quantity",
+    "Scs": "Own army scale",
+    "CCs": "Self combat capability",
+    "Df": "Friendly distance",
+    "Sf": "Friendly scale",
+    "SuC": "Friendly support capability",
+    "ES": "Environmental safety",
+    "S": "Shelter presence",
+    "STH": "Soldier threat level"
+  },
+  "states": {
+    "Ie": [
+      "attack",
+      "interference",
+      "spy"
+    ],
+    "SHe": [
+      "wander",
+      "straight"
+    ],
+    "EAe": [
+      "rear",
+      "flank",
+      "front"
+    ],
+    "EjC": [
+      "low",
+      "med",
+      "high"
+    ],
+    "Ve": [
+      "high",
+      "med",
+      "low"
+    ],
+    "De": [
+      "near",
+      "med",
+      "far"
+    ],
+    "Sce": [
+      "large",
+      "med",
+      "small"
+    ],
+    "Ee": [
+      "high",
+      "med",
+      "low"
+    ],
+    "CCe": [
+      "strong",
+      "med",
+      "weak"
+    ],
+    "As": [
+      "enough",
+      "lack"
+    ],
+    "Scs": [
+      "large",
+      "med",
+      "small"
+    ],
+    "CCs": [
+      "strong",
+      "med",
+      "weak"
+    ],
+    "Df": [
+      "near",
+      "med",
+      "far"
+    ],
+    "Sf": [
+      "large",
+      "med",
+      "small"
+    ],
+    "SuC": [
+      "strong",
+      "med",
+      "weak"
+    ],
+    "ES": [
+      "danger",
+      "safe"
+    ],
+    "S": [
+      "false",
+      "true"
+    ],
+    "STH": [
+      "high",
+      "med",
+      "low"
+    ]
+  },
+  "structure": [
+    [
+      "STH",
+      "Ie"
+    ],
+    [
+      "Ie",
+      "SHe"
+    ],
+    [
+      "Ie",
+      "EAe"
+    ],
+    [
+      "Ie",
+      "EjC"
+    ],
+    [
+      "STH",
+      "CCs"
+    ],
+    [
+      "CCs",
+      "As"
+    ],
+    [
+      "CCs",
+      "Scs"
+    ],
+    [
+      "STH",
+      "SuC"
+    ],
+    [
+      "SuC",
+      "Df"
+    ],
+    [
+      "SuC",
+      "Sf"
+    ],
+    [
+      "STH",
+      "ES"
+    ],
+    [
+      "ES",
+      "S"
+    ],
+    [
+      "STH",
+      "CCe"
+    ],
+    [
+      "CCe",
+      "Ve"
+    ],
+    [
+      "CCe",
+      "Ee"
+    ],
+    [
+      "CCe",
+      "De"
+    ],
+    [
+      "CCe",
+      "Sce"
+    ]
+  ],
+  "source": {
+    "paper": "Soldier Threat Assessment Method Based on Bayesian Network"
+  }
+}

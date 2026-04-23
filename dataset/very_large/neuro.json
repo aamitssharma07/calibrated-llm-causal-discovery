@@ -1,0 +1,3315 @@
+{
+  "BN_IDEA_EXPLANATION": "The model is a simulator designed for diagnosing neuropathic pain by mapping causal relationships among spinal injuries, nerve pathologies, and associated symptoms. It enables the generation of realistic patient data, supporting the evaluation and improvement of causal discovery algorithms, especially in handling challenges like confounding, missing data, and selection bias. This tool aids in bridging machine learning with healthcare by providing reliable data for algorithm testing without compromising patient privacy.",
+  "KNOWLEDGE_AREA": "Neuropathic pain diagnosis, spinal anatomy, radiculopathy, biomechanics, medical imaging, nerve pathology, healthcare informatics.",
+  "comment": "The nodes were translated into English and then were rephrased according to the paper's content to become more explicit",
+  "structure": [
+    [
+      "Injury C1-C2 region",
+      "Left C2 radiculopathy"
+    ],
+    [
+      "Injury C1-C2 region",
+      "Right C2 radiculopathy"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Left tinnitus"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Left eye problems"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Left ear problems"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Right tinnitus"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Right eye problems"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Right ear problems"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Headache"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Left jaw problems"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Left forehead headache"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Mouth problems"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Forehead headache"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Right forehead headache"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Pharyngeal discomfort"
+    ],
+    [
+      "Left C2 radiculopathy",
+      "Right jaw problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Left tinnitus"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Left eye problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Left ear problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Right tinnitus"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Right eye problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Right ear problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Headache"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Left jaw problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Left forehead headache"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Mouth problems"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Forehead headache"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Right forehead headache"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Pharyngeal discomfort"
+    ],
+    [
+      "Right C2 radiculopathy",
+      "Right jaw problems"
+    ],
+    [
+      "Injury C2-C3 region",
+      "Left C3 radiculopathy"
+    ],
+    [
+      "Injury C2-C3 region",
+      "Right C3 radiculopathy"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Left forehead headache"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Mouth problems"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Forehead headache"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Right forehead headache"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Pharyngeal discomfort"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Right jaw problems"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Back headache"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Right back headache"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Left collarbone pain"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Right collarbone pain"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Central chest pain"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Left central chest pain"
+    ],
+    [
+      "Left C3 radiculopathy",
+      "Left central chest disorders"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Left forehead headache"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Mouth problems"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Forehead headache"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Right forehead headache"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Pharyngeal discomfort"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Right jaw problems"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Back headache"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Right back headache"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Left collarbone pain"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Right collarbone pain"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Central chest pain"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Left central chest pain"
+    ],
+    [
+      "Right C3 radiculopathy",
+      "Left central chest disorders"
+    ],
+    [
+      "Injury C3-C4 region",
+      "Left C4 radiculopathy"
+    ],
+    [
+      "Injury C3-C4 region",
+      "Right C4 radiculopathy"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Left collarbone pain"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Right collarbone pain"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Central chest pain"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Left central chest pain"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Left central chest disorders"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Right front shoulder issues"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Left shoulder impingement"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Right shoulder impingement"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Left C4 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Left collarbone pain"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Right collarbone pain"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Central chest pain"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Left central chest pain"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Left central chest disorders"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Right front shoulder issues"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Left shoulder impingement"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Right shoulder impingement"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Right C4 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Injury C4-C5 region",
+      "Left C5 radiculopathy"
+    ],
+    [
+      "Injury C4-C5 region",
+      "Right C5 radiculopathy"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right front shoulder issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left shoulder impingement"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right shoulder impingement"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left upper arm issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left upper elbow pain"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Inter-scapular problems"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left inter-scapular issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right inter-scapular issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left lateral elbow issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left lateral arm issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right lateral elbow issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Left C5 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right front shoulder issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left shoulder impingement"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right shoulder impingement"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left upper arm issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left upper elbow pain"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Inter-scapular problems"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left inter-scapular issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right inter-scapular issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left lateral elbow issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left lateral arm issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right lateral elbow issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Right C5 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Injury C5-C6 region",
+      "Left C6 radiculopathy"
+    ],
+    [
+      "Injury C5-C6 region",
+      "Right C6 radiculopathy"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right front shoulder issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left shoulder impingement"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right shoulder impingement"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Inter-scapular problems"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left inter-scapular issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right inter-scapular issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left lateral elbow issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left lateral arm issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right lateral elbow issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left thumb issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right thumb issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left wrist issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right wrist issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left forearm issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right forearm issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left hand issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right hand issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Left C6 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right front shoulder issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left shoulder impingement"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right shoulder impingement"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Inter-scapular problems"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left inter-scapular issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right inter-scapular issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left lateral elbow issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left lateral arm issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right lateral elbow issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left thumb issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right thumb issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left wrist issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right wrist issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left forearm issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right forearm issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left hand issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right hand issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Right C6 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Injury C6-C7 region",
+      "Left C7 radiculopathy"
+    ],
+    [
+      "Injury C6-C7 region",
+      "Right C7 radiculopathy"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left wrist issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right wrist issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left forearm issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right forearm issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left hand issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right hand issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left medial elbow issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right medial elbow issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Left finger issues"
+    ],
+    [
+      "Left C7 radiculopathy",
+      "Right finger issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left neck problems"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Neck pain"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right neck pain"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left wrist issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right wrist issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left forearm issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right forearm issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left hand issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right hand issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left medial elbow issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right medial elbow issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Left finger issues"
+    ],
+    [
+      "Right C7 radiculopathy",
+      "Right finger issues"
+    ],
+    [
+      "Injury C7-C8 region",
+      "Left C8 radiculopathy"
+    ],
+    [
+      "Injury C7-C8 region",
+      "Right C8 radiculopathy"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left forearm issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right forearm issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left hand issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right hand issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left medial elbow issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right medial elbow issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left finger issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right finger issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Left little finger issues"
+    ],
+    [
+      "Left C8 radiculopathy",
+      "Right little finger issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left shoulder issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left shoulder trouble"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right shoulder issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right shoulder trouble"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left elbow issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right elbow issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left forearm issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right forearm issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left hand issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right hand issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left medial elbow issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right medial elbow issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left finger issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right finger issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Left little finger issues"
+    ],
+    [
+      "Right C8 radiculopathy",
+      "Right little finger issues"
+    ],
+    [
+      "Injury C8-T1 region",
+      "Left T1 radiculopathy"
+    ],
+    [
+      "Injury C8-T1 region",
+      "Right T1 radiculopathy"
+    ],
+    [
+      "Left T1 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Left T1 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Left T1 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Left T1 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Left T1 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T1 radiculopathy",
+      "Left arm issues"
+    ],
+    [
+      "Right T1 radiculopathy",
+      "Left arm fold issues"
+    ],
+    [
+      "Right T1 radiculopathy",
+      "Right arm issues"
+    ],
+    [
+      "Right T1 radiculopathy",
+      "Right arm fold issues"
+    ],
+    [
+      "Right T1 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Injury T1-T2 region",
+      "Left T2 radiculopathy"
+    ],
+    [
+      "Injury T1-T2 region",
+      "Right T2 radiculopathy"
+    ],
+    [
+      "Left T2 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T2 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Injury T2-T3 region",
+      "Left T3 radiculopathy"
+    ],
+    [
+      "Injury T2-T3 region",
+      "Right T3 radiculopathy"
+    ],
+    [
+      "Left T3 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T3 radiculopathy",
+      "Chest issues"
+    ],
+    [
+      "Left T3 radiculopathy",
+      "Left chest issues"
+    ],
+    [
+      "Left T3 radiculopathy",
+      "Right chest issues"
+    ],
+    [
+      "Left T3 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Right T3 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T3 radiculopathy",
+      "Chest issues"
+    ],
+    [
+      "Right T3 radiculopathy",
+      "Left chest issues"
+    ],
+    [
+      "Right T3 radiculopathy",
+      "Right chest issues"
+    ],
+    [
+      "Right T3 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Injury T3-T4 region",
+      "Left T4 radiculopathy"
+    ],
+    [
+      "Injury T3-T4 region",
+      "Right T4 radiculopathy"
+    ],
+    [
+      "Left T4 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T4 radiculopathy",
+      "Chest issues"
+    ],
+    [
+      "Left T4 radiculopathy",
+      "Left chest issues"
+    ],
+    [
+      "Left T4 radiculopathy",
+      "Right chest issues"
+    ],
+    [
+      "Left T4 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Right T4 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T4 radiculopathy",
+      "Chest issues"
+    ],
+    [
+      "Right T4 radiculopathy",
+      "Left chest issues"
+    ],
+    [
+      "Right T4 radiculopathy",
+      "Right chest issues"
+    ],
+    [
+      "Right T4 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Injury T4-T5 region",
+      "Left T5 radiculopathy"
+    ],
+    [
+      "Injury T4-T5 region",
+      "Right T5 radiculopathy"
+    ],
+    [
+      "Left T5 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T5 radiculopathy",
+      "Chest issues"
+    ],
+    [
+      "Left T5 radiculopathy",
+      "Left chest issues"
+    ],
+    [
+      "Left T5 radiculopathy",
+      "Right chest issues"
+    ],
+    [
+      "Left T5 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Right T5 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T5 radiculopathy",
+      "Chest issues"
+    ],
+    [
+      "Right T5 radiculopathy",
+      "Left chest issues"
+    ],
+    [
+      "Right T5 radiculopathy",
+      "Right chest issues"
+    ],
+    [
+      "Right T5 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Injury T5-T6 region",
+      "Left T6 radiculopathy"
+    ],
+    [
+      "Injury T5-T6 region",
+      "Right T6 radiculopathy"
+    ],
+    [
+      "Left T6 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T6 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Left T6 radiculopathy",
+      "Upper abdominal issues"
+    ],
+    [
+      "Left T6 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left T6 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right T6 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T6 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Right T6 radiculopathy",
+      "Upper abdominal issues"
+    ],
+    [
+      "Right T6 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right T6 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Injury T6-T7 region",
+      "Left T7 radiculopathy"
+    ],
+    [
+      "Injury T6-T7 region",
+      "Right T7 radiculopathy"
+    ],
+    [
+      "Left T7 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T7 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Left T7 radiculopathy",
+      "Upper abdominal issues"
+    ],
+    [
+      "Left T7 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left T7 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right T7 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T7 radiculopathy",
+      "Thoracic dysfunction"
+    ],
+    [
+      "Right T7 radiculopathy",
+      "Upper abdominal issues"
+    ],
+    [
+      "Right T7 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right T7 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Injury T7-T8 region",
+      "Left T8 radiculopathy"
+    ],
+    [
+      "Injury T7-T8 region",
+      "Right T8 radiculopathy"
+    ],
+    [
+      "Left T8 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T8 radiculopathy",
+      "Upper abdominal issues"
+    ],
+    [
+      "Left T8 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left T8 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right T8 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T8 radiculopathy",
+      "Upper abdominal issues"
+    ],
+    [
+      "Right T8 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right T8 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Injury T8-T9 region",
+      "Left T9 radiculopathy"
+    ],
+    [
+      "Injury T8-T9 region",
+      "Right T9 radiculopathy"
+    ],
+    [
+      "Left T9 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T9 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left T9 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Left T9 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Left T9 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Right T9 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T9 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right T9 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right T9 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Right T9 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Injury T9-T10 region",
+      "Left T10 radiculopathy"
+    ],
+    [
+      "Injury T9-T10 region",
+      "Right T10 radiculopathy"
+    ],
+    [
+      "Left T10 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Left T10 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Left T10 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left T10 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Left T10 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Left T10 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Right T10 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Right T10 radiculopathy",
+      "Thoracic back issues"
+    ],
+    [
+      "Right T10 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right T10 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right T10 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Right T10 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Injury T10-T11 region",
+      "Left T11 radiculopathy"
+    ],
+    [
+      "Injury T10-T11 region",
+      "Right T11 radiculopathy"
+    ],
+    [
+      "Left T11 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Left T11 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left T11 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Left T11 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Left T11 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Right T11 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Right T11 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right T11 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right T11 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Right T11 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Injury T11-T12 region",
+      "Left T12 radiculopathy"
+    ],
+    [
+      "Injury T11-T12 region",
+      "Right T12 radiculopathy"
+    ],
+    [
+      "Left T12 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Left T12 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left T12 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Left T12 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Left T12 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Right T12 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Right T12 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right T12 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right T12 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Right T12 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Injury T12-L1 region",
+      "Left L1 radiculopathy"
+    ],
+    [
+      "Injury T12-L1 region",
+      "Right L1 radiculopathy"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Left groin issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Left medial groin issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Left lateral groin issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Central groin issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Right lateral groin issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Right groin issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Left L1 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Left groin issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Left medial groin issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Left lateral groin issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Central groin issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Right lateral groin issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Right groin issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Right L1 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Injury L1-L2 region",
+      "Left L2 radiculopathy"
+    ],
+    [
+      "Injury L1-L2 region",
+      "Right L2 radiculopathy"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left groin issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left medial groin issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left lateral groin issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Central groin issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Right lateral groin issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Right groin issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left hip issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Left L2 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Irritable bowel syndrome"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left groin issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left medial groin issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left lateral groin issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Central groin issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Right lateral groin issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Right groin issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left hip issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Lateral abdominal issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Abdominal issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Left lower abdominal issues"
+    ],
+    [
+      "Right L2 radiculopathy",
+      "Lower abdominal issues"
+    ],
+    [
+      "Injury L2-L3 region",
+      "Left L3 radiculopathy"
+    ],
+    [
+      "Injury L2-L3 region",
+      "Right L3 radiculopathy"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Left hip issues"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Left front thigh issues"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Right front thigh issues"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Left L3 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Left hip issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Left front thigh issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Right front thigh issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Right L3 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Injury L3-L4 region",
+      "Left L4 radiculopathy"
+    ],
+    [
+      "Injury L3-L4 region",
+      "Right L4 radiculopathy"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right Patellofemoral syndrome"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left front thigh issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right front thigh issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right medial calf issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left Patellofemoral syndrome"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left iliac crest issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right hip issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right iliac crest issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left medial knee issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left front knee issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right medial knee issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right front knee issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left tibial periostalgia"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right tibial periostalgia"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left lateral calf issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Left knee issues"
+    ],
+    [
+      "Left L4 radiculopathy",
+      "Right knee issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right Patellofemoral syndrome"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left front thigh issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right front thigh issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right medial calf issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left Patellofemoral syndrome"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left iliac crest issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right hip issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right iliac crest issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left medial knee issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left front knee issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right medial knee issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right front knee issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left tibial periostalgia"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right tibial periostalgia"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left lateral calf issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Left knee issues"
+    ],
+    [
+      "Right L4 radiculopathy",
+      "Right knee issues"
+    ],
+    [
+      "Injury L4-L5 region",
+      "Left L5 radiculopathy"
+    ],
+    [
+      "Injury L4-L5 region",
+      "Right L5 radiculopathy"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right Patellofemoral syndrome"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left Patellofemoral syndrome"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left iliac crest issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right hip issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right iliac crest issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left medial knee issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left front knee issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right medial knee issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right front knee issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left tibial periostalgia"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right tibial periostalgia"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left lateral calf issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left knee issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right knee issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left toe joint issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left big toe issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right big toe issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left foot issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left ankle issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right ankle issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left foot arch issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right foot arch issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right Morton\u2019s neuroma"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right toe joint issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left sciatica"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right sciatica"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left buttock issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left calf issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right buttock issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Left toe issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right foot issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right toe issues"
+    ],
+    [
+      "Left L5 radiculopathy",
+      "Right calf issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right Patellofemoral syndrome"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left Patellofemoral syndrome"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left iliac crest issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right hip issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right iliac crest issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left medial knee issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left front knee issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right medial knee issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right front knee issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left tibial periostalgia"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right tibial periostalgia"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left lateral calf issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left knee issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right knee issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left toe joint issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left big toe issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right big toe issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left foot issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left ankle issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right ankle issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left foot arch issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right foot arch issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right Morton\u2019s neuroma"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right toe joint issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left sciatica"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right sciatica"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left buttock issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left calf issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right buttock issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Left toe issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right foot issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right toe issues"
+    ],
+    [
+      "Right L5 radiculopathy",
+      "Right calf issues"
+    ],
+    [
+      "Injury L5-S1 region",
+      "Left S1 radiculopathy"
+    ],
+    [
+      "Injury L5-S1 region",
+      "Right S1 radiculopathy"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left lateral calf issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left knee issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right knee issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left sciatica"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right sciatica"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left buttock issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left calf issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right buttock issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left toe issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right foot issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right toe issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right calf issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right dorsal knee issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left dorsal knee issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left lateral knee issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right lateral knee issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left little toe issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left lateral foot issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right lateral foot issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right heel issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Heel issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left heel issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Coccyx pain"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left posterior thigh issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right posterior thigh issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left Achilles issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left Achilles tendinopathy"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Left Achilles pain"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right Achilles issues"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right Achilles tendinopathy"
+    ],
+    [
+      "Left S1 radiculopathy",
+      "Right Achilles pain"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left back headache"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Back issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left lower back pain"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Lower back pain"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right lower back pain"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right thigh issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left leg issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left thigh issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right leg issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left lateral calf issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left knee issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right knee issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left sciatica"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right sciatica"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left buttock issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left calf issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right buttock issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left toe issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right foot issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right toe issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right calf issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right dorsal knee issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left dorsal knee issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left lateral knee issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right lateral knee issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left little toe issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left lateral foot issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right lateral foot issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right heel issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Heel issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left heel issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Coccyx pain"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left posterior thigh issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right posterior thigh issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left Achilles issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left Achilles tendinopathy"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Left Achilles pain"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right Achilles issues"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right Achilles tendinopathy"
+    ],
+    [
+      "Right S1 radiculopathy",
+      "Right Achilles pain"
+    ],
+    [
+      "Injury S1-S2 region",
+      "Left S2 radiculopathy"
+    ],
+    [
+      "Injury S1-S2 region",
+      "Right S2 radiculopathy"
+    ],
+    [
+      "Left S2 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Left S2 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Left S2 radiculopathy",
+      "Left sciatica"
+    ],
+    [
+      "Left S2 radiculopathy",
+      "Right sciatica"
+    ],
+    [
+      "Right S2 radiculopathy",
+      "Left adductor tendinopathy"
+    ],
+    [
+      "Right S2 radiculopathy",
+      "Right adductor tendinopathy"
+    ],
+    [
+      "Right S2 radiculopathy",
+      "Left sciatica"
+    ],
+    [
+      "Right S2 radiculopathy",
+      "Right sciatica"
+    ],
+    [
+      "Craniocervical joint injury",
+      "Left C2 radiculopathy"
+    ],
+    [
+      "Craniocervical joint injury",
+      "Left C3 radiculopathy"
+    ],
+    [
+      "Craniocervical joint injury",
+      "Left C4 radiculopathy"
+    ],
+    [
+      "Craniocervical joint injury",
+      "Right C2 radiculopathy"
+    ],
+    [
+      "Craniocervical joint injury",
+      "Right C3 radiculopathy"
+    ],
+    [
+      "Craniocervical joint injury",
+      "Right C4 radiculopathy"
+    ]
+  ],
+  "short2clear_nodes_dict": {
+    "Injury C1-C2 region": "Injury C1-C2 region",
+    "Injury C2-C3 region": "Injury C2-C3 region",
+    "Injury C3-C4 region": "Injury C3-C4 region",
+    "Injury C4-C5 region": "Injury C4-C5 region",
+    "Injury C5-C6 region": "Injury C5-C6 region",
+    "Injury C6-C7 region": "Injury C6-C7 region",
+    "Injury C7-C8 region": "Injury C7-C8 region",
+    "Injury C8-T1 region": "Injury C8-T1 region",
+    "Injury L1-L2 region": "Injury L1-L2 region",
+    "Injury L2-L3 region": "Injury L2-L3 region",
+    "Injury L3-L4 region": "Injury L3-L4 region",
+    "Injury L4-L5 region": "Injury L4-L5 region",
+    "Injury L5-S1 region": "Injury L5-S1 region",
+    "Injury S1-S2 region": "Injury S1-S2 region",
+    "Injury T1-T2 region": "Injury T1-T2 region",
+    "Injury T10-T11 region": "Injury T10-T11 region",
+    "Injury T11-T12 region": "Injury T11-T12 region",
+    "Injury T12-L1 region": "Injury T12-L1 region",
+    "Injury T2-T3 region": "Injury T2-T3 region",
+    "Injury T3-T4 region": "Injury T3-T4 region",
+    "Injury T4-T5 region": "Injury T4-T5 region",
+    "Injury T5-T6 region": "Injury T5-T6 region",
+    "Injury T6-T7 region": "Injury T6-T7 region",
+    "Injury T7-T8 region": "Injury T7-T8 region",
+    "Injury T8-T9 region": "Injury T8-T9 region",
+    "Injury T9-T10 region": "Injury T9-T10 region",
+    "Craniocervical joint injury": "Craniocervical joint injury",
+    "Left C2 radiculopathy": "Left C2 radiculopathy",
+    "Right C2 radiculopathy": "Right C2 radiculopathy",
+    "Left C3 radiculopathy": "Left C3 radiculopathy",
+    "Right C3 radiculopathy": "Right C3 radiculopathy",
+    "Left C4 radiculopathy": "Left C4 radiculopathy",
+    "Right C4 radiculopathy": "Right C4 radiculopathy",
+    "Left C5 radiculopathy": "Left C5 radiculopathy",
+    "Right C5 radiculopathy": "Right C5 radiculopathy",
+    "Left C6 radiculopathy": "Left C6 radiculopathy",
+    "Right C6 radiculopathy": "Right C6 radiculopathy",
+    "Left C7 radiculopathy": "Left C7 radiculopathy",
+    "Right C7 radiculopathy": "Right C7 radiculopathy",
+    "Left C8 radiculopathy": "Left C8 radiculopathy",
+    "Right C8 radiculopathy": "Right C8 radiculopathy",
+    "Left T1 radiculopathy": "Left T1 radiculopathy",
+    "Right T1 radiculopathy": "Right T1 radiculopathy",
+    "Left T2 radiculopathy": "Left T2 radiculopathy",
+    "Right T2 radiculopathy": "Right T2 radiculopathy",
+    "Left T3 radiculopathy": "Left T3 radiculopathy",
+    "Right T3 radiculopathy": "Right T3 radiculopathy",
+    "Left T4 radiculopathy": "Left T4 radiculopathy",
+    "Right T4 radiculopathy": "Right T4 radiculopathy",
+    "Left T5 radiculopathy": "Left T5 radiculopathy",
+    "Right T5 radiculopathy": "Right T5 radiculopathy",
+    "Left T6 radiculopathy": "Left T6 radiculopathy",
+    "Right T6 radiculopathy": "Right T6 radiculopathy",
+    "Left T7 radiculopathy": "Left T7 radiculopathy",
+    "Right T7 radiculopathy": "Right T7 radiculopathy",
+    "Left T8 radiculopathy": "Left T8 radiculopathy",
+    "Right T8 radiculopathy": "Right T8 radiculopathy",
+    "Left T9 radiculopathy": "Left T9 radiculopathy",
+    "Right T9 radiculopathy": "Right T9 radiculopathy",
+    "Left T10 radiculopathy": "Left T10 radiculopathy",
+    "Right T10 radiculopathy": "Right T10 radiculopathy",
+    "Left T11 radiculopathy": "Left T11 radiculopathy",
+    "Right T11 radiculopathy": "Right T11 radiculopathy",
+    "Left T12 radiculopathy": "Left T12 radiculopathy",
+    "Right T12 radiculopathy": "Right T12 radiculopathy",
+    "Left L1 radiculopathy": "Left L1 radiculopathy",
+    "Right L1 radiculopathy": "Right L1 radiculopathy",
+    "Left L2 radiculopathy": "Left L2 radiculopathy",
+    "Right L2 radiculopathy": "Right L2 radiculopathy",
+    "Left L3 radiculopathy": "Left L3 radiculopathy",
+    "Right L3 radiculopathy": "Right L3 radiculopathy",
+    "Left L4 radiculopathy": "Left L4 radiculopathy",
+    "Right L4 radiculopathy": "Right L4 radiculopathy",
+    "Left L5 radiculopathy": "Left L5 radiculopathy",
+    "Right L5 radiculopathy": "Right L5 radiculopathy",
+    "Left S1 radiculopathy": "Left S1 radiculopathy",
+    "Right S1 radiculopathy": "Right S1 radiculopathy",
+    "Left S2 radiculopathy": "Left S2 radiculopathy",
+    "Right S2 radiculopathy": "Right S2 radiculopathy",
+    "Irritable bowel syndrome": "Irritable bowel syndrome",
+    "Left neck problems": "Left neck problems",
+    "Neck pain": "Neck pain",
+    "Right neck pain": "Right neck pain",
+    "Left tinnitus": "Left tinnitus",
+    "Left eye problems": "Left eye problems",
+    "Left ear problems": "Left ear problems",
+    "Right tinnitus": "Right tinnitus",
+    "Right eye problems": "Right eye problems",
+    "Right ear problems": "Right ear problems",
+    "Headache": "Headache",
+    "Left jaw problems": "Left jaw problems",
+    "Left forehead headache": "Left forehead headache",
+    "Mouth problems": "Mouth problems",
+    "Forehead headache": "Forehead headache",
+    "Right forehead headache": "Right forehead headache",
+    "Right Patellofemoral syndrome": "Right Patellofemoral syndrome",
+    "Pharyngeal discomfort": "Pharyngeal discomfort",
+    "Right jaw problems": "Right jaw problems",
+    "Back headache": "Back headache",
+    "Right back headache": "Right back headache",
+    "Left collarbone pain": "Left collarbone pain",
+    "Right collarbone pain": "Right collarbone pain",
+    "Central chest pain": "Central chest pain",
+    "Left central chest pain": "Left central chest pain",
+    "Left central chest disorders": "Left central chest disorders",
+    "Right front shoulder issues": "Right front shoulder issues",
+    "Left shoulder impingement": "Left shoulder impingement",
+    "Right shoulder impingement": "Right shoulder impingement",
+    "Left shoulder issues": "Left shoulder issues",
+    "Left shoulder trouble": "Left shoulder trouble",
+    "Right shoulder issues": "Right shoulder issues",
+    "Right shoulder trouble": "Right shoulder trouble",
+    "Left upper arm issues": "Left upper arm issues",
+    "Left upper elbow pain": "Left upper elbow pain",
+    "Inter-scapular problems": "Inter-scapular problems",
+    "Left inter-scapular issues": "Left inter-scapular issues",
+    "Right inter-scapular issues": "Right inter-scapular issues",
+    "Left lateral elbow issues": "Left lateral elbow issues",
+    "Left lateral arm issues": "Left lateral arm issues",
+    "Right lateral elbow issues": "Right lateral elbow issues",
+    "Left elbow issues": "Left elbow issues",
+    "Right elbow issues": "Right elbow issues",
+    "Left arm issues": "Left arm issues",
+    "Left thumb issues": "Left thumb issues",
+    "Right thumb issues": "Right thumb issues",
+    "Left wrist issues": "Left wrist issues",
+    "Right wrist issues": "Right wrist issues",
+    "Left forearm issues": "Left forearm issues",
+    "Right forearm issues": "Right forearm issues",
+    "Left hand issues": "Left hand issues",
+    "Right hand issues": "Right hand issues",
+    "Left arm fold issues": "Left arm fold issues",
+    "Right arm issues": "Right arm issues",
+    "Right arm fold issues": "Right arm fold issues",
+    "Left medial elbow issues": "Left medial elbow issues",
+    "Right medial elbow issues": "Right medial elbow issues",
+    "Left finger issues": "Left finger issues",
+    "Right finger issues": "Right finger issues",
+    "Left little finger issues": "Left little finger issues",
+    "Right little finger issues": "Right little finger issues",
+    "Left groin issues": "Left groin issues",
+    "Left medial groin issues": "Left medial groin issues",
+    "Left lateral groin issues": "Left lateral groin issues",
+    "Central groin issues": "Central groin issues",
+    "Right lateral groin issues": "Right lateral groin issues",
+    "Right groin issues": "Right groin issues",
+    "Left adductor tendinopathy": "Left adductor tendinopathy",
+    "Right adductor tendinopathy": "Right adductor tendinopathy",
+    "Left hip issues": "Left hip issues",
+    "Left back headache": "Left back headache",
+    "Back issues": "Back issues",
+    "Left lower back pain": "Left lower back pain",
+    "Lower back pain": "Lower back pain",
+    "Right lower back pain": "Right lower back pain",
+    "Left front thigh issues": "Left front thigh issues",
+    "Right front thigh issues": "Right front thigh issues",
+    "Right thigh issues": "Right thigh issues",
+    "Left leg issues": "Left leg issues",
+    "Left thigh issues": "Left thigh issues",
+    "Right leg issues": "Right leg issues",
+    "Right medial calf issues": "Right medial calf issues",
+    "Left Patellofemoral syndrome": "Left Patellofemoral syndrome",
+    "Left iliac crest issues": "Left iliac crest issues",
+    "Right hip issues": "Right hip issues",
+    "Right iliac crest issues": "Right iliac crest issues",
+    "Left medial knee issues": "Left medial knee issues",
+    "Left front knee issues": "Left front knee issues",
+    "Right medial knee issues": "Right medial knee issues",
+    "Right front knee issues": "Right front knee issues",
+    "Left tibial periostalgia": "Left tibial periostalgia",
+    "Right tibial periostalgia": "Right tibial periostalgia",
+    "Left lateral calf issues": "Left lateral calf issues",
+    "Left knee issues": "Left knee issues",
+    "Right knee issues": "Right knee issues",
+    "Left toe joint issues": "Left toe joint issues",
+    "Left big toe issues": "Left big toe issues",
+    "Right big toe issues": "Right big toe issues",
+    "Left foot issues": "Left foot issues",
+    "Left ankle issues": "Left ankle issues",
+    "Right ankle issues": "Right ankle issues",
+    "Left foot arch issues": "Left foot arch issues",
+    "Right foot arch issues": "Right foot arch issues",
+    "Right Morton\u2019s neuroma": "Right Morton\u2019s neuroma",
+    "Right toe joint issues": "Right toe joint issues",
+    "Left sciatica": "Left sciatica",
+    "Right sciatica": "Right sciatica",
+    "Left buttock issues": "Left buttock issues",
+    "Left calf issues": "Left calf issues",
+    "Right buttock issues": "Right buttock issues",
+    "Left toe issues": "Left toe issues",
+    "Right foot issues": "Right foot issues",
+    "Right toe issues": "Right toe issues",
+    "Right calf issues": "Right calf issues",
+    "Right dorsal knee issues": "Right dorsal knee issues",
+    "Left dorsal knee issues": "Left dorsal knee issues",
+    "Left lateral knee issues": "Left lateral knee issues",
+    "Right lateral knee issues": "Right lateral knee issues",
+    "Left little toe issues": "Left little toe issues",
+    "Left lateral foot issues": "Left lateral foot issues",
+    "Right lateral foot issues": "Right lateral foot issues",
+    "Right heel issues": "Right heel issues",
+    "Heel issues": "Heel issues",
+    "Left heel issues": "Left heel issues",
+    "Coccyx pain": "Coccyx pain",
+    "Left posterior thigh issues": "Left posterior thigh issues",
+    "Right posterior thigh issues": "Right posterior thigh issues",
+    "Left Achilles issues": "Left Achilles issues",
+    "Left Achilles tendinopathy": "Left Achilles tendinopathy",
+    "Left Achilles pain": "Left Achilles pain",
+    "Right Achilles issues": "Right Achilles issues",
+    "Right Achilles tendinopathy": "Right Achilles tendinopathy",
+    "Right Achilles pain": "Right Achilles pain",
+    "Thoracic back issues": "Thoracic back issues",
+    "Chest issues": "Chest issues",
+    "Left chest issues": "Left chest issues",
+    "Right chest issues": "Right chest issues",
+    "Thoracic dysfunction": "Thoracic dysfunction",
+    "Upper abdominal issues": "Upper abdominal issues",
+    "Lateral abdominal issues": "Lateral abdominal issues",
+    "Abdominal issues": "Abdominal issues",
+    "Left lower abdominal issues": "Left lower abdominal issues",
+    "Lower abdominal issues": "Lower abdominal issues"
+  },
+  "source": {
+    "paper": "Neuropathic Pain Diagnosis Simulator for Causal Discovery Algorithm Evaluation",
+    "website": "https://observablehq.com/@turuibo/the-complete-causal-graph-of-neuropathic-pain-diagnosis"
+  }
+}

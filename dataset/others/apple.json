@@ -1,0 +1,447 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks Diagnosing Post-Harvest Diseases of Apple",
+  "KNOWLEDGE_AREA": "agriculture, Post-Harvest Diseases of Apple",
+  "short2clear_nodes_dict": {
+    "disease": "specific post-harvest disease affecting the apple",
+    "rot": "rot in the apple",
+    "stage": "stage of apple disease",
+    "spot": "spot on the apple",
+    "halo": "halo around the lesion",
+    "mycelium_spore": "mycelium or spores on the apple",
+    "sclerotia": "sclerotia",
+    "lenticel": "lenticels are affected",
+    "wound": "wound on the apple",
+    "calyx": "calyx is affected",
+    "stalk": "stalk is affected",
+    "core": "core of the apple is affected",
+    "number_lesions": "numbereof lesions present",
+    "lesion_form": "form of the lesion",
+    "lesion_appearance": "appearance of the lesion",
+    "lesion_area": "area of the lesion",
+    "lesion_size": "size of the lesion",
+    "lesion_margin": "margin of the lesion",
+    "lesion_surface": "surface of the lesion",
+    "lesion_crack": "lesion is cracked",
+    "rot_shape": "shape of the rot",
+    "rot_margin": "margin of the rot",
+    "rot_texture": "texture of the rot",
+    "rot_texture_opaque": "rot texture is opaque or glassy",
+    "rot_texture_pressure": "pressure of the rot texture",
+    "halo_colour": "color of the halo",
+    "spore_colour": "color of the spores",
+    "spore_distribution": "distribution of spores",
+    "spore_origin": "origin of the spores"
+  },
+  "states": {
+    "disease": [
+      "alternaria_rot",
+      "alternaria_spot",
+      "bitter_rot",
+      "botrytis",
+      "mucor_rot",
+      "penicillium",
+      "neofabraea",
+      "fusarium",
+      "diplodia",
+      "cadophora"
+    ],
+    "rot": [
+      "True",
+      "False"
+    ],
+    "stage": [
+      "early",
+      "medium",
+      "late"
+    ],
+    "spot": [
+      "True",
+      "False"
+    ],
+    "halo": [
+      "True",
+      "False"
+    ],
+    "mycelium_spore": [
+      "True",
+      "False"
+    ],
+    "sclerotia": [
+      "True",
+      "False"
+    ],
+    "lenticel": [
+      "True",
+      "False"
+    ],
+    "wound": [
+      "True",
+      "False"
+    ],
+    "calyx": [
+      "True",
+      "False"
+    ],
+    "stalk": [
+      "True",
+      "False"
+    ],
+    "core": [
+      "True",
+      "False"
+    ],
+    "number_lesions": [
+      "single",
+      "few",
+      "multiple"
+    ],
+    "lesion_form": [
+      "circular",
+      "irregular"
+    ],
+    "lesion_appearance": [
+      "dry",
+      "watery",
+      "baked"
+    ],
+    "lesion_area": [
+      "plane",
+      "flat",
+      "sunken",
+      "collapsed"
+    ],
+    "lesion_size": [
+      "xs",
+      "s",
+      "m",
+      "l",
+      "xl"
+    ],
+    "lesion_margin": [
+      "sharp",
+      "indistinct"
+    ],
+    "lesion_surface": [
+      "unwrinkled",
+      "slightly_wrinkled",
+      "wrinkled",
+      "corky"
+    ],
+    "lesion_crack": [
+      "uncracked",
+      "cracked",
+      "parchment"
+    ],
+    "rot_shape": [
+      "conical",
+      "rounded",
+      "irregular",
+      "NA"
+    ],
+    "rot_margin": [
+      "sharp",
+      "indistinct",
+      "NA"
+    ],
+    "rot_texture": [
+      "dry",
+      "moist",
+      "juicy",
+      "NA"
+    ],
+    "rot_texture_opaque": [
+      "opaque",
+      "glassy",
+      "NA"
+    ],
+    "rot_texture_pressure": [
+      "firm",
+      "soft",
+      "spongy",
+      "NA"
+    ],
+    "halo_colour": [
+      "red",
+      "yellow",
+      "light_green",
+      "brown",
+      "NA"
+    ],
+    "spore_colour": [
+      "grey",
+      "dark_grey",
+      "salmon_pink",
+      "white",
+      "green-blue",
+      "brown",
+      "peppered",
+      "yellow",
+      "NA"
+    ],
+    "spore_distribution": [
+      "mycelium_spore",
+      "random",
+      "concentric",
+      "NA"
+    ],
+    "spore_origin": [
+      "wound",
+      "lenticels",
+      "cracks",
+      "NA"
+    ]
+  },
+  "structure": [
+    [
+      "disease",
+      "rot"
+    ],
+    [
+      "disease",
+      "spot"
+    ],
+    [
+      "disease",
+      "halo"
+    ],
+    [
+      "disease",
+      "mycelium_spore"
+    ],
+    [
+      "disease",
+      "sclerotia"
+    ],
+    [
+      "disease",
+      "lenticel"
+    ],
+    [
+      "disease",
+      "wound"
+    ],
+    [
+      "disease",
+      "calyx"
+    ],
+    [
+      "disease",
+      "stalk"
+    ],
+    [
+      "disease",
+      "core"
+    ],
+    [
+      "disease",
+      "number_lesions"
+    ],
+    [
+      "disease",
+      "lesion_form"
+    ],
+    [
+      "disease",
+      "lesion_appearance"
+    ],
+    [
+      "disease",
+      "lesion_area"
+    ],
+    [
+      "disease",
+      "lesion_size"
+    ],
+    [
+      "disease",
+      "lesion_margin"
+    ],
+    [
+      "disease",
+      "lesion_surface"
+    ],
+    [
+      "disease",
+      "lesion_crack"
+    ],
+    [
+      "disease",
+      "rot_shape"
+    ],
+    [
+      "disease",
+      "rot_margin"
+    ],
+    [
+      "disease",
+      "rot_texture"
+    ],
+    [
+      "disease",
+      "rot_texture_opaque"
+    ],
+    [
+      "disease",
+      "rot_texture_pressure"
+    ],
+    [
+      "disease",
+      "halo_colour"
+    ],
+    [
+      "disease",
+      "spore_colour"
+    ],
+    [
+      "disease",
+      "spore_distribution"
+    ],
+    [
+      "disease",
+      "spore_origin"
+    ],
+    [
+      "rot",
+      "rot_shape"
+    ],
+    [
+      "rot",
+      "rot_margin"
+    ],
+    [
+      "rot",
+      "rot_texture"
+    ],
+    [
+      "rot",
+      "rot_texture_opaque"
+    ],
+    [
+      "rot",
+      "rot_texture_pressure"
+    ],
+    [
+      "stage",
+      "rot"
+    ],
+    [
+      "stage",
+      "spot"
+    ],
+    [
+      "stage",
+      "halo"
+    ],
+    [
+      "stage",
+      "mycelium_spore"
+    ],
+    [
+      "stage",
+      "sclerotia"
+    ],
+    [
+      "stage",
+      "lenticel"
+    ],
+    [
+      "stage",
+      "wound"
+    ],
+    [
+      "stage",
+      "calyx"
+    ],
+    [
+      "stage",
+      "stalk"
+    ],
+    [
+      "stage",
+      "core"
+    ],
+    [
+      "stage",
+      "lesion_form"
+    ],
+    [
+      "stage",
+      "lesion_appearance"
+    ],
+    [
+      "stage",
+      "lesion_area"
+    ],
+    [
+      "stage",
+      "lesion_size"
+    ],
+    [
+      "stage",
+      "lesion_margin"
+    ],
+    [
+      "stage",
+      "lesion_surface"
+    ],
+    [
+      "stage",
+      "lesion_crack"
+    ],
+    [
+      "stage",
+      "rot_shape"
+    ],
+    [
+      "stage",
+      "rot_margin"
+    ],
+    [
+      "stage",
+      "rot_texture"
+    ],
+    [
+      "stage",
+      "rot_texture_opaque"
+    ],
+    [
+      "stage",
+      "rot_texture_pressure"
+    ],
+    [
+      "stage",
+      "halo_colour"
+    ],
+    [
+      "stage",
+      "spore_colour"
+    ],
+    [
+      "stage",
+      "spore_distribution"
+    ],
+    [
+      "stage",
+      "spore_origin"
+    ],
+    [
+      "halo",
+      "halo_colour"
+    ],
+    [
+      "mycelium_spore",
+      "spore_colour"
+    ],
+    [
+      "mycelium_spore",
+      "spore_distribution"
+    ],
+    [
+      "mycelium_spore",
+      "spore_origin"
+    ]
+  ],
+  "source": {
+    "paper": "Case Study on the Development of a Recommender for Apple Disease Diagnosis with a Knowledge-based Bayesian Network"
+  }
+}

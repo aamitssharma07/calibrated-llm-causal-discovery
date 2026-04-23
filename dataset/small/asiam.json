@@ -1,0 +1,27 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network models the causal relationships for diagnosing respiratory diseases, considering risk factors and symptoms. It helps estimate disease probabilities based on observed indicators.",
+    "KNOWLEDGE_AREA":"Medical diagnosis, respiratory diseases, epidemiology, expert systems, artificial intelligence, medical informatics",
+    "short2clear_nodes_dict": {"asia":"The patient has recently travelled to Asian country",
+                               "tub":"The patient has tuberculosis",
+                                "smoke":"The patient is a smoker",
+                                "lung":"The patient has lung cancer",
+                                "bronc":"The patient has bronchitis",
+                                "xray":"The patient has an abnormal X-ray",
+                                "dysp":"The patient has dyspnoea"},
+  "comment": "The 'either' node has been dropped from the original network",
+  "structure": [
+    ["asia", "tub"],
+    ["tub", "xray"],
+    ["tub", "dysp"],
+    ["lung", "xray"],
+    ["lung", "dysp"],
+    ["smoke", "lung"],
+    ["smoke", "bronc"],
+    ["bronc", "dysp"]
+    ],
+
+  "source": {
+    "paper": "Local Computation with Probabilities on Graphical Structures and their Application to Expert Systems (with discussion).",
+    "website": "https://www.bnlearn.com/bnrepository/discrete-small.html#asia"
+  }
+        }

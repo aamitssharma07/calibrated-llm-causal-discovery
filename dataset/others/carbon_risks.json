@@ -1,0 +1,145 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network model is used to assess the relative impacts of various biophysical risk factors, such as fire, drought, and grazing, on carbon storage and sequestration in vegetation under current and future climate conditions. It integrates probabilistic models to evaluate how these disturbances influence carbon dynamics and the likelihood of recruitment failure in regeneration projects. This approach allows for a nuanced understanding of the key drivers affecting carbon offset projects in semi-arid environments",
+  "KNOWLEDGE_AREA": "Carbon dynamics, climate change impacts, wildfire ecology, drought ecology, grazing management, semi-arid ecosystems, vegetation carbon sequestration, forest and woodland ecology, land use management, ecosystem disturbance.",
+  "short2clear_nodes_dict": {
+    "Vegetation community": "Vegetation community",
+    "Vegetation state": "Vegetation state",
+    "Water availability/drought index": "Water availability drought index",
+    "Grazing intensity": "Grazing intensity",
+    "Fire": "Fire likelihood",
+    "Fire-induced mortality": "Fire-induced mortality",
+    "Recruitment event": "successful establishment of new plants",
+    "Drought-induced mortality": "Drought-induced mortality",
+    "Reductions in C sequestration and storage": "Reductions in Carbon sequestration and storage",
+    "Risk of recruitment failure in regeneration projects": "Likelihood of unsuccessful plant establishment."
+  },
+  "states": {
+    "Vegetation community": [
+      "White Cypress Pine woodlands",
+      "Mallee woodlands",
+      "Mulga woodlands and shrublands",
+      "Poplar box woodlands"
+    ],
+    "Vegetation state": [
+      "Woodland",
+      "Grassland",
+      "Grassland and scattered woody species",
+      "Dense shrubland"
+    ],
+    "Water availability/drought index": [
+      "Extremely wet",
+      "Wet",
+      "Average",
+      "Dry",
+      "Extremely dry"
+    ],
+    "Grazing intensity": [
+      "Low",
+      "Moderate",
+      "High"
+    ],
+    "Fire": [
+      "Yes",
+      "No"
+    ],
+    "Fire-induced mortality": [
+      "NA",
+      "None",
+      "Small - epicormic resprouting",
+      "Small - basal resprouting",
+      "Large"
+    ],
+    "Recruitment event": [
+      "None",
+      "Small",
+      "Large"
+    ],
+    "Drought-induced mortality": [
+      "NA",
+      "None",
+      "Small",
+      "Large"
+    ],
+    "Reductions in C sequestration and storage": [
+      "NA",
+      "None",
+      "Small",
+      "Large"
+    ],
+    "Risk of recruitment failure in regeneration projects": [
+      "NA",
+      "None",
+      "Partial failure to recruit",
+      "Complete failure to recruit"
+    ]
+  },
+  "structure": [
+    [
+      "Water availability/drought index",
+      "Fire"
+    ],
+    [
+      "Water availability/drought index",
+      "Drought-induced mortality"
+    ],
+    [
+      "Water availability/drought index",
+      "Recruitment event"
+    ],
+    [
+      "Grazing intensity",
+      "Recruitment event"
+    ],
+    [
+      "Grazing intensity",
+      "Drought-induced mortality"
+    ],
+    [
+      "Fire",
+      "Fire-induced mortality"
+    ],
+    [
+      "Fire",
+      "Recruitment event"
+    ],
+    [
+      "Recruitment event",
+      "Risk of recruitment failure in regeneration projects"
+    ],
+    [
+      "Vegetation community",
+      "Fire-induced mortality"
+    ],
+    [
+      "Vegetation community",
+      "Recruitment event"
+    ],
+    [
+      "Vegetation community",
+      "Drought-induced mortality"
+    ],
+    [
+      "Fire-induced mortality",
+      "Reductions in C sequestration and storage"
+    ],
+    [
+      "Vegetation state",
+      "Fire-induced mortality"
+    ],
+    [
+      "Vegetation state",
+      "Drought-induced mortality"
+    ],
+    [
+      "Vegetation state",
+      "Risk of recruitment failure in regeneration projects"
+    ],
+    [
+      "Drought-induced mortality",
+      "Reductions in C sequestration and storage"
+    ]
+  ],
+  "source": {
+    "paper": "Risks to carbon dynamics in semi-arid woodlands of eastern Australia under current and future climates"
+  }
+}

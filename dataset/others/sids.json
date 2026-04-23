@@ -1,0 +1,214 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian network decision models for supporting the categorization of sudden unexpected infant death",
+  "KNOWLEDGE_AREA": "medicine, pediatry,sudden infant death syndrom",
+  "short2clear_nodes_dict": {
+    "Preterm birth": "Preterm birth",
+    "Sex": "Gender of infant",
+    "Low birth weight": "Low birth weight",
+    "Age of death": "Age of death",
+    "Clinical symptoms of infection": "Clinical symptoms of infection",
+    "Vaccination within 1 month before death": "Vaccination within 1 month before death",
+    "Breastfeeding": "infant was breastfed",
+    "Co-sleeping": "infant slept in the same bed as the caregiver",
+    "Death during sleep": "infant passed away while sleeping",
+    "Number of siblings": "number of siblings the infant had",
+    "Passive smoking": "exposure to secondhand passive smoke",
+    "Sleeping position": "Sleeping position of the infant",
+    "Death because of Sudden infant death syndrome or other reasons": "Death because of Sudden infant death syndrome or other reasons",
+    "Maltreatment": "Maltreatment with the infant",
+    "Alcohol infuence during childcare with caregivers": "Alcohol infuence during childcare with caregivers",
+    "Maternal age": "Maternal age",
+    "Family history of sudden unexpected infant death": "Family history of sudden unexpected infant death"
+  },
+  "states": {
+    "Preterm birth": [
+      "True",
+      "False"
+    ],
+    "Sex": [
+      "Male",
+      "Female"
+    ],
+    "Low birth weight": [
+      "True",
+      "False"
+    ],
+    "Age of death": [
+      "0-2 months",
+      "3-6 months",
+      "7-11 months"
+    ],
+    "Clinical symptoms of infection": [
+      "True",
+      "False"
+    ],
+    "Vaccination within 1 month before death": [
+      "True",
+      "False"
+    ],
+    "Breastfeeding": [
+      "True",
+      "False"
+    ],
+    "Co-sleeping": [
+      "True",
+      "False"
+    ],
+    "Death during sleep": [
+      "True",
+      "False"
+    ],
+    "Number of siblings": [
+      "none",
+      "one",
+      "two and more"
+    ],
+    "Passive smoking": [
+      "True",
+      "False"
+    ],
+    "Sleeping position": [
+      "prone",
+      "supine",
+      "lateral"
+    ],
+    "Death because of Sudden infant death syndrome or other reasons": [
+      "SIDS",
+      "Pneumonia",
+      "Peritonitis",
+      "Congenital anomaly",
+      "Abuse",
+      "Asphyxia",
+      "Drowning"
+    ],
+    "Maltreatment": [
+      "True",
+      "False"
+    ],
+    "Alcohol infuence during childcare with caregivers": [
+      "True",
+      "False"
+    ],
+    "Maternal age": [
+      "20-34",
+      "35 and above"
+    ],
+    "Family history of sudden unexpected infant death": [
+      "True",
+      "False"
+    ]
+  },
+  "structure": [
+    [
+      "Preterm birth",
+      "Sex"
+    ],
+    [
+      "Preterm birth",
+      "Low birth weight"
+    ],
+    [
+      "Preterm birth",
+      "Clinical symptoms of infection"
+    ],
+    [
+      "Preterm birth",
+      "Maltreatment"
+    ],
+    [
+      "Sex",
+      "Low birth weight"
+    ],
+    [
+      "Low birth weight",
+      "Age of death"
+    ],
+    [
+      "Low birth weight",
+      "Breastfeeding"
+    ],
+    [
+      "Age of death",
+      "Death during sleep"
+    ],
+    [
+      "Age of death",
+      "Death because of Sudden infant death syndrome or other reasons"
+    ],
+    [
+      "Clinical symptoms of infection",
+      "Age of death"
+    ],
+    [
+      "Clinical symptoms of infection",
+      "Death during sleep"
+    ],
+    [
+      "Vaccination within 1 month before death",
+      "Age of death"
+    ],
+    [
+      "Vaccination within 1 month before death",
+      "Maternal age"
+    ],
+    [
+      "Breastfeeding",
+      "Co-sleeping"
+    ],
+    [
+      "Breastfeeding",
+      "Maltreatment"
+    ],
+    [
+      "Co-sleeping",
+      "Death because of Sudden infant death syndrome or other reasons"
+    ],
+    [
+      "Death during sleep",
+      "Co-sleeping"
+    ],
+    [
+      "Death during sleep",
+      "Death because of Sudden infant death syndrome or other reasons"
+    ],
+    [
+      "Number of siblings",
+      "Clinical symptoms of infection"
+    ],
+    [
+      "Passive smoking",
+      "Death during sleep"
+    ],
+    [
+      "Sleeping position",
+      "Death during sleep"
+    ],
+    [
+      "Maltreatment",
+      "Passive smoking"
+    ],
+    [
+      "Maltreatment",
+      "Alcohol infuence during childcare with caregivers"
+    ],
+    [
+      "Alcohol infuence during childcare with caregivers",
+      "Sleeping position"
+    ],
+    [
+      "Maternal age",
+      "Number of siblings"
+    ],
+    [
+      "Maternal age",
+      "Maltreatment"
+    ],
+    [
+      "Family history of sudden unexpected infant death",
+      "Maltreatment"
+    ]
+  ],
+  "source": {
+    "paper": "A proof-of-concept study to construct Bayesian network decision models for supporting the categorization of sudden unexpected infant death"
+  }
+}

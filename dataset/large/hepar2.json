@@ -1,0 +1,878 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks for Diagnosis of Liver Disorders",
+  "KNOWLEDGE_AREA": "medicine,liver disorders",
+  "short2clear_nodes_dict": {
+    "transfusion": "patient has received a blood transfusion",
+    "vh_amn": "viral hepatitis",
+    "injections": "patient has received injections",
+    "ChHepatitis": "status of chronic hepatitis",
+    "fibrosis": "liver fibrosis",
+    "Steatosis": "liver steatosis (fatty liver)",
+    "Cirrhosis": "status of liver cirrhosis",
+    "PBC": "primary biliary cholangitis",
+    "Hyperbilirubinemia": "high levels of bilirubin in the blood",
+    "ESR": "erythrocyte sedimentation rate",
+    "age": "age of the patient",
+    "sex": "gender of the patient",
+    "hepatotoxic": "exposure to liver-toxic substances",
+    "RHepatitis": "viral hepatitis caused by the R virus",
+    "obesity": "obesity",
+    "alcoholism": "alcoholism",
+    "THepatitis": "toxic hepatitis",
+    "albumin": "albumin",
+    "alcohol": "alcohol consumption",
+    "alt": "level of alanine aminotransferase in the blood",
+    "ama": "antimitochondrial antibodies",
+    "gallstones": "gallstones",
+    "amylase": "level of amylase in the blood",
+    "anorexia": "anorexia",
+    "proteins": "total proteins in the blood",
+    "ascites": "ascites (abdominal fluid accumulation)",
+    "ast": "aspartate aminotransferase",
+    "bilirubin": "level of bilirubin in the blood",
+    "platelet": "evel of platelets in the blood",
+    "inr": "international normalized ratio",
+    "bleeding": "bleeding",
+    "carcinoma": "liver carcinoma",
+    "choledocholithotomy": "patient has undergone choledocholithotomy",
+    "cholesterol": "level of cholesterol in the blood",
+    "encephalopathy": "hepatic encephalopathy",
+    "consciousness": "altered consciousness",
+    "density": "liver density changes",
+    "diabetes": "diabetes",
+    "edema": "edema",
+    "edge": "liver edge abnormalities",
+    "fat": "liver fat accumulation",
+    "fatigue": "fatigue",
+    "flatulence": "flatulence",
+    "ggtp": "gamma-glutamyl transferase in the blood",
+    "hbc_anti": "hepatitis B core antibodies",
+    "hbeag": "hepatitis B e antigen",
+    "hbsag": "hepatitis B surface antigen",
+    "hbsag_anti": "hepatitis B surface antibodies",
+    "hcv_anti": "hepatitis C antibodies",
+    "hepatomegaly": "hepatomegaly (enlarged liver)",
+    "hepatalgia": "liver pain (hepatalgia)",
+    "hospital": "patient has been admitted to the hospital",
+    "surgery": "patient has undergone surgery",
+    "irregular_liver": "irregular liver surface",
+    "itching": "itching",
+    "jaundice": "jaundice",
+    "joints": "joint symptoms",
+    "le_cells": "lupus erythematosus cells",
+    "nausea": "nausea",
+    "pain": "generalized pain",
+    "pain_ruq": "pain in the right upper quadrant of the abdomen",
+    "palms": "palmar erythema",
+    "phosphatase": "level of alkaline phosphatase in the blood",
+    "pressure_ruq": "pressure in the right upper quadrant of the abdomen",
+    "skin": "skin symptoms",
+    "spiders": "spider angiomas",
+    "spleen": "splenomegaly (enlarged spleen)",
+    "triglycerides": "triglycerides in the blood",
+    "upper_pain": "abdominal pain",
+    "urea": "level of urea in the blood"
+  },
+  "states": {
+    "transfusion": [
+      "present",
+      "absent"
+    ],
+    "vh_amn": [
+      "present",
+      "absent"
+    ],
+    "injections": [
+      "present",
+      "absent"
+    ],
+    "ChHepatitis": [
+      "active",
+      "persistent",
+      "absent"
+    ],
+    "fibrosis": [
+      "present",
+      "absent"
+    ],
+    "Steatosis": [
+      "present",
+      "absent"
+    ],
+    "Cirrhosis": [
+      "decompensate",
+      "compensate",
+      "absent"
+    ],
+    "PBC": [
+      "present",
+      "absent"
+    ],
+    "Hyperbilirubinemia": [
+      "present",
+      "absent"
+    ],
+    "ESR": [
+      "a200_50",
+      "a49_15",
+      "a14_0"
+    ],
+    "age": [
+      "age65_100",
+      "age51_65",
+      "age31_50",
+      "age0_30"
+    ],
+    "sex": [
+      "female",
+      "male"
+    ],
+    "hepatotoxic": [
+      "present",
+      "absent"
+    ],
+    "RHepatitis": [
+      "present",
+      "absent"
+    ],
+    "obesity": [
+      "present",
+      "absent"
+    ],
+    "alcoholism": [
+      "present",
+      "absent"
+    ],
+    "THepatitis": [
+      "present",
+      "absent"
+    ],
+    "albumin": [
+      "a70_50",
+      "a49_30",
+      "a29_0"
+    ],
+    "alcohol": [
+      "present",
+      "absent"
+    ],
+    "alt": [
+      "a850_200",
+      "a199_100",
+      "a99_35",
+      "a34_0"
+    ],
+    "ama": [
+      "present",
+      "absent"
+    ],
+    "gallstones": [
+      "present",
+      "absent"
+    ],
+    "amylase": [
+      "a1400_500",
+      "a499_300",
+      "a299_0"
+    ],
+    "anorexia": [
+      "present",
+      "absent"
+    ],
+    "proteins": [
+      "a10_6",
+      "a5_2"
+    ],
+    "ascites": [
+      "present",
+      "absent"
+    ],
+    "ast": [
+      "a700_400",
+      "a399_150",
+      "a149_40",
+      "a39_0"
+    ],
+    "bilirubin": [
+      "a88_20",
+      "a19_7",
+      "a6_2",
+      "a1_0"
+    ],
+    "platelet": [
+      "a597_300",
+      "a299_150",
+      "a149_100",
+      "a99_0"
+    ],
+    "inr": [
+      "a200_110",
+      "a109_70",
+      "a69_0"
+    ],
+    "bleeding": [
+      "present",
+      "absent"
+    ],
+    "carcinoma": [
+      "present",
+      "absent"
+    ],
+    "choledocholithotomy": [
+      "present",
+      "absent"
+    ],
+    "cholesterol": [
+      "a999_350",
+      "a349_240",
+      "a239_0"
+    ],
+    "encephalopathy": [
+      "present",
+      "absent"
+    ],
+    "consciousness": [
+      "present",
+      "absent"
+    ],
+    "density": [
+      "present",
+      "absent"
+    ],
+    "diabetes": [
+      "present",
+      "absent"
+    ],
+    "edema": [
+      "present",
+      "absent"
+    ],
+    "edge": [
+      "present",
+      "absent"
+    ],
+    "fat": [
+      "present",
+      "absent"
+    ],
+    "fatigue": [
+      "present",
+      "absent"
+    ],
+    "flatulence": [
+      "present",
+      "absent"
+    ],
+    "ggtp": [
+      "a640_70",
+      "a69_30",
+      "a29_10",
+      "a9_0"
+    ],
+    "hbc_anti": [
+      "present",
+      "absent"
+    ],
+    "hbeag": [
+      "present",
+      "absent"
+    ],
+    "hbsag": [
+      "present",
+      "absent"
+    ],
+    "hbsag_anti": [
+      "present",
+      "absent"
+    ],
+    "hcv_anti": [
+      "present",
+      "absent"
+    ],
+    "hepatomegaly": [
+      "present",
+      "absent"
+    ],
+    "hepatalgia": [
+      "present",
+      "absent"
+    ],
+    "hospital": [
+      "present",
+      "absent"
+    ],
+    "surgery": [
+      "present",
+      "absent"
+    ],
+    "irregular_liver": [
+      "present",
+      "absent"
+    ],
+    "itching": [
+      "present",
+      "absent"
+    ],
+    "jaundice": [
+      "present",
+      "absent"
+    ],
+    "joints": [
+      "present",
+      "absent"
+    ],
+    "le_cells": [
+      "present",
+      "absent"
+    ],
+    "nausea": [
+      "present",
+      "absent"
+    ],
+    "pain": [
+      "present",
+      "absent"
+    ],
+    "pain_ruq": [
+      "present",
+      "absent"
+    ],
+    "palms": [
+      "present",
+      "absent"
+    ],
+    "phosphatase": [
+      "a4000_700",
+      "a699_240",
+      "a239_0"
+    ],
+    "pressure_ruq": [
+      "present",
+      "absent"
+    ],
+    "skin": [
+      "present",
+      "absent"
+    ],
+    "spiders": [
+      "present",
+      "absent"
+    ],
+    "spleen": [
+      "present",
+      "absent"
+    ],
+    "triglycerides": [
+      "a17_4",
+      "a3_2",
+      "a1_0"
+    ],
+    "upper_pain": [
+      "present",
+      "absent"
+    ],
+    "urea": [
+      "a165_50",
+      "a49_40",
+      "a39_0"
+    ]
+  },
+  "structure": [
+    [
+      "alcoholism",
+      "THepatitis"
+    ],
+    [
+      "alcoholism",
+      "Steatosis"
+    ],
+    [
+      "vh_amn",
+      "ChHepatitis"
+    ],
+    [
+      "vh_amn",
+      "hbsag"
+    ],
+    [
+      "vh_amn",
+      "hbsag_anti"
+    ],
+    [
+      "vh_amn",
+      "hbc_anti"
+    ],
+    [
+      "vh_amn",
+      "hcv_anti"
+    ],
+    [
+      "vh_amn",
+      "hbeag"
+    ],
+    [
+      "hepatotoxic",
+      "THepatitis"
+    ],
+    [
+      "hepatotoxic",
+      "RHepatitis"
+    ],
+    [
+      "THepatitis",
+      "fatigue"
+    ],
+    [
+      "THepatitis",
+      "phosphatase"
+    ],
+    [
+      "THepatitis",
+      "inr"
+    ],
+    [
+      "THepatitis",
+      "hepatomegaly"
+    ],
+    [
+      "THepatitis",
+      "alt"
+    ],
+    [
+      "THepatitis",
+      "ast"
+    ],
+    [
+      "THepatitis",
+      "ggtp"
+    ],
+    [
+      "THepatitis",
+      "anorexia"
+    ],
+    [
+      "THepatitis",
+      "nausea"
+    ],
+    [
+      "THepatitis",
+      "spleen"
+    ],
+    [
+      "hospital",
+      "injections"
+    ],
+    [
+      "hospital",
+      "transfusion"
+    ],
+    [
+      "surgery",
+      "injections"
+    ],
+    [
+      "surgery",
+      "transfusion"
+    ],
+    [
+      "gallstones",
+      "choledocholithotomy"
+    ],
+    [
+      "gallstones",
+      "bilirubin"
+    ],
+    [
+      "gallstones",
+      "upper_pain"
+    ],
+    [
+      "gallstones",
+      "fat"
+    ],
+    [
+      "gallstones",
+      "pressure_ruq"
+    ],
+    [
+      "gallstones",
+      "flatulence"
+    ],
+    [
+      "gallstones",
+      "amylase"
+    ],
+    [
+      "choledocholithotomy",
+      "injections"
+    ],
+    [
+      "choledocholithotomy",
+      "transfusion"
+    ],
+    [
+      "injections",
+      "ChHepatitis"
+    ],
+    [
+      "transfusion",
+      "ChHepatitis"
+    ],
+    [
+      "ChHepatitis",
+      "fibrosis"
+    ],
+    [
+      "ChHepatitis",
+      "fatigue"
+    ],
+    [
+      "ChHepatitis",
+      "bilirubin"
+    ],
+    [
+      "ChHepatitis",
+      "pressure_ruq"
+    ],
+    [
+      "ChHepatitis",
+      "phosphatase"
+    ],
+    [
+      "ChHepatitis",
+      "inr"
+    ],
+    [
+      "ChHepatitis",
+      "ESR"
+    ],
+    [
+      "ChHepatitis",
+      "alt"
+    ],
+    [
+      "ChHepatitis",
+      "ast"
+    ],
+    [
+      "ChHepatitis",
+      "ggtp"
+    ],
+    [
+      "ChHepatitis",
+      "cholesterol"
+    ],
+    [
+      "ChHepatitis",
+      "hbsag"
+    ],
+    [
+      "ChHepatitis",
+      "hbsag_anti"
+    ],
+    [
+      "ChHepatitis",
+      "hbc_anti"
+    ],
+    [
+      "ChHepatitis",
+      "hcv_anti"
+    ],
+    [
+      "ChHepatitis",
+      "hbeag"
+    ],
+    [
+      "sex",
+      "PBC"
+    ],
+    [
+      "sex",
+      "Hyperbilirubinemia"
+    ],
+    [
+      "age",
+      "PBC"
+    ],
+    [
+      "age",
+      "Hyperbilirubinemia"
+    ],
+    [
+      "PBC",
+      "bilirubin"
+    ],
+    [
+      "PBC",
+      "pressure_ruq"
+    ],
+    [
+      "PBC",
+      "ama"
+    ],
+    [
+      "PBC",
+      "le_cells"
+    ],
+    [
+      "PBC",
+      "joints"
+    ],
+    [
+      "PBC",
+      "pain"
+    ],
+    [
+      "PBC",
+      "platelet"
+    ],
+    [
+      "PBC",
+      "encephalopathy"
+    ],
+    [
+      "PBC",
+      "ESR"
+    ],
+    [
+      "PBC",
+      "ggtp"
+    ],
+    [
+      "PBC",
+      "cholesterol"
+    ],
+    [
+      "PBC",
+      "carcinoma"
+    ],
+    [
+      "fibrosis",
+      "Cirrhosis"
+    ],
+    [
+      "diabetes",
+      "obesity"
+    ],
+    [
+      "obesity",
+      "Steatosis"
+    ],
+    [
+      "Steatosis",
+      "Cirrhosis"
+    ],
+    [
+      "Steatosis",
+      "triglycerides"
+    ],
+    [
+      "Steatosis",
+      "pain_ruq"
+    ],
+    [
+      "Steatosis",
+      "hepatomegaly"
+    ],
+    [
+      "Steatosis",
+      "ESR"
+    ],
+    [
+      "Steatosis",
+      "alt"
+    ],
+    [
+      "Steatosis",
+      "ast"
+    ],
+    [
+      "Steatosis",
+      "ggtp"
+    ],
+    [
+      "Steatosis",
+      "cholesterol"
+    ],
+    [
+      "Cirrhosis",
+      "bilirubin"
+    ],
+    [
+      "Cirrhosis",
+      "phosphatase"
+    ],
+    [
+      "Cirrhosis",
+      "proteins"
+    ],
+    [
+      "Cirrhosis",
+      "edema"
+    ],
+    [
+      "Cirrhosis",
+      "platelet"
+    ],
+    [
+      "Cirrhosis",
+      "inr"
+    ],
+    [
+      "Cirrhosis",
+      "alcohol"
+    ],
+    [
+      "Cirrhosis",
+      "encephalopathy"
+    ],
+    [
+      "Cirrhosis",
+      "alt"
+    ],
+    [
+      "Cirrhosis",
+      "ast"
+    ],
+    [
+      "Cirrhosis",
+      "spleen"
+    ],
+    [
+      "Cirrhosis",
+      "spiders"
+    ],
+    [
+      "Cirrhosis",
+      "albumin"
+    ],
+    [
+      "Cirrhosis",
+      "edge"
+    ],
+    [
+      "Cirrhosis",
+      "irregular_liver"
+    ],
+    [
+      "Cirrhosis",
+      "palms"
+    ],
+    [
+      "Cirrhosis",
+      "carcinoma"
+    ],
+    [
+      "Hyperbilirubinemia",
+      "bilirubin"
+    ],
+    [
+      "Hyperbilirubinemia",
+      "pain_ruq"
+    ],
+    [
+      "Hyperbilirubinemia",
+      "inr"
+    ],
+    [
+      "Hyperbilirubinemia",
+      "hepatomegaly"
+    ],
+    [
+      "Hyperbilirubinemia",
+      "ESR"
+    ],
+    [
+      "Hyperbilirubinemia",
+      "ggtp"
+    ],
+    [
+      "RHepatitis",
+      "fatigue"
+    ],
+    [
+      "RHepatitis",
+      "phosphatase"
+    ],
+    [
+      "RHepatitis",
+      "hepatomegaly"
+    ],
+    [
+      "RHepatitis",
+      "alt"
+    ],
+    [
+      "RHepatitis",
+      "ast"
+    ],
+    [
+      "RHepatitis",
+      "ggtp"
+    ],
+    [
+      "RHepatitis",
+      "anorexia"
+    ],
+    [
+      "RHepatitis",
+      "nausea"
+    ],
+    [
+      "RHepatitis",
+      "spleen"
+    ],
+    [
+      "bilirubin",
+      "itching"
+    ],
+    [
+      "bilirubin",
+      "skin"
+    ],
+    [
+      "bilirubin",
+      "jaundice"
+    ],
+    [
+      "joints",
+      "pain"
+    ],
+    [
+      "proteins",
+      "ascites"
+    ],
+    [
+      "platelet",
+      "bleeding"
+    ],
+    [
+      "inr",
+      "bleeding"
+    ],
+    [
+      "encephalopathy",
+      "urea"
+    ],
+    [
+      "encephalopathy",
+      "density"
+    ],
+    [
+      "encephalopathy",
+      "consciousness"
+    ],
+    [
+      "hepatomegaly",
+      "hepatalgia"
+    ],
+    [
+      "hbsag",
+      "hbsag_anti"
+    ]
+  ],
+  "source": {
+    "website": "https://www.bnlearn.com/bnrepository/discrete-large.html#hepar2",
+    "paper": "A. Onisko. Probabilistic Causal Models in Medicine: Application to Diagnosis of Liver Disorders. Ph.D. Dissertation, Institute of Biocybernetics and Biomedical Engineering, Polish Academy of Science, Warsaw, March 2003."
+  }
+}

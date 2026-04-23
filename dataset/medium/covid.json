@@ -1,0 +1,233 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian network estimating risks and benefits of AstraZeneca COVID-19 vaccine",
+  "KNOWLEDGE_AREA": "Epidemiology, Public Health,Virology,Vaccine Development, Biostatisticians, Thrombosis, Hematology",
+  "short2clear_nodes_dict": {
+    "AZ vaccine doses (n1)": "AZ vaccine doses",
+    "Age distribution of population (n2)": "age distribution of population",
+    "Background CSVT over 6 weeks (n7)": "background cerebral venous sinus thrombosis over 6 weeks",
+    "Background PVT over 6 weeks (n8)": "background portal vein thrombosis over 6 weeks",
+    "COVID-19 associated CSVT (n13)": "COVID-19 associated cerebral venous sinus thrombosis",
+    "COVID-19 associated PVT (n14)": "COVID-19 associated portal vein thrombosis",
+    "Die from COVID-19 (n18)": "death from COVID-19",
+    "Die from COVID-19 associated CSVT (n19)": "death from COVID-19 associated cerebral venous sinus thrombosis",
+    "Die from COVID-19 associated PVT (n20)": "death from COVID-19 associated portal vein thrombosis",
+    "Die from background CSVT (n16)": "death from background cerebral venous sinus thrombosis",
+    "Die from background PVT (n17)": "death from background portal vein thrombosis",
+    "Die from vaccine-associated TTS (n15)": "death from vaccine-associated thrombosis with thrombocytopenia syndrome",
+    "Intensity of community transmission - x% over 6 months (n4)": "information about intensity of community transmission of COVID over last 6 months",
+    "Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)": "risk of symptomatic infection by age and variant (if overall risk 10%)",
+    "Risk of symptomatic infection under current transmission and vaccination status (n12)": "risk of symptomatic infection under current transmission and vaccination status",
+    "SARS CoV-2 variant (n3)": "SARS CoV-2 variant",
+    "Sex (n5)": "Gender of the patient",
+    "Vaccine effectiveness against death if infected (n10)": "Vaccine effectiveness against death if infected",
+    "Vaccine effectiveness against symptomatic infection (n9)": "Vaccine effectiveness against symptomatic infection",
+    "Vaccine-associated TTS (n6)": "Vaccine-associated thrombosis with thrombocytopenia syndrome"
+  },
+  "states": {
+    "AZ vaccine doses (n1)": [
+      "None",
+      "One",
+      "Two"
+    ],
+    "Age distribution of population (n2)": [
+      "age_0_9",
+      "age_10_19",
+      "age_20_29",
+      "Age_30_39",
+      "age_40_49",
+      "age_50_59",
+      "age_60_69",
+      "age_70plus"
+    ],
+    "Background CSVT over 6 weeks (n7)": [
+      "Yes",
+      "No"
+    ],
+    "Background PVT over 6 weeks (n8)": [
+      "Yes",
+      "No"
+    ],
+    "COVID-19 associated CSVT (n13)": [
+      "Yes",
+      "No"
+    ],
+    "COVID-19 associated PVT (n14)": [
+      "Yes",
+      "No"
+    ],
+    "Die from COVID-19 (n18)": [
+      "Yes",
+      "No"
+    ],
+    "Die from COVID-19 associated CSVT (n19)": [
+      "Yes",
+      "No"
+    ],
+    "Die from COVID-19 associated PVT (n20)": [
+      "Yes",
+      "No"
+    ],
+    "Die from background CSVT (n16)": [
+      "Yes",
+      "No"
+    ],
+    "Die from background PVT (n17)": [
+      "Yes",
+      "No"
+    ],
+    "Die from vaccine-associated TTS (n15)": [
+      "Yes",
+      "No"
+    ],
+    "Intensity of community transmission - x% over 6 months (n4)": [
+      "None",
+      "ATAGI_Low",
+      "ATAGI_Med",
+      "ATAGI_High",
+      "One_percent",
+      "Two_percent",
+      "NSW_200_daily",
+      "NSW_1000_daily",
+      "VIC_1000_daily",
+      "QLD_1000_daily"
+    ],
+    "Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)": [
+      "Yes",
+      "No"
+    ],
+    "Risk of symptomatic infection under current transmission and vaccination status (n12)": [
+      "Yes",
+      "No"
+    ],
+    "SARS CoV-2 variant (n3)": [
+      "Alpha_Wild",
+      "Delta"
+    ],
+    "Sex (n5)": [
+      "Male",
+      "Female"
+    ],
+    "Vaccine effectiveness against death if infected (n10)": [
+      "Effective",
+      "Not_effective"
+    ],
+    "Vaccine effectiveness against symptomatic infection (n9)": [
+      "Effective",
+      "Not_effective"
+    ],
+    "Vaccine-associated TTS (n6)": [
+      "Yes",
+      "No"
+    ]
+  },
+  "structure": [
+    [
+      "SARS CoV-2 variant (n3)",
+      "Vaccine effectiveness against symptomatic infection (n9)"
+    ],
+    [
+      "SARS CoV-2 variant (n3)",
+      "Vaccine effectiveness against death if infected (n10)"
+    ],
+    [
+      "Age distribution of population (n2)",
+      "Background CSVT over 6 weeks (n7)"
+    ],
+    [
+      "Risk of symptomatic infection under current transmission and vaccination status (n12)",
+      "Die from COVID-19 (n18)"
+    ],
+    [
+      "Intensity of community transmission - x% over 6 months (n4)",
+      "Risk of symptomatic infection under current transmission and vaccination status (n12)"
+    ],
+    [
+      "COVID-19 associated CSVT (n13)",
+      "Die from COVID-19 associated CSVT (n19)"
+    ],
+    [
+      "AZ vaccine doses (n1)",
+      "Vaccine-associated TTS (n6)"
+    ],
+    [
+      "Sex (n5)",
+      "Die from COVID-19 (n18)"
+    ],
+    [
+      "Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)",
+      "Risk of symptomatic infection under current transmission and vaccination status (n12)"
+    ],
+    [
+      "Age distribution of population (n2)",
+      "Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)"
+    ],
+    [
+      "Vaccine effectiveness against symptomatic infection (n9)",
+      "Risk of symptomatic infection under current transmission and vaccination status (n12)"
+    ],
+    [
+      "SARS CoV-2 variant (n3)",
+      "Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)"
+    ],
+    [
+      "Age distribution of population (n2)",
+      "Die from COVID-19 (n18)"
+    ],
+    [
+      "Background PVT over 6 weeks (n8)",
+      "Die from background PVT (n17)"
+    ],
+    [
+      "AZ vaccine doses (n1)",
+      "Vaccine effectiveness against symptomatic infection (n9)"
+    ],
+    [
+      "Risk of symptomatic infection under current transmission and vaccination status (n12)",
+      "COVID-19 associated CSVT (n13)"
+    ],
+    [
+      "AZ vaccine doses (n1)",
+      "Vaccine effectiveness against death if infected (n10)"
+    ],
+    [
+      "Sex (n5)",
+      "COVID-19 associated CSVT (n13)"
+    ],
+    [
+      "COVID-19 associated PVT (n14)",
+      "Die from COVID-19 associated PVT (n20)"
+    ],
+    [
+      "Vaccine effectiveness against death if infected (n10)",
+      "Die from COVID-19 (n18)"
+    ],
+    [
+      "Age distribution of population (n2)",
+      "Vaccine-associated TTS (n6)"
+    ],
+    [
+      "Age distribution of population (n2)",
+      "Background PVT over 6 weeks (n8)"
+    ],
+    [
+      "Risk of symptomatic infection under current transmission and vaccination status (n12)",
+      "COVID-19 associated PVT (n14)"
+    ],
+    [
+      "Vaccine-associated TTS (n6)",
+      "Die from vaccine-associated TTS (n15)"
+    ],
+    [
+      "Background CSVT over 6 weeks (n7)",
+      "Die from background CSVT (n16)"
+    ],
+    [
+      "Sex (n5)",
+      "COVID-19 associated PVT (n14)"
+    ]
+  ],
+  "source": {
+    "website": "https://repo.bayesfusion.com/bayesbox.html",
+    "paper": "Mayfiedl et.al. Designing an evidence based Bayesian network for estimating the risk versus benefits of AstraZeneca COVID-10 vaccine"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network described is used for scenario analysis and forecasting the success of investment projects. It incorporate various variables to evaluate factors like profitability, payback period, and internal rate of return over successive time steps. This dynamic model, developed with input from expert economists, aims to provide a probabilistic assessment of an investment's potential success, enabling better decision-making without incurring monetary or temporal losses",
+  "KNOWLEDGE_AREA": "Investment project evaluation, financial analysis, economic forecasting, risk assessment, decision-making in investments, business activity indicators, capital investment strategies, socio-economic processes.",
+  "short2clear_nodes_dict": {
+    "X1": "Volume of investments of the enterprise",
+    "X11": "Enterprise's own funds",
+    "X12": "Investor's cash contribution",
+    "X2": "Overall financial result of the enterprise",
+    "X21": "Net profit of enterprise",
+    "X22": "Depreciation-related expenses",
+    "X23": "Loan payment expenses",
+    "X24": "Final balance at project end",
+    "X3": "Project implementation period",
+    "X4": "Applied discount rate",
+    "X31": "Net present value",
+    "X32": "Profitability index",
+    "X33": "Project payback term",
+    "X41": "Internal rate of return",
+    "Y": "integral indicator of the success of an investment project"
+  },
+  "structure": [
+    [
+      "X11",
+      "X1"
+    ],
+    [
+      "X12",
+      "X1"
+    ],
+    [
+      "X1",
+      "X33"
+    ],
+    [
+      "X1",
+      "Y"
+    ],
+    [
+      "X1",
+      "X2"
+    ],
+    [
+      "X2",
+      "Y"
+    ],
+    [
+      "X2",
+      "X21"
+    ],
+    [
+      "X2",
+      "X22"
+    ],
+    [
+      "X2",
+      "X23"
+    ],
+    [
+      "X2",
+      "X24"
+    ],
+    [
+      "X3",
+      "X31"
+    ],
+    [
+      "X3",
+      "X32"
+    ],
+    [
+      "X3",
+      "X33"
+    ],
+    [
+      "Y",
+      "X3"
+    ],
+    [
+      "Y",
+      "X4"
+    ],
+    [
+      "X31",
+      "X32"
+    ],
+    [
+      "X31",
+      "X21"
+    ],
+    [
+      "X32",
+      "X33"
+    ],
+    [
+      "X32",
+      "X21"
+    ],
+    [
+      "X33",
+      "X4"
+    ],
+    [
+      "X4",
+      "X41"
+    ],
+    [
+      "X41",
+      "X21"
+    ]
+  ],
+  "source": {
+    "paper": "Dynamic Bayesian Networks Application for Evaluating the Investment Projects Effectiveness"
+  }
+}

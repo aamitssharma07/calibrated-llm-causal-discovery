@@ -1,0 +1,207 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network models the ecological quality of rivers and streams by integrating various data sources, including biological indicators of water quality. It helps to simulate and assess the impact of multiple stressors, such as climate and socioeconomic changes, on the ecological status of rivers. This tool provides a user-friendly interface for predicting future scenarios, aiding in decision-making for water management.",
+  "KNOWLEDGE_AREA": "Ecology, Hydrology, Climate Science, Water Resource Management, Environmental Science, Socioeconomic Analysis, Biological Indicators, River Basin Management.",
+  "short2clear_nodes_dict": {
+    "Scenarios": "Future environmental changes",
+    "River slope": "River slope",
+    "Agriculture upstream (%)": "Agricultural land use in upstream area",
+    "Irrigation upstream (%)": "Irrigated areas influence in upstream area",
+    "Urban upstream (%)": "Urbanized land use in upstream area",
+    "Duration low flows": "Time of low water",
+    "Number low flows": "Frequency of low flows",
+    "Flow alteration": "Changes in flow regime",
+    "TN": "Total nitrogen levels",
+    "Temperature": "Average annual temperature",
+    "Phytobentos EQR": "Quality of phytobenthos",
+    "Macrophytes EQR": "Quality of macrophytes",
+    "Macroinvertebrates EQR": "Quality of invertebrates",
+    "Fish EQR": "Quality of fish",
+    "Final Ecological Status": "Overall ecological health"
+  },
+  "structure": [
+    [
+      "Scenarios",
+      "Agriculture upstream (%)"
+    ],
+    [
+      "Scenarios",
+      "Irrigation upstream (%)"
+    ],
+    [
+      "Scenarios",
+      "Urban upstream (%)"
+    ],
+    [
+      "Scenarios",
+      "Duration low flows"
+    ],
+    [
+      "Scenarios",
+      "Number low flows"
+    ],
+    [
+      "Scenarios",
+      "Flow alteration"
+    ],
+    [
+      "Scenarios",
+      "TN"
+    ],
+    [
+      "Scenarios",
+      "Temperature"
+    ],
+    [
+      "River slope",
+      "Phytobentos EQR"
+    ],
+    [
+      "River slope",
+      "Macrophytes EQR"
+    ],
+    [
+      "Agriculture upstream (%)",
+      "Phytobentos EQR"
+    ],
+    [
+      "Agriculture upstream (%)",
+      "Macroinvertebrates EQR"
+    ],
+    [
+      "Irrigation upstream (%)",
+      "Macroinvertebrates EQR"
+    ],
+    [
+      "Urban upstream (%)",
+      "Phytobentos EQR"
+    ],
+    [
+      "Duration low flows",
+      "Fish EQR"
+    ],
+    [
+      "Number low flows",
+      "Macrophytes EQR"
+    ],
+    [
+      "Flow alteration",
+      "Macroinvertebrates EQR"
+    ],
+    [
+      "TN",
+      "Macrophytes EQR"
+    ],
+    [
+      "TN",
+      "Fish EQR"
+    ],
+    [
+      "Temperature",
+      "Macroinvertebrates EQR"
+    ],
+    [
+      "Temperature",
+      "Fish EQR"
+    ],
+    [
+      "Phytobentos EQR",
+      "Final Ecological Status"
+    ],
+    [
+      "Macrophytes EQR",
+      "Final Ecological Status"
+    ],
+    [
+      "Macroinvertebrates EQR",
+      "Final Ecological Status"
+    ],
+    [
+      "Fish EQR",
+      "Final Ecological Status"
+    ]
+  ],
+  "states": {
+    "Scenarios": [
+      "Present Land Use (PLU)",
+      "Techno World 2030 (TW 2030)",
+      "Techno World 2060 (TW 2060)",
+      "Consensus World 2030 (CW 2030)",
+      "Consensus World 2060 (CW 2060)",
+      "Fragmented World 2030 (FW 2030)",
+      "Fragmented World 2060 (FW 2060)"
+    ],
+    "River slope": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Agriculture upstream (%)": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Irrigation upstream (%)": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Urban upstream (%)": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Duration low flows": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Number low flows": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Flow alteration": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "TN": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Temperature": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Phytobentos EQR": [
+      "Poor/Bad",
+      "Moderate",
+      "High/Good"
+    ],
+    "Macrophytes EQR": [
+      "Poor/Bad",
+      "Moderate",
+      "High/Good"
+    ],
+    "Macroinvertebrates EQR": [
+      "Poor/Bad",
+      "Moderate",
+      "High/Good"
+    ],
+    "Fish EQR": [
+      "Poor/Bad",
+      "Moderate",
+      "High/Good"
+    ],
+    "Final Ecological Status": [
+      "Poor/Bad",
+      "Moderate",
+      "High/Good"
+    ]
+  },
+  "source": {
+    "paper": "Predicting the ecological status of rivers and streams under different climatic and socioeconomic scenarios using Bayesian Belief Networks"
+  }
+}

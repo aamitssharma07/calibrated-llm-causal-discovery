@@ -1,0 +1,915 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks analysing the process of poduction of beer from Danish malting barley grown without the use of pesticides",
+  "KNOWLEDGE_AREA": "beer production",
+  "short2clear_nodes_dict": {
+    "komm": "region_or_state_identifier",
+    "jordtype": "soil_type",
+    "aar_mod": "year_modifier",
+    "antplnt": "plant_density_or_population",
+    "ntilg": "nitrogen_application_rate",
+    "dgv1059": "days_between_growth_stages_10_to_59",
+    "sorttkv": "cultivar_or_variety_type",
+    "aks_m2": "heads_per_square_meter",
+    "dgv5980": "days_between_growth_stages_59_to_80",
+    "aks_vgt": "canopy_coverage_or_vigor",
+    "saakern": "kernel_weight",
+    "markgrm": "soil_structure_or_quality",
+    "bgbyg": "building_density_or_cover_crops",
+    "saatid": "sowing_date_identifier",
+    "dg25": "temperature_or_growing_days_above_25C",
+    "rokap": "yield_or_crop_potential",
+    "forfrugt": "previous_crop",
+    "pesticid": "pesticide_application",
+    "exptgens": "experimental_or_genetic_factor",
+    "frspdag": "frost_free_days",
+    "jordinf": "Jorden Infestation Level",
+    "nmin": "Nitrogen Mineralization",
+    "potnmin": "Potential Nitrogen Mineralization",
+    "jordn": "Jorden Nitrogen Level",
+    "keraks": "Keraks Measurement",
+    "srtsize": "Short Size Specification",
+    "ksort": "Kernel Sort",
+    "partigerm": "Partial Germination",
+    "mod_nmin": "Modified Nitrogen Mineralization",
+    "nedbarea": "Need-Based Area",
+    "ngodnt": "Nitrogen God Level at Initial Time",
+    "ngodnn": "Nitrogen God Level Current",
+    "ngodn": "Nitrogen God Level",
+    "nopt": "Nitrogen Optimization",
+    "nplac": "Nitrogen Placement Method",
+    "ngtilg": "Nitrogen G Tillage",
+    "nprot": "Nitrogen Protein Content",
+    "srtprot": "Short Protein Content",
+    "protein": "Protein Content Level",
+    "s2225": "Size 22 to 25 Measurement",
+    "s2528": "extract_or_sugar_concentration",
+    "saamng": "alcohol_content",
+    "tkvs": "temperature_setting",
+    "slt22": "salinity_or_salt_levels",
+    "sort": "beer_style_or_type",
+    "spndx": "carbonation_level",
+    "tkv": "temperature_protocol_changes",
+    "udb": "density_or_gravity_measurement"
+  },
+  "states": {
+    "komm": [
+      "state0",
+      "state1",
+      "state2",
+      "state3",
+      "state4"
+    ],
+    "jordtype": [
+      "Jb_1_",
+      "JB_2",
+      "JB_3",
+      "JB_4",
+      "JB_5",
+      "JB_6",
+      "Jb_7",
+      "JB_8",
+      "JB_9"
+    ],
+    "aar_mod": [
+      "x_25",
+      "x_20",
+      "x_15",
+      "x_10",
+      "x_5",
+      "x0",
+      "x5",
+      "x10",
+      "x15",
+      "x20",
+      "x25"
+    ],
+    "antplnt": [
+      "x_175",
+      "x175_225",
+      "x225_275",
+      "x275_325",
+      "x325_375",
+      "x375_425",
+      "x_425"
+    ],
+    "ntilg": [
+      "x_75",
+      "x75_90",
+      "x90_105",
+      "x105_120",
+      "x120_135",
+      "x135_150",
+      "x150_165",
+      "x165_180",
+      "x180_195",
+      "x_195"
+    ],
+    "dgv1059": [
+      "x_25",
+      "x25_40",
+      "x41_50",
+      "x51_60",
+      "x61_70",
+      "x_70"
+    ],
+    "sorttkv": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9"
+    ],
+    "aks_m2": [
+      "x_350",
+      "x350_450",
+      "x450_550",
+      "x550_650",
+      "x650_750",
+      "x750_950",
+      "x950_1150",
+      "x_1150"
+    ],
+    "dgv5980": [
+      "x0_5",
+      "x5_10",
+      "x10_15",
+      "x15_25",
+      "x25_35",
+      "x_35"
+    ],
+    "aks_vgt": [
+      "x_550",
+      "x550_600",
+      "x600_650",
+      "x650_700",
+      "x700_750",
+      "x750_850",
+      "x850_950",
+      "x950_1050",
+      "x_1050"
+    ],
+    "saakern": [
+      "x_175",
+      "x175_225",
+      "x225_275",
+      "x275_325",
+      "x325_375",
+      "x375_424",
+      "x_450"
+    ],
+    "markgrm": [
+      "x_75",
+      "x75_80",
+      "x80_85",
+      "x85_90",
+      "x90_93",
+      "x94_95",
+      "x95_97",
+      "x97_98",
+      "x98__99",
+      "x99_100"
+    ],
+    "bgbyg": [
+      "x_3_0",
+      "x3_0_3_5",
+      "x3_5_4_0",
+      "x4_0_4_5",
+      "x4_5_5_0",
+      "x_5_0"
+    ],
+    "saatid": [
+      "x_26_3",
+      "x26_3_10_4",
+      "x11_4_20_4",
+      "x21_4_26_4",
+      "x_26_4"
+    ],
+    "dg25": [
+      "x_22_5",
+      "x11_5_27_5",
+      "x27_5_32_5",
+      "x32_5_37_5",
+      "x37_5_47_5",
+      "x47_5_57_5",
+      "x_57_5"
+    ],
+    "rokap": [
+      "x37_5_62_5",
+      "x62_5_87_5",
+      "x87_5_112_5",
+      "x112_5_137_5",
+      "x137_5_162_5",
+      "x162_5_187_5",
+      "x187_5_212_5"
+    ],
+    "forfrugt": [
+      "Cereals",
+      "Cer_rotation",
+      "Beets",
+      "Clovergrass",
+      "Other"
+    ],
+    "pesticid": [
+      "x_",
+      "x_2"
+    ],
+    "exptgens": [
+      "x_30",
+      "x30_40",
+      "x40_50",
+      "x50_60",
+      "x60_70",
+      "x_70"
+    ],
+    "frspdag": [
+      "x_15",
+      "x15_17",
+      "x17_19",
+      "x19_21",
+      "x21_23",
+      "x23_25",
+      "x25_27",
+      "x_27"
+    ],
+    "jordinf": [
+      "x__80",
+      "x_80__85",
+      "x_94__90",
+      "x90__93",
+      "x93__95",
+      "x_95__97",
+      "x_97__98",
+      "x_98__99",
+      "x_99_1_00"
+    ],
+    "nmin": [
+      "x0_15",
+      "x15_30",
+      "x30_45",
+      "x45_60",
+      "x60_75",
+      "x_75"
+    ],
+    "potnmin": [
+      "x0_15",
+      "x15_30",
+      "x30_45",
+      "x45_60",
+      "x60_75",
+      "x75_90",
+      "x90_105",
+      "x_105"
+    ],
+    "jordn": [
+      "x0_15",
+      "x15_30",
+      "x30_45",
+      "x45_60",
+      "x60_75",
+      "x75_90",
+      "x90_105",
+      "x105_120",
+      "x_120"
+    ],
+    "keraks": [
+      "x_13",
+      "x13_15",
+      "x15_17",
+      "x17_19",
+      "x19_21",
+      "x21_23",
+      "x_23"
+    ],
+    "srtsize": [
+      "x__1",
+      "x_1",
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x_3"
+    ],
+    "ksort": [
+      "x_85",
+      "x85_90",
+      "x90_95",
+      "x95_98",
+      "x_98"
+    ],
+    "partigerm": [
+      "x_80",
+      "x80_85",
+      "x85_90",
+      "x90_93",
+      "x93_95",
+      "x95_97",
+      "x97_98",
+      "x98_99",
+      "x99_100"
+    ],
+    "mod_nmin": [
+      "x0_15",
+      "x15_30",
+      "x30_45",
+      "x45_60",
+      "x60_75",
+      "x_75"
+    ],
+    "nedbarea": [
+      "x1___375_",
+      "x2__375_500_",
+      "x3___500_"
+    ],
+    "ngodnt": [
+      "x_45",
+      "x45_60",
+      "x60_75",
+      "x75_90",
+      "x90_105",
+      "x105_120",
+      "x120_135",
+      "x135_150",
+      "x150_165",
+      "x_165"
+    ],
+    "ngodnn": [
+      "x_45",
+      "x45_60",
+      "x60_75",
+      "x75_90",
+      "x90_105",
+      "x105_120",
+      "x120_135",
+      "x135_150",
+      "x150_165",
+      "x_165"
+    ],
+    "ngodn": [
+      "x_45",
+      "x45_60",
+      "x60_75",
+      "x75_90",
+      "x90_105",
+      "x105_120",
+      "x120_135",
+      "x135_150",
+      "x150_165",
+      "x_165"
+    ],
+    "nopt": [
+      "x_120",
+      "x120_135",
+      "x135_150",
+      "x150_165",
+      "x165_180",
+      "x_180"
+    ],
+    "nplac": [
+      "Top_dressed",
+      "worked_in_solil",
+      "Placed"
+    ],
+    "ngtilg": [
+      "x_45",
+      "x45_60",
+      "x60_75",
+      "x75_90",
+      "x90_105",
+      "x105_120",
+      "x120_135",
+      "x135_150",
+      "x150_165",
+      "x_165"
+    ],
+    "nprot": [
+      "x_40",
+      "x40_60",
+      "x60_80",
+      "x80_100",
+      "x100_120",
+      "x120_140",
+      "x140_160",
+      "x_160"
+    ],
+    "srtprot": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9"
+    ],
+    "protein": [
+      "x_9",
+      "x9_0_9_5",
+      "x9_5_10_0",
+      "x10_0_10_5",
+      "x10_5_11_0",
+      "x11_0_11_5",
+      "x11_5_12_0",
+      "x_12_0"
+    ],
+    "s2225": [
+      "x0_1",
+      "x1_5",
+      "x5_10",
+      "x10_15"
+    ],
+    "s2528": [
+      "x0_5",
+      "x5_10",
+      "x10_15",
+      "x15_20",
+      "x20_25",
+      "x25_30",
+      "x30_35",
+      "x35_40",
+      "x40_45",
+      "x45_50",
+      "x50_55",
+      "x55_60",
+      "x60_65",
+      "x65_70",
+      "x70_75",
+      "x75_80",
+      "x80_85",
+      "x85_90",
+      "x90_95",
+      "x95_100"
+    ],
+    "saamng": [
+      "x50_70",
+      "x70_90",
+      "x90_110",
+      "x110_130",
+      "x130_150",
+      "x150_170",
+      "x170_190",
+      "x190_210",
+      "x210_230",
+      "x230_250"
+    ],
+    "tkvs": [
+      "x30_35",
+      "x35_40",
+      "x40_42",
+      "x42_44",
+      "x44_46",
+      "x46_48",
+      "x48_50",
+      "x50_55",
+      "x55_60"
+    ],
+    "slt22": [
+      "x0_1",
+      "x1_2",
+      "x2_3",
+      "x3_5"
+    ],
+    "sort": [
+      "Abelone",
+      "Alexis",
+      "Alis",
+      "Amber",
+      "Ariel",
+      "Baracuda",
+      "Baronesse",
+      "Bartok",
+      "Blenheim",
+      "Brewster",
+      "Caminant",
+      "Canut",
+      "Caruso",
+      "Chariot",
+      "Collie",
+      "Cooper",
+      "Cork",
+      "Delibes",
+      "Derkado",
+      "Digger",
+      "Etna",
+      "Evelyn",
+      "Give",
+      "Goldie",
+      "G_363ta",
+      "Heron",
+      "Jarek",
+      "Jill",
+      "Korinna",
+      "Krona",
+      "Lamba",
+      "Lenka",
+      "Limbo",
+      "Loma",
+      "Lysimax",
+      "Maresi",
+      "Marielle",
+      "Marina",
+      "Maud",
+      "Meltan",
+      "Mentor",
+      "Mie",
+      "Miralix",
+      "Nevada",
+      "Optic",
+      "Peel",
+      "Polygena",
+      "Portia",
+      "Princesse",
+      "Prisma",
+      "Ragtime",
+      "Reggae",
+      "Rima",
+      "Saxo",
+      "Segu",
+      "Sehila",
+      "Selim",
+      "Semal",
+      "Senor",
+      "Shamu",
+      "Teal",
+      "Texane",
+      "Tofta",
+      "Trebon",
+      "Vintage",
+      "x_321rja",
+      "andre"
+    ],
+    "spndx": [
+      "x_7",
+      "x7_8",
+      "x8_9",
+      "x9_10"
+    ],
+    "tkv": [
+      "x_35",
+      "x35_40",
+      "x40_42_5",
+      "x42_5_45",
+      "x45_47_5",
+      "x47_5_50",
+      "x50_55",
+      "x_55"
+    ],
+    "udb": [
+      "x_30",
+      "x30_40",
+      "x40_50",
+      "x50_55",
+      "x55_60",
+      "x60_65",
+      "x65_70",
+      "x70_80",
+      "x_80"
+    ]
+  },
+  "structure": [
+    [
+      "jordtype",
+      "nmin"
+    ],
+    [
+      "jordtype",
+      "aar_mod"
+    ],
+    [
+      "jordtype",
+      "potnmin"
+    ],
+    [
+      "jordtype",
+      "exptgens"
+    ],
+    [
+      "jordtype",
+      "rokap"
+    ],
+    [
+      "komm",
+      "nedbarea"
+    ],
+    [
+      "komm",
+      "aar_mod"
+    ],
+    [
+      "nedbarea",
+      "nmin"
+    ],
+    [
+      "nmin",
+      "jordn"
+    ],
+    [
+      "nmin",
+      "mod_nmin"
+    ],
+    [
+      "aar_mod",
+      "jordn"
+    ],
+    [
+      "aar_mod",
+      "mod_nmin"
+    ],
+    [
+      "forfrugt",
+      "potnmin"
+    ],
+    [
+      "forfrugt",
+      "exptgens"
+    ],
+    [
+      "forfrugt",
+      "ngodnt"
+    ],
+    [
+      "potnmin",
+      "jordn"
+    ],
+    [
+      "jordn",
+      "ngodnn"
+    ],
+    [
+      "jordn",
+      "nprot"
+    ],
+    [
+      "jordn",
+      "ntilg"
+    ],
+    [
+      "pesticid",
+      "exptgens"
+    ],
+    [
+      "pesticid",
+      "nopt"
+    ],
+    [
+      "exptgens",
+      "ngodnt"
+    ],
+    [
+      "exptgens",
+      "nopt"
+    ],
+    [
+      "mod_nmin",
+      "ngodnt"
+    ],
+    [
+      "ngodnt",
+      "ngodn"
+    ],
+    [
+      "nopt",
+      "ngodnn"
+    ],
+    [
+      "ngodnn",
+      "ngodn"
+    ],
+    [
+      "ngodn",
+      "nprot"
+    ],
+    [
+      "ngodn",
+      "ngtilg"
+    ],
+    [
+      "nprot",
+      "protein"
+    ],
+    [
+      "saatid",
+      "dgv1059"
+    ],
+    [
+      "saatid",
+      "dg25"
+    ],
+    [
+      "saatid",
+      "frspdag"
+    ],
+    [
+      "rokap",
+      "dgv1059"
+    ],
+    [
+      "rokap",
+      "dgv5980"
+    ],
+    [
+      "dgv1059",
+      "aks_m2"
+    ],
+    [
+      "dgv1059",
+      "keraks"
+    ],
+    [
+      "dgv1059",
+      "protein"
+    ],
+    [
+      "dgv1059",
+      "bgbyg"
+    ],
+    [
+      "sort",
+      "srtprot"
+    ],
+    [
+      "sort",
+      "sorttkv"
+    ],
+    [
+      "sort",
+      "srtsize"
+    ],
+    [
+      "srtprot",
+      "protein"
+    ],
+    [
+      "nplac",
+      "ngtilg"
+    ],
+    [
+      "dg25",
+      "ngtilg"
+    ],
+    [
+      "ngtilg",
+      "ntilg"
+    ],
+    [
+      "ntilg",
+      "aks_m2"
+    ],
+    [
+      "ntilg",
+      "keraks"
+    ],
+    [
+      "ntilg",
+      "aks_vgt"
+    ],
+    [
+      "ntilg",
+      "spndx"
+    ],
+    [
+      "ntilg",
+      "tkv"
+    ],
+    [
+      "saamng",
+      "saakern"
+    ],
+    [
+      "tkvs",
+      "saakern"
+    ],
+    [
+      "saakern",
+      "antplnt"
+    ],
+    [
+      "partigerm",
+      "markgrm"
+    ],
+    [
+      "frspdag",
+      "jordinf"
+    ],
+    [
+      "jordinf",
+      "markgrm"
+    ],
+    [
+      "markgrm",
+      "antplnt"
+    ],
+    [
+      "antplnt",
+      "aks_m2"
+    ],
+    [
+      "sorttkv",
+      "aks_m2"
+    ],
+    [
+      "sorttkv",
+      "tkv"
+    ],
+    [
+      "aks_m2",
+      "keraks"
+    ],
+    [
+      "aks_m2",
+      "aks_vgt"
+    ],
+    [
+      "aks_m2",
+      "udb"
+    ],
+    [
+      "aks_m2",
+      "tkv"
+    ],
+    [
+      "keraks",
+      "ksort"
+    ],
+    [
+      "keraks",
+      "tkv"
+    ],
+    [
+      "keraks",
+      "slt22"
+    ],
+    [
+      "keraks",
+      "s2225"
+    ],
+    [
+      "keraks",
+      "s2528"
+    ],
+    [
+      "dgv5980",
+      "aks_vgt"
+    ],
+    [
+      "dgv5980",
+      "spndx"
+    ],
+    [
+      "dgv5980",
+      "bgbyg"
+    ],
+    [
+      "aks_vgt",
+      "ksort"
+    ],
+    [
+      "aks_vgt",
+      "udb"
+    ],
+    [
+      "aks_vgt",
+      "slt22"
+    ],
+    [
+      "aks_vgt",
+      "s2225"
+    ],
+    [
+      "aks_vgt",
+      "s2528"
+    ],
+    [
+      "srtsize",
+      "ksort"
+    ],
+    [
+      "srtsize",
+      "slt22"
+    ],
+    [
+      "srtsize",
+      "s2225"
+    ],
+    [
+      "srtsize",
+      "s2528"
+    ],
+    [
+      "ksort",
+      "protein"
+    ],
+    [
+      "ksort",
+      "spndx"
+    ]
+  ],
+  "source": {
+    "website": "https://www.bnlearn.com/bnrepository/discrete-medium.html#barley",
+    "paper": "Production of beer from Danish malting barley grown without the use of pesticides"
+  }
+}

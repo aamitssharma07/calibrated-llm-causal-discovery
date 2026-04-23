@@ -1,0 +1,116 @@
+{
+  "BN_IDEA_EXPLANATION": "The framework that captures the causal relationships of psychological responses during the initial stage of fire even",
+  "KNOWLEDGE_AREA": "Human Behavior in Fire Evacuations, Psychological Responses, Conditional Probability, Risk Assessment, Decision-Making Models, Fire Safety Engineering, Evacuation Modeling.",
+  "short2clear_nodes_dict": {
+    "Audio fire cues": "Fire alarm sound",
+    "Visual fire cues": "Visible fire signs",
+    "Fire knowledge": "Fire-related experience",
+    "Fire cues": "Validity of fire signs",
+    "Layout familiarity": "Knowledge of escape routes",
+    "Time pressure": "Perception of available time",
+    "Emotional stability": "Calmness under fire stress",
+    "Stress": "Fear or anxiety level",
+    "Perceived hazard": "Risk assessment",
+    "Psychological incapacitation": "Impact of stress on action",
+    "Escape": "Ability to flee"
+  },
+  "states": {
+    "Audio fire cues": [
+      "Yes",
+      "No"
+    ],
+    "Visual fire cues": [
+      "Yes",
+      "No"
+    ],
+    "Fire knowledge": [
+      "Yes",
+      "No"
+    ],
+    "Fire cues": [
+      "Consistent",
+      "Not consistent"
+    ],
+    "Layout familiarity": [
+      "Yes",
+      "No"
+    ],
+    "Time pressure": [
+      "Low",
+      "High"
+    ],
+    "Emotional stability": [
+      "Stable",
+      "Unstable"
+    ],
+    "Stress": [
+      "Low",
+      "High"
+    ],
+    "Perceived hazard": [
+      "Risky",
+      "Not risky"
+    ],
+    "Psychological incapacitation": [
+      "Mild",
+      "Severe"
+    ],
+    "Escape": [
+      "True",
+      "False"
+    ]
+  },
+  "structure": [
+    [
+      "Audio fire cues",
+      "Fire cues"
+    ],
+    [
+      "Visual fire cues",
+      "Fire cues"
+    ],
+    [
+      "Fire knowledge",
+      "Fire cues"
+    ],
+    [
+      "Fire cues",
+      "Emotional stability"
+    ],
+    [
+      "Fire knowledge",
+      "Emotional stability"
+    ],
+    [
+      "Layout familiarity",
+      "Emotional stability"
+    ],
+    [
+      "Time pressure",
+      "Emotional stability"
+    ],
+    [
+      "Emotional stability",
+      "Stress"
+    ],
+    [
+      "Stress",
+      "Psychological incapacitation"
+    ],
+    [
+      "Stress",
+      "Perceived hazard"
+    ],
+    [
+      "Perceived hazard",
+      "Escape"
+    ],
+    [
+      "Psychological incapacitation",
+      "Escape"
+    ]
+  ],
+  "source": {
+    "paper": "Psychological Response in Fire: A Fuzzy Bayesian Network Approach Using Expert Judgment"
+  }
+}

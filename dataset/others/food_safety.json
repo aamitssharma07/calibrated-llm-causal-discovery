@@ -1,0 +1,67 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network used to analyze and measure food safety risks in the cattle slaughtering industry. The purpose of the network is to identify relationships between different risk events that may lead to contamination during the slaughtering process",
+  "KNOWLEDGE_AREA": "Food safety, risk management in food processing, cattle slaughtering industry processes, food contamination, meat production and distribution, industrial engineering in food production, food supply chain management.",
+  "short2clear_nodes_dict": {
+    "Fs1": "Animal not healthy",
+    "Fs2": "Animal stress and pain",
+    "Fs3": "Unhygienic slaughter knife",
+    "Fs4": "Unsafe cow body parts",
+    "Fs5": "Unhygienic cutting knife",
+    "Fs6": "Unhygienic cutting location",
+    "Fs7": "Unhygienic transport equipment",
+    "Fs8": "No refrigerated equipment",
+    "P1": "Pre-slaughter process risks",
+    "P2": "Slaughter process risks",
+    "P3": "Post-slaughter process risks",
+    "Ris": "Overall food safety risk"
+  },
+  "structure": [
+    [
+      "Fs2",
+      "P1"
+    ],
+    [
+      "Fs1",
+      "P1"
+    ],
+    [
+      "Fs3",
+      "P2"
+    ],
+    [
+      "Fs4",
+      "P2"
+    ],
+    [
+      "Fs5",
+      "P2"
+    ],
+    [
+      "Fs6",
+      "P2"
+    ],
+    [
+      "Fs7",
+      "P3"
+    ],
+    [
+      "Fs8",
+      "P3"
+    ],
+    [
+      "P1",
+      "Ris"
+    ],
+    [
+      "P2",
+      "Ris"
+    ],
+    [
+      "P3",
+      "Ris"
+    ]
+  ],
+  "source": {
+    "paper": "Application of Bayesian Network for Food Safety Risk in Cattle Slaugtering Industry"
+  }
+}

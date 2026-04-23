@@ -1,0 +1,841 @@
+{
+  "KNOWLEDGE_AREA": "Windows 95, Printer Troubleshooting, computers systems administration",
+  "BN_IDEA_EXPLANATION": "An expert system for printer troubleshooting in Windows 95",
+  "short2clear_nodes_dict": {
+    "AppOK": "Application Status",
+    "DataFile": "Application Data Files",
+    "AppData": "Application Data Integrity",
+    "PrtSpool": "Print Spooler Status",
+    "AppDtGnTm": "Application Data Generation Time",
+    "PrtPScript": "PostScript Printing Enabled",
+    "AvlblVrtlMmry": "Available Virtual Memory",
+    "CblPrtHrdwrOK": "Printer Cable Hardware Status",
+    "PrtMem": "Printer Memory Size",
+    "PgOrnttnOK": "Page Orientation Status",
+    "PrntngArOK": "Printing Area Configuration",
+    "CmpltPgPrntd": "Complete Page Printed Status",
+    "DSApplctn": "Application Type",
+    "PrtCbl": "Printer Cable Connection",
+    "PrtPort": "Printer Port Availability",
+    "DS_LCLOK": "Local Connectivity Status",
+    "PrtPath": "Printer Path Configuration",
+    "PrtMpTPth": "Mapped Printer Path Configuration",
+    "NtwrkCnfg": "Network Configuration",
+    "PTROFFLINE": "Printer Online Status",
+    "DS_NTOK": "Device Spooler Network Token",
+    "PrntPrcssTm": "Printer Process Time",
+    "DeskPrntSpd": "Desktop Printer Speed",
+    "DrvOK": "Driver Status",
+    "DrvSet": "Driver Setting",
+    "DskLocal": "Disk Space Local",
+    "PrtThread": "Printer Thread Status",
+    "EMFOK": "Enhanced Metafile Format Status",
+    "EPSGrphc": "EPS Graphics Support",
+    "FllCrrptdBffr": "File Corrupted Buffer",
+    "FntInstlltn": "Font Installation",
+    "GDIIN": "Graphics Device Interface Input",
+    "PrtDriver": "Printer Driver",
+    "GDIOUT": "Graphics Device Interface Output",
+    "NetPrint": "Network Printer Connection",
+    "LclGrbld": "Local Garbled Output",
+    "NtGrbld": "Network Garbled Output",
+    "GrbldOtpt": "Overall Garbled Output",
+    "GrbldPS": "Garbled PostScript Output",
+    "GrphcsRltdDrvrSttngs": "Graphics Related Driver Settings",
+    "HrglssDrtnAftrPrnt": "Hourglass Duration After Print",
+    "IncmpltPS": "Incomplete PostScript",
+    "LclOK": "Local Connection Status",
+    "NetOK": "Network Connection Status",
+    "NnPSGrphc": "Non-PostScript Graphic",
+    "ScrnFntNtPrntrFnt": "Screen Font Not Printer Font",
+    "NnTTOK": "Non-TrueType Font OK",
+    "PrtQueue": "Print Queue Length",
+    "NtSpd": "Network Speed",
+    "PrtDataOut": "Printer Data Output",
+    "PC2PRT": "PC to Printer Communication",
+    "PSERRMEM": "PostScript Error Memory",
+    "PSGRAPHIC": "PostScript Graphics",
+    "PrntrAccptsTrtyp": "Printer Accepts TrueType",
+    "PrtData": "Print Data Available",
+    "Problem1": "Primary Output Problem",
+    "Problem2": "Secondary Processing Problem",
+    "Problem3": "Paper Jam or Stuck Paper",
+    "Problem4": "Toner or Ink Low",
+    "TrTypFnts": "TrueType Fonts Enabled",
+    "TTOK": "Printer_Connection_Status",
+    "Problem5": "Problem_Type_5",
+    "Problem6": "Problem_Type_6",
+    "PrtOn": "Printer_Power_Status",
+    "PrtPaper": "Printer_Paper_Status",
+    "PrtTimeOut": "Printer_Timeout_Status",
+    "TnrSpply": "Toner_Supply_Status",
+    "PrtSel": "Printer_Selection_Status",
+    "PrtFile": "Print_To_File_Status",
+    "PrtIcon": "Printer_Icon_Status",
+    "PrtStatMem": "Printer_Status_Memory",
+    "PrtStatOff": "Printer_Status_Offline",
+    "PrtStatPaper": "Printer_Status_Paper",
+    "PrtStatToner": "Printer_Status_Toner",
+    "REPEAT": "Issue_Consistency",
+    "TstpsTxt": "Available_Virtual_Memory"
+  },
+  "states": {
+    "AppOK": [
+      "Correct",
+      "Incorrect_Corrupt"
+    ],
+    "DataFile": [
+      "Correct",
+      "Incorrect_Corrupt"
+    ],
+    "AppData": [
+      "Correct",
+      "Incorrect_or_corrupt"
+    ],
+    "PrtSpool": [
+      "Enabled",
+      "Disabled"
+    ],
+    "AppDtGnTm": [
+      "Fast_Enough",
+      "Too_Long"
+    ],
+    "PrtPScript": [
+      "Yes",
+      "No"
+    ],
+    "AvlblVrtlMmry": [
+      "Adequate____1Mb_",
+      "Inadequate____1_Mb_"
+    ],
+    "CblPrtHrdwrOK": [
+      "Operational",
+      "Not_Operational"
+    ],
+    "PrtMem": [
+      "Greater_than_2_Mb",
+      "Less_than_2Mb"
+    ],
+    "PgOrnttnOK": [
+      "Correct",
+      "Incorrect"
+    ],
+    "PrntngArOK": [
+      "Correct",
+      "Incorrect"
+    ],
+    "CmpltPgPrntd": [
+      "Yes",
+      "No"
+    ],
+    "DSApplctn": [
+      "DOS",
+      "Windows"
+    ],
+    "PrtCbl": [
+      "Connected",
+      "Loose"
+    ],
+    "PrtPort": [
+      "Yes",
+      "No"
+    ],
+    "DS_LCLOK": [
+      "Yes",
+      "No"
+    ],
+    "PrtPath": [
+      "Correct",
+      "Incorrect"
+    ],
+    "PrtMpTPth": [
+      "Correct",
+      "Incorrect"
+    ],
+    "NtwrkCnfg": [
+      "Correct",
+      "Incorrect"
+    ],
+    "PTROFFLINE": [
+      "Online",
+      "Offline"
+    ],
+    "DS_NTOK": [
+      "Yes",
+      "No"
+    ],
+    "PrntPrcssTm": [
+      "Fast_Enough",
+      "Too_Long"
+    ],
+    "DeskPrntSpd": [
+      "OK",
+      "Too_Slow"
+    ],
+    "DrvOK": [
+      "Reinstalled",
+      "Corrupt"
+    ],
+    "DrvSet": [
+      "Correct",
+      "Incorrect"
+    ],
+    "DskLocal": [
+      "Greater_than_2_Mb",
+      "Less_than_2_Mb"
+    ],
+    "PrtThread": [
+      "OK",
+      "Corrupt_Buggy"
+    ],
+    "EMFOK": [
+      "Yes",
+      "No"
+    ],
+    "EPSGrphc": [
+      "No____TIF___WMF___BMP_",
+      "Yes____EPS_"
+    ],
+    "FllCrrptdBffr": [
+      "Intact__not_Corrupt_",
+      "Full_or_Corrupt"
+    ],
+    "FntInstlltn": [
+      "Verified",
+      "Faulty"
+    ],
+    "GDIIN": [
+      "Yes",
+      "No"
+    ],
+    "PrtDriver": [
+      "Yes",
+      "No"
+    ],
+    "GDIOUT": [
+      "Yes",
+      "No"
+    ],
+    "NetPrint": [
+      "No__Local_printer_",
+      "Yes__Network_printer_"
+    ],
+    "LclGrbld": [
+      "Yes",
+      "No"
+    ],
+    "NtGrbld": [
+      "Yes",
+      "No"
+    ],
+    "GrbldOtpt": [
+      "No",
+      "Yes"
+    ],
+    "GrbldPS": [
+      "No",
+      "Yes"
+    ],
+    "GrphcsRltdDrvrSttngs": [
+      "Correct",
+      "Incorrect"
+    ],
+    "HrglssDrtnAftrPrnt": [
+      "Fast_Enough",
+      "Too_Long"
+    ],
+    "IncmpltPS": [
+      "Yes",
+      "No"
+    ],
+    "LclOK": [
+      "Yes",
+      "No"
+    ],
+    "NetOK": [
+      "Yes",
+      "No"
+    ],
+    "NnPSGrphc": [
+      "Yes",
+      "No"
+    ],
+    "ScrnFntNtPrntrFnt": [
+      "Yes",
+      "No"
+    ],
+    "NnTTOK": [
+      "Yes",
+      "No"
+    ],
+    "PrtQueue": [
+      "Short",
+      "Long"
+    ],
+    "NtSpd": [
+      "OK",
+      "Slow"
+    ],
+    "PrtDataOut": [
+      "Yes",
+      "No"
+    ],
+    "PC2PRT": [
+      "Yes",
+      "No"
+    ],
+    "PSERRMEM": [
+      "No_Error",
+      "Low_Memory"
+    ],
+    "PSGRAPHIC": [
+      "Yes",
+      "No"
+    ],
+    "PrntrAccptsTrtyp": [
+      "Yes",
+      "No"
+    ],
+    "PrtData": [
+      "Yes",
+      "No"
+    ],
+    "Problem1": [
+      "Normal_Output",
+      "No_Output"
+    ],
+    "Problem2": [
+      "OK",
+      "Too_Long"
+    ],
+    "Problem3": [
+      "No",
+      "Yes"
+    ],
+    "Problem4": [
+      "No",
+      "Yes"
+    ],
+    "TrTypFnts": [
+      "Yes",
+      "No"
+    ],
+    "TTOK": [
+      "Yes",
+      "No"
+    ],
+    "Problem5": [
+      "No",
+      "Yes"
+    ],
+    "Problem6": [
+      "No",
+      "Yes"
+    ],
+    "PrtOn": [
+      "Yes",
+      "No"
+    ],
+    "PrtPaper": [
+      "Has_Paper",
+      "No_Paper"
+    ],
+    "PrtTimeOut": [
+      "Long_Enough",
+      "Too_Short"
+    ],
+    "TnrSpply": [
+      "Adequate",
+      "Low"
+    ],
+    "PrtSel": [
+      "Yes",
+      "No"
+    ],
+    "PrtFile": [
+      "Yes",
+      "No"
+    ],
+    "PrtIcon": [
+      "Normal",
+      "Grayed_Out"
+    ],
+    "PrtStatMem": [
+      "No_Error",
+      "Out_of_Memory"
+    ],
+    "PrtStatOff": [
+      "No_Error",
+      "OFFLINE__OFF"
+    ],
+    "PrtStatPaper": [
+      "No_Error",
+      "Jam__Out__Bin_Full"
+    ],
+    "PrtStatToner": [
+      "No_Error",
+      "Low__None"
+    ],
+    "REPEAT": [
+      "Yes__Always_the_Same_",
+      "No__Different_Each_Time_"
+    ],
+    "TstpsTxt": [
+      "x_1_Mb_Available_VM",
+      "x_1_Mb_Available_VM2"
+    ]
+  },
+  "structure": [
+    [
+      "AppOK",
+      "AppData"
+    ],
+    [
+      "DataFile",
+      "AppData"
+    ],
+    [
+      "AppData",
+      "EMFOK"
+    ],
+    [
+      "AppData",
+      "GDIIN"
+    ],
+    [
+      "AppData",
+      "DS_NTOK"
+    ],
+    [
+      "AppData",
+      "DS_LCLOK"
+    ],
+    [
+      "AppData",
+      "LclGrbld"
+    ],
+    [
+      "AppData",
+      "NtGrbld"
+    ],
+    [
+      "DskLocal",
+      "EMFOK"
+    ],
+    [
+      "PrtSpool",
+      "GDIIN"
+    ],
+    [
+      "PrtSpool",
+      "AppDtGnTm"
+    ],
+    [
+      "PrtSpool",
+      "PrntPrcssTm"
+    ],
+    [
+      "PrtOn",
+      "PrtData"
+    ],
+    [
+      "PrtOn",
+      "PrtStatOff"
+    ],
+    [
+      "PrtPaper",
+      "PrtData"
+    ],
+    [
+      "PrtPaper",
+      "PrtStatPaper"
+    ],
+    [
+      "NetPrint",
+      "PC2PRT"
+    ],
+    [
+      "NetPrint",
+      "GrbldOtpt"
+    ],
+    [
+      "NetPrint",
+      "Problem2"
+    ],
+    [
+      "PrtDriver",
+      "GDIOUT"
+    ],
+    [
+      "PrtDriver",
+      "LclGrbld"
+    ],
+    [
+      "PrtDriver",
+      "NtGrbld"
+    ],
+    [
+      "PrtThread",
+      "EMFOK"
+    ],
+    [
+      "EMFOK",
+      "GDIIN"
+    ],
+    [
+      "GDIIN",
+      "GDIOUT"
+    ],
+    [
+      "DrvSet",
+      "GDIOUT"
+    ],
+    [
+      "DrvOK",
+      "GDIOUT"
+    ],
+    [
+      "GDIOUT",
+      "PrtDataOut"
+    ],
+    [
+      "PrtSel",
+      "PrtDataOut"
+    ],
+    [
+      "PrtDataOut",
+      "PC2PRT"
+    ],
+    [
+      "PrtDataOut",
+      "PrtFile"
+    ],
+    [
+      "PrtPath",
+      "NetOK"
+    ],
+    [
+      "PrtPath",
+      "DS_NTOK"
+    ],
+    [
+      "NtwrkCnfg",
+      "NetOK"
+    ],
+    [
+      "NtwrkCnfg",
+      "DS_NTOK"
+    ],
+    [
+      "NtwrkCnfg",
+      "NtGrbld"
+    ],
+    [
+      "NtwrkCnfg",
+      "REPEAT"
+    ],
+    [
+      "NtwrkCnfg",
+      "PrtIcon"
+    ],
+    [
+      "NtwrkCnfg",
+      "NtSpd"
+    ],
+    [
+      "PTROFFLINE",
+      "NetOK"
+    ],
+    [
+      "PTROFFLINE",
+      "DS_NTOK"
+    ],
+    [
+      "PTROFFLINE",
+      "PrtIcon"
+    ],
+    [
+      "NetOK",
+      "PC2PRT"
+    ],
+    [
+      "PrtCbl",
+      "LclOK"
+    ],
+    [
+      "PrtCbl",
+      "DS_LCLOK"
+    ],
+    [
+      "PrtPort",
+      "LclOK"
+    ],
+    [
+      "PrtPort",
+      "DS_LCLOK"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "LclOK"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "DS_LCLOK"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "LclGrbld"
+    ],
+    [
+      "CblPrtHrdwrOK",
+      "REPEAT"
+    ],
+    [
+      "LclOK",
+      "PC2PRT"
+    ],
+    [
+      "DSApplctn",
+      "PC2PRT"
+    ],
+    [
+      "PrtMpTPth",
+      "DS_NTOK"
+    ],
+    [
+      "DS_NTOK",
+      "PC2PRT"
+    ],
+    [
+      "DS_LCLOK",
+      "PC2PRT"
+    ],
+    [
+      "PC2PRT",
+      "PrtData"
+    ],
+    [
+      "PrtMem",
+      "PrtData"
+    ],
+    [
+      "PrtMem",
+      "DeskPrntSpd"
+    ],
+    [
+      "PrtMem",
+      "CmpltPgPrntd"
+    ],
+    [
+      "PrtMem",
+      "NnPSGrphc"
+    ],
+    [
+      "PrtMem",
+      "PSGRAPHIC"
+    ],
+    [
+      "PrtMem",
+      "TTOK"
+    ],
+    [
+      "PrtMem",
+      "NnTTOK"
+    ],
+    [
+      "PrtMem",
+      "LclGrbld"
+    ],
+    [
+      "PrtMem",
+      "NtGrbld"
+    ],
+    [
+      "PrtMem",
+      "PrtStatMem"
+    ],
+    [
+      "PrtTimeOut",
+      "PrtData"
+    ],
+    [
+      "FllCrrptdBffr",
+      "PrtData"
+    ],
+    [
+      "TnrSpply",
+      "PrtData"
+    ],
+    [
+      "TnrSpply",
+      "PrtStatToner"
+    ],
+    [
+      "PrtData",
+      "Problem1"
+    ],
+    [
+      "AppDtGnTm",
+      "DeskPrntSpd"
+    ],
+    [
+      "AppDtGnTm",
+      "HrglssDrtnAftrPrnt"
+    ],
+    [
+      "PrntPrcssTm",
+      "DeskPrntSpd"
+    ],
+    [
+      "DeskPrntSpd",
+      "NtSpd"
+    ],
+    [
+      "DeskPrntSpd",
+      "Problem2"
+    ],
+    [
+      "PgOrnttnOK",
+      "CmpltPgPrntd"
+    ],
+    [
+      "PrntngArOK",
+      "CmpltPgPrntd"
+    ],
+    [
+      "ScrnFntNtPrntrFnt",
+      "NnTTOK"
+    ],
+    [
+      "CmpltPgPrntd",
+      "IncmpltPS"
+    ],
+    [
+      "CmpltPgPrntd",
+      "Problem3"
+    ],
+    [
+      "GrphcsRltdDrvrSttngs",
+      "NnPSGrphc"
+    ],
+    [
+      "GrphcsRltdDrvrSttngs",
+      "PSGRAPHIC"
+    ],
+    [
+      "EPSGrphc",
+      "NnPSGrphc"
+    ],
+    [
+      "EPSGrphc",
+      "PSGRAPHIC"
+    ],
+    [
+      "NnPSGrphc",
+      "Problem4"
+    ],
+    [
+      "PrtPScript",
+      "Problem4"
+    ],
+    [
+      "PrtPScript",
+      "AvlblVrtlMmry"
+    ],
+    [
+      "PrtPScript",
+      "PSERRMEM"
+    ],
+    [
+      "PrtPScript",
+      "TstpsTxt"
+    ],
+    [
+      "PrtPScript",
+      "Problem6"
+    ],
+    [
+      "PrtPScript",
+      "Problem3"
+    ],
+    [
+      "PSGRAPHIC",
+      "Problem4"
+    ],
+    [
+      "TrTypFnts",
+      "Problem5"
+    ],
+    [
+      "FntInstlltn",
+      "TTOK"
+    ],
+    [
+      "FntInstlltn",
+      "NnTTOK"
+    ],
+    [
+      "PrntrAccptsTrtyp",
+      "TTOK"
+    ],
+    [
+      "TTOK",
+      "Problem5"
+    ],
+    [
+      "NnTTOK",
+      "Problem5"
+    ],
+    [
+      "LclGrbld",
+      "GrbldOtpt"
+    ],
+    [
+      "NtGrbld",
+      "GrbldOtpt"
+    ],
+    [
+      "GrbldOtpt",
+      "GrbldPS"
+    ],
+    [
+      "GrbldOtpt",
+      "Problem6"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "PSERRMEM"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "TstpsTxt"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "GrbldPS"
+    ],
+    [
+      "AvlblVrtlMmry",
+      "IncmpltPS"
+    ],
+    [
+      "GrbldPS",
+      "Problem6"
+    ],
+    [
+      "IncmpltPS",
+      "Problem3"
+    ],
+    [
+      "PrtQueue",
+      "NtSpd"
+    ],
+    [
+      "NtSpd",
+      "Problem2"
+    ]
+  ],
+  "source": {
+    "website": "https://www.bnlearn.com/bnrepository/discrete-large.html#win95pts"
+  }
+}

@@ -1,0 +1,642 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks Diagnosing Urinary tract infections in children",
+  "KNOWLEDGE_AREA": "medicine, pediatry, urinary tract infections in children",
+  "short2clear_nodes_dict": {
+    "Age group": "Age group",
+    "Sex": "Sex",
+    "Comorbidity": "Comorbidity",
+    "Diarrhoea": "Diarrhoea",
+    "On antibiotics upon presentation to ED": "On antibiotics upon presentation to ED",
+    "level of colonisation of the perineum/ external genitalia by E. coli": "level of colonisation of the perineum external genitalia by E. coli",
+    "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria": "level of colonisation of the perineum external genitalia by non-E. coli gram negative bacteria",
+    "level of colonisation of the perineum/ external genitalia by gram positive bacteria": "level of colonisation of the perineum external genitalia by gram positive bacteria",
+    "Pathogenic organism infecting the urinary tract and causing disease": "Pathogenic organism infecting the urinary tract and causing disease",
+    "Current clinical phenotype": "Current clinical phenotype",
+    "Empiric antibiotic prescription received during the ED presentation": "Empiric antibiotic prescription received during the ED presentation",
+    "Urine collection method": "Urine collection method",
+    "Assessment of epithelial cells via microscopic or automated analysis": "Assessment of epithelial cells via microscopic or automated analysis",
+    "risk of a non-causative organism/s entering the urine specimen during the specimen collection process": "risk of a non-causative organisms entering the urine specimen during the specimen collection process",
+    "Assessment of bacteria via microscopic analysis": "Assessment of bacteria via microscopic analysis",
+    "isolation of E.coli from the urine specimen": "isolation of E.coli from the urine specimen",
+    "Isolation of non-E.coli gram negative bacteria from the urine specimen": "isolation of non-E.coli gram negative bacteria from the urine specimen",
+    "isolation of gram positive bacteria from the urine specimen": "isolation of gram positive bacteria from the urine specimen",
+    "leukocyte esterase detected on urine dipstick": "leukocyte esterase detected on urine dipstick",
+    "Nitrite detected on the urine dipstick": "Nitrite detected on the urine dipstick",
+    "assessment of leucocytes level in the urine specimen via microscopic analysis": "assessment of leucocytes level in the urine specimen via microscopic analysis",
+    "Leukocyte counts in blood": "Leukocyte counts in blood",
+    "C-Reactive protein in blood": "C-Reactive protein in blood",
+    "Absolute neutrophil counts in blood": "Absolute neutrophil counts in blood",
+    "Genital pain (or discomfort), dysuria, and urinary tract relevant discomfortn": "Genital pain (or discomfort), dysuria, and urinary tract relevant discomfortn",
+    "Abdominal pain": "Abdominal pain",
+    "Haematuria": "Haematuria",
+    "Foul smelling urine": "Foul smelling urine",
+    "Result of ultrasound investigation": "Result of ultrasound investigation",
+    "Respiratory symptoms": "Respiratory symptoms",
+    "Parent reported fever in medical notes": "Parent reported fever in medical notes",
+    "Temperature (degrees celsius)": "Temperature (degrees celsius)",
+    "Irritability": "Irritability",
+    "Lethargy": "Lethargy",
+    "Nausea and or vomiting": "Nausea and or vomiting",
+    "Poor oral intake": "Poor oral intake"
+  },
+  "states": {
+    "Abdominal pain": [
+      "Yes",
+      "Unknown"
+    ],
+    "Absolute neutrophil counts in blood": [
+      "Above15",
+      "Btw8And15",
+      "Below8",
+      "NotDone"
+    ],
+    "Age group": [
+      "LessThan6Mon",
+      "Btw6MonAnd2Yr",
+      "Btw2And5Yr",
+      "Above5Yr"
+    ],
+    "Assessment of bacteria via microscopic analysis": [
+      "Many",
+      "Moderate",
+      "Few",
+      "NotSeen"
+    ],
+    "Assessment of epithelial cells via microscopic or automated analysis": [
+      "Moderate",
+      "Low"
+    ],
+    "C-Reactive protein in blood": [
+      "Above70",
+      "Btw15And70",
+      "Below15",
+      "NotDone"
+    ],
+    "Comorbidity": [
+      "Reported",
+      "Unknown"
+    ],
+    "Current clinical phenotype": [
+      "Type 1",
+      "Type 2",
+      "Type 3"
+    ],
+    "Diarrhoea": [
+      "yes",
+      "no"
+    ],
+    "Empiric antibiotic prescription received during the ED presentation": [
+      "Narrow",
+      "Broader"
+    ],
+    "Foul smelling urine": [
+      "Yes",
+      "Unknown"
+    ],
+    "Genital pain (or discomfort), dysuria, and urinary tract relevant discomfortn": [
+      "Yes",
+      "Unknown"
+    ],
+    "Haematuria": [
+      "Yes",
+      "Unknown"
+    ],
+    "Irritability": [
+      "Yes",
+      "No"
+    ],
+    "Lethargy": [
+      "Yes",
+      "No"
+    ],
+    "Leukocyte counts in blood": [
+      "Above18",
+      "Btw10And18",
+      "Below10",
+      "NotDone"
+    ],
+    "Nausea and or vomiting": [
+      "Yes",
+      "No"
+    ],
+    "Nitrite detected on the urine dipstick": [
+      "Detected",
+      "NotDetected"
+    ],
+    "On antibiotics upon presentation to ED": [
+      "Narrow",
+      "Broader",
+      "No"
+    ],
+    "Parent reported fever in medical notes": [
+      "Yes",
+      "No"
+    ],
+    "Poor oral intake": [
+      "Yes",
+      "No"
+    ],
+    "Respiratory symptoms": [
+      "Yes",
+      "No"
+    ],
+    "Result of ultrasound investigation": [
+      "Abnormal",
+      "unknown",
+      "NotDone"
+    ],
+    "Sex": [
+      "Female",
+      "Male"
+    ],
+    "Temperature (degrees celsius)": [
+      "Abv385",
+      "Btw375and385",
+      "Btw365and375",
+      "Below365"
+    ],
+    "Urine collection method": [
+      "CleanCatch",
+      "SupraAsp",
+      "Catheter"
+    ],
+    "assessment of leucocytes level in the urine specimen via microscopic analysis": [
+      "High",
+      "Moderate",
+      "Low"
+    ],
+    "isolation of E.coli from the urine specimen": [
+      "Positive",
+      "Negative"
+    ],
+    "isolation of gram positive bacteria from the urine specimen": [
+      "Positive",
+      "Negative"
+    ],
+    "isolation of non-E.coli gram negative bacteria from the urine specimen": [
+      "Positive",
+      "Negative"
+    ],
+    "leukocyte esterase detected on urine dipstick": [
+      "High",
+      "Moderate",
+      "Low",
+      "NotDetected"
+    ],
+    "level of colonisation of the perineum/ external genitalia by E. coli": [
+      "High",
+      "Low"
+    ],
+    "level of colonisation of the perineum/ external genitalia by gram positive bacteria": [
+      "High",
+      "Low"
+    ],
+    "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria": [
+      "High",
+      "Low"
+    ],
+    "Pathogenic organism infecting the urinary tract and causing disease": [
+      "EColi",
+      "OtherGramNeg",
+      "GramPos",
+      "None"
+    ],
+    "risk of a non-causative organism/s entering the urine specimen during the specimen collection process": [
+      "High",
+      "Low"
+    ]
+  },
+  "structure": [
+    [
+      "Age group",
+      "Sex"
+    ],
+    [
+      "Age group",
+      "Comorbidity"
+    ],
+    [
+      "Age group",
+      "Diarrhoea"
+    ],
+    [
+      "Age group",
+      "On antibiotics upon presentation to ED"
+    ],
+    [
+      "Age group",
+      "level of colonisation of the perineum/ external genitalia by E. coli"
+    ],
+    [
+      "Age group",
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria"
+    ],
+    [
+      "Age group",
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria"
+    ],
+    [
+      "Age group",
+      "Pathogenic organism infecting the urinary tract and causing disease"
+    ],
+    [
+      "Age group",
+      "Current clinical phenotype"
+    ],
+    [
+      "Age group",
+      "Empiric antibiotic prescription received during the ED presentation"
+    ],
+    [
+      "Age group",
+      "Urine collection method"
+    ],
+    [
+      "Age group",
+      "Assessment of epithelial cells via microscopic or automated analysis"
+    ],
+    [
+      "Age group",
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process"
+    ],
+    [
+      "Age group",
+      "leukocyte esterase detected on urine dipstick"
+    ],
+    [
+      "Age group",
+      "assessment of leucocytes level in the urine specimen via microscopic analysis"
+    ],
+    [
+      "Age group",
+      "Leukocyte counts in blood"
+    ],
+    [
+      "Age group",
+      "C-Reactive protein in blood"
+    ],
+    [
+      "Age group",
+      "Absolute neutrophil counts in blood"
+    ],
+    [
+      "Age group",
+      "Genital pain (or discomfort), dysuria, and urinary tract relevant discomfortn"
+    ],
+    [
+      "Age group",
+      "Abdominal pain"
+    ],
+    [
+      "Age group",
+      "Result of ultrasound investigation"
+    ],
+    [
+      "Age group",
+      "Respiratory symptoms"
+    ],
+    [
+      "Age group",
+      "Parent reported fever in medical notes"
+    ],
+    [
+      "Age group",
+      "Temperature (degrees celsius)"
+    ],
+    [
+      "Age group",
+      "Irritability"
+    ],
+    [
+      "Age group",
+      "Nausea and or vomiting"
+    ],
+    [
+      "Age group",
+      "Poor oral intake"
+    ],
+    [
+      "Sex",
+      "level of colonisation of the perineum/ external genitalia by E. coli"
+    ],
+    [
+      "Sex",
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria"
+    ],
+    [
+      "Sex",
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria"
+    ],
+    [
+      "Sex",
+      "Assessment of epithelial cells via microscopic or automated analysis"
+    ],
+    [
+      "Sex",
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process"
+    ],
+    [
+      "Comorbidity",
+      "On antibiotics upon presentation to ED"
+    ],
+    [
+      "Comorbidity",
+      "level of colonisation of the perineum/ external genitalia by E. coli"
+    ],
+    [
+      "Comorbidity",
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria"
+    ],
+    [
+      "Comorbidity",
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria"
+    ],
+    [
+      "Comorbidity",
+      "Pathogenic organism infecting the urinary tract and causing disease"
+    ],
+    [
+      "Comorbidity",
+      "Current clinical phenotype"
+    ],
+    [
+      "Comorbidity",
+      "Urine collection method"
+    ],
+    [
+      "Comorbidity",
+      "Result of ultrasound investigation"
+    ],
+    [
+      "Diarrhoea",
+      "level of colonisation of the perineum/ external genitalia by E. coli"
+    ],
+    [
+      "Diarrhoea",
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria"
+    ],
+    [
+      "Diarrhoea",
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria"
+    ],
+    [
+      "Diarrhoea",
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process"
+    ],
+    [
+      "Diarrhoea",
+      "Abdominal pain"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "level of colonisation of the perineum/ external genitalia by E. coli"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "Empiric antibiotic prescription received during the ED presentation"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "Assessment of bacteria via microscopic analysis"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "isolation of E.coli from the urine specimen"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "Isolation of non-E.coli gram negative bacteria from the urine specimen"
+    ],
+    [
+      "On antibiotics upon presentation to ED",
+      "isolation of gram positive bacteria from the urine specimen"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by E. coli",
+      "Pathogenic organism infecting the urinary tract and causing disease"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by E. coli",
+      "Assessment of bacteria via microscopic analysis"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by E. coli",
+      "isolation of E.coli from the urine specimen"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by E. coli",
+      "Nitrite detected on the urine dipstick"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria",
+      "Pathogenic organism infecting the urinary tract and causing disease"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria",
+      "Assessment of bacteria via microscopic analysis"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria",
+      "Isolation of non-E.coli gram negative bacteria from the urine specimen"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by non-E. coli gram negative bacteria",
+      "Nitrite detected on the urine dipstick"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria",
+      "Pathogenic organism infecting the urinary tract and causing disease"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria",
+      "Assessment of bacteria via microscopic analysis"
+    ],
+    [
+      "level of colonisation of the perineum/ external genitalia by gram positive bacteria",
+      "isolation of gram positive bacteria from the urine specimen"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Current clinical phenotype"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Assessment of bacteria via microscopic analysis"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "isolation of E.coli from the urine specimen"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Isolation of non-E.coli gram negative bacteria from the urine specimen"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "isolation of gram positive bacteria from the urine specimen"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "leukocyte esterase detected on urine dipstick"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Nitrite detected on the urine dipstick"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "assessment of leucocytes level in the urine specimen via microscopic analysis"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Leukocyte counts in blood"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "C-Reactive protein in blood"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Absolute neutrophil counts in blood"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Genital pain (or discomfort), dysuria, and urinary tract relevant discomfortn"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Abdominal pain"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Haematuria"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Foul smelling urine"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Result of ultrasound investigation"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Parent reported fever in medical notes"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Temperature (degrees celsius)"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Irritability"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Lethargy"
+    ],
+    [
+      "Pathogenic organism infecting the urinary tract and causing disease",
+      "Nausea and or vomiting"
+    ],
+    [
+      "Current clinical phenotype",
+      "Empiric antibiotic prescription received during the ED presentation"
+    ],
+    [
+      "Current clinical phenotype",
+      "Genital pain (or discomfort), dysuria, and urinary tract relevant discomfortn"
+    ],
+    [
+      "Current clinical phenotype",
+      "Abdominal pain"
+    ],
+    [
+      "Current clinical phenotype",
+      "Haematuria"
+    ],
+    [
+      "Current clinical phenotype",
+      "Foul smelling urine"
+    ],
+    [
+      "Current clinical phenotype",
+      "Temperature (degrees celsius)"
+    ],
+    [
+      "Current clinical phenotype",
+      "Irritability"
+    ],
+    [
+      "Current clinical phenotype",
+      "Lethargy"
+    ],
+    [
+      "Current clinical phenotype",
+      "Nausea and or vomiting"
+    ],
+    [
+      "Current clinical phenotype",
+      "Poor oral intake"
+    ],
+    [
+      "Urine collection method",
+      "Assessment of epithelial cells via microscopic or automated analysis"
+    ],
+    [
+      "Urine collection method",
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process"
+    ],
+    [
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process",
+      "Assessment of bacteria via microscopic analysis"
+    ],
+    [
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process",
+      "isolation of E.coli from the urine specimen"
+    ],
+    [
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process",
+      "Isolation of non-E.coli gram negative bacteria from the urine specimen"
+    ],
+    [
+      "risk of a non-causative organism/s entering the urine specimen during the specimen collection process",
+      "isolation of gram positive bacteria from the urine specimen"
+    ],
+    [
+      "Leukocyte counts in blood",
+      "Absolute neutrophil counts in blood"
+    ],
+    [
+      "Respiratory symptoms",
+      "Parent reported fever in medical notes"
+    ],
+    [
+      "Respiratory symptoms",
+      "Temperature (degrees celsius)"
+    ],
+    [
+      "Temperature (degrees celsius)",
+      "Irritability"
+    ],
+    [
+      "Temperature (degrees celsius)",
+      "Lethargy"
+    ],
+    [
+      "Nausea and or vomiting",
+      "Poor oral intake"
+    ]
+  ],
+  "source": {
+    "paper": "Urinary tract infections in children: building a causal model-based decision support tool for diagnosis with domain knowledge and prospective data"
+  }
+}

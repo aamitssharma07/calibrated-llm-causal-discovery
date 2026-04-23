@@ -1,0 +1,338 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks for Shrinkage Approach to Large-Scale Covariance Matrix Estimation and Implications for Functional Genomics",
+  "KNOWLEDGE_AREA": "genetics, biology, functional genomics",
+  "short2clear_nodes_dict": {
+    "yhdM": "uncharacterized protein YhdM",
+    "pspA": "phage shock protein A",
+    "dnaJ": "DnaJ chaperone protein",
+    "lacA": "beta-galactoside acetyltransferase",
+    "sucA": "2-oxoglutarate dehydrogenase E1 component",
+    "yceP": "uncharacterized membrane protein YceP",
+    "ycgX": "uncharacterized protein YcgX",
+    "nuoM": "NADH-quinone oxidoreductase subunit M",
+    "yedE": "uncharacterized transport protein YedE",
+    "ftsJ": "methyltransferase FtsJ",
+    "hupB": "DNA-binding protein HU-beta",
+    "gltA": "citrate synthase",
+    "pspB": "phage shock protein B",
+    "tnaA": "tryptophanase",
+    "mopB": "chaperonin GroES",
+    "yfiA": "ribosome-associated inhibitor A",
+    "yjbO": "uncharacterized protein YjbO",
+    "flgD": "flagellar basal body rod modification protein FlgD",
+    "folK": "2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase",
+    "cchB": "uncharacterized protein CchB",
+    "dnaG": "DNA_primase",
+    "lacZ": "Beta_galactosidase",
+    "nmpC": "Nucleotide_membrane_protein_C",
+    "sucD": "Succinate_CoA_ligase_subunit",
+    "yfaD": "Uncharacterized_protein_YfaD",
+    "b1963": "Hypothetical_protein_B1963",
+    "dnaK": "Heat_shock_protein_DnaK",
+    "yaeM": "Uncharacterized_protein_YaeM",
+    "ygcE": "Uncharacterized_protein_YgcE",
+    "b1191": "Hypothetical_protein_B1191",
+    "cspG": "Cold_shock_protein_G",
+    "atpG": "ATP_synthase_gamma_chain",
+    "b1583": "Hypothetical_protein_B1583",
+    "yheI": "Uncharacterized_protein_YheI",
+    "yecO": "Uncharacterized_protein_YecO",
+    "ibpB": "Small_heat_shock_protein_IbpB",
+    "atpD": "ATP_synthase_b_chain",
+    "lpdA": "Lipoamide_dehydrogenase",
+    "icdA": "Isocitrate_dehydrogenase",
+    "lacY": "Lactose_permease",
+    "fixC": "NADH dehydrogenase component for nitrogen fixation",
+    "aceB": "malate synthase in glyoxylate cycle",
+    "cspA": "cold shock protein A",
+    "asnA": "asparagine synthetase A",
+    "eutG": "ethanolamine utilization dehydrogenase",
+    "ygbD": "uncharacterized protein YgbD"
+  },
+  "structure": [
+    [
+      "asnA",
+      "icdA"
+    ],
+    [
+      "asnA",
+      "lacA"
+    ],
+    [
+      "asnA",
+      "lacY"
+    ],
+    [
+      "asnA",
+      "lacZ"
+    ],
+    [
+      "atpD",
+      "yheI"
+    ],
+    [
+      "b1191",
+      "fixC"
+    ],
+    [
+      "b1191",
+      "tnaA"
+    ],
+    [
+      "b1191",
+      "ygcE"
+    ],
+    [
+      "cspA",
+      "hupB"
+    ],
+    [
+      "cspA",
+      "yfiA"
+    ],
+    [
+      "cspG",
+      "cspA"
+    ],
+    [
+      "cspG",
+      "lacA"
+    ],
+    [
+      "cspG",
+      "lacY"
+    ],
+    [
+      "cspG",
+      "pspA"
+    ],
+    [
+      "cspG",
+      "pspB"
+    ],
+    [
+      "cspG",
+      "yaeM"
+    ],
+    [
+      "cspG",
+      "yecO"
+    ],
+    [
+      "cspG",
+      "yedE"
+    ],
+    [
+      "dnaK",
+      "mopB"
+    ],
+    [
+      "eutG",
+      "ibpB"
+    ],
+    [
+      "eutG",
+      "lacY"
+    ],
+    [
+      "eutG",
+      "sucA"
+    ],
+    [
+      "eutG",
+      "yceP"
+    ],
+    [
+      "eutG",
+      "yfaD"
+    ],
+    [
+      "fixC",
+      "cchB"
+    ],
+    [
+      "fixC",
+      "tnaA"
+    ],
+    [
+      "fixC",
+      "yceP"
+    ],
+    [
+      "fixC",
+      "ycgX"
+    ],
+    [
+      "fixC",
+      "ygbD"
+    ],
+    [
+      "fixC",
+      "yjbO"
+    ],
+    [
+      "icdA",
+      "aceB"
+    ],
+    [
+      "lacA",
+      "b1583"
+    ],
+    [
+      "lacA",
+      "lacY"
+    ],
+    [
+      "lacA",
+      "lacZ"
+    ],
+    [
+      "lacA",
+      "yaeM"
+    ],
+    [
+      "lacY",
+      "lacZ"
+    ],
+    [
+      "lacY",
+      "nuoM"
+    ],
+    [
+      "lacZ",
+      "b1583"
+    ],
+    [
+      "lacZ",
+      "mopB"
+    ],
+    [
+      "lacZ",
+      "yaeM"
+    ],
+    [
+      "mopB",
+      "ftsJ"
+    ],
+    [
+      "pspA",
+      "nmpC"
+    ],
+    [
+      "pspB",
+      "pspA"
+    ],
+    [
+      "sucA",
+      "atpD"
+    ],
+    [
+      "sucA",
+      "atpG"
+    ],
+    [
+      "sucA",
+      "dnaJ"
+    ],
+    [
+      "sucA",
+      "flgD"
+    ],
+    [
+      "sucA",
+      "gltA"
+    ],
+    [
+      "sucA",
+      "sucD"
+    ],
+    [
+      "sucA",
+      "tnaA"
+    ],
+    [
+      "sucA",
+      "yfaD"
+    ],
+    [
+      "sucA",
+      "ygcE"
+    ],
+    [
+      "sucA",
+      "yhdM"
+    ],
+    [
+      "yceP",
+      "b1583"
+    ],
+    [
+      "yceP",
+      "ibpB"
+    ],
+    [
+      "yceP",
+      "yfaD"
+    ],
+    [
+      "ycgX",
+      "dnaG"
+    ],
+    [
+      "yedE",
+      "lpdA"
+    ],
+    [
+      "yedE",
+      "pspA"
+    ],
+    [
+      "yedE",
+      "pspB"
+    ],
+    [
+      "yedE",
+      "yheI"
+    ],
+    [
+      "yfiA",
+      "hupB"
+    ],
+    [
+      "ygcE",
+      "asnA"
+    ],
+    [
+      "ygcE",
+      "atpD"
+    ],
+    [
+      "ygcE",
+      "icdA"
+    ],
+    [
+      "yheI",
+      "b1963"
+    ],
+    [
+      "yheI",
+      "dnaG"
+    ],
+    [
+      "yheI",
+      "dnaK"
+    ],
+    [
+      "yheI",
+      "folK"
+    ],
+    [
+      "yheI",
+      "ycgX"
+    ]
+  ],
+  "source": {
+    "website": "https://www.bnlearn.com/bnrepository/gaussian-medium.html#ecoli70",
+    "paper": " A Shrinkage Approach to Large-Scale Covariance Matrix Estimation and Implications for Functional Genomics"
+  }
+}

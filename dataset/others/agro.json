@@ -1,0 +1,112 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Networks for analysis of the milk microfiltration process",
+  "KNOWLEDGE_AREA": "Agriculture, Environmental Information Systems, optimising food processes,milk microfiltration",
+  "short2clear_nodes_dict": {
+    "Crossflow": "crossflow velocity",
+    "Jp": "Permeation flux",
+    "Memb.Conf.Sys": "configuration of the membrane system",
+    "Shear_stress": "shear stress",
+    "TMP": "transmembrane pressure",
+    "VRF": "volume reduction factor"
+  },
+  "states": {
+    "Crossflow": [
+      "lt_2",
+      "lt_4",
+      "lt_6",
+      "lt_8",
+      "ut_8"
+    ],
+    "Jp": [
+      "lt_10",
+      "lt_15",
+      "lt_20",
+      "lt_50",
+      "lt_75",
+      "lt_85",
+      "lt_100",
+      "lt_200",
+      "ut_200"
+    ],
+    "Memb.Conf.Sys": [
+      "Tubular-UTP",
+      "Tubular-Classic",
+      "Tubular-GP-Isoflux"
+    ],
+    "Shear_stress": [
+      "lt_50",
+      "lt_100",
+      "lt_150",
+      "lt_200",
+      "ut_200"
+    ],
+    "TMP": [
+      "lt_20",
+      "lt_40",
+      "lt_50",
+      "lt_60",
+      "lt_70",
+      "lt_80",
+      "lt_90",
+      "lt_100",
+      "lt_120",
+      "lt_140",
+      "lt_180",
+      "lt_200",
+      "ut_200"
+    ],
+    "VRF": [
+      "lt_1.5",
+      "lt_2",
+      "lt_2.5",
+      "lt_3",
+      "lt_3.5",
+      "ut_3.5"
+    ]
+  },
+  "structure": [
+    [
+      "Shear_stress",
+      "Crossflow"
+    ],
+    [
+      "Memb.Conf.Sys",
+      "Jp"
+    ],
+    [
+      "Shear_stress",
+      "Jp"
+    ],
+    [
+      "VRF",
+      "Jp"
+    ],
+    [
+      "Memb.Conf.Sys",
+      "Shear_stress"
+    ],
+    [
+      "VRF",
+      "Shear_stress"
+    ],
+    [
+      "Jp",
+      "TMP"
+    ],
+    [
+      "Shear_stress",
+      "TMP"
+    ],
+    [
+      "Memb.Conf.Sys",
+      "TMP"
+    ],
+    [
+      "VRF",
+      "TMP"
+    ]
+  ],
+  "source": {
+    "paper": "Decision Support Tool for the Agri-Food Sector Using Data Annotated by Ontology and Bayesian Network A Proof of Concept Applied to Milk Microfiltration"
+  }
+}

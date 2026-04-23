@@ -1,0 +1,134 @@
+{
+  "BN_IDEA_EXPLANATION": "The Bayesian Network (BN) described is used to estimate bridge characteristics in the early stages of road design projects. It leverages available situational information (e.g., span length, number of spans) to predict key design elements of bridges, such as bridge type, cross-section, and superstructure depth. This method allows decision-makers to quickly and reliably predict bridge features with limited initial data, improving the accuracy and efficiency of early project planning",
+  "KNOWLEDGE_AREA": "Civil engineering, bridge design, infrastructure planning, construction management, road design, structural engineering, transportation infrastructure.",
+  "short2clear_nodes_dict": {
+    "Bridge_length": "Bridge total length",
+    "Span_No": "Number of spans",
+    "Underneath": "Object under bridge",
+    "Pier_height": "Height of piers",
+    "Operation": "Bridge function",
+    "Max_span_length": "Maximum span length",
+    "Bridge_type": "Type of bridge",
+    "Cross_section_depth": "Depth of cross-section",
+    "Cross_section_type": "Type of cross-section"
+  },
+  "states": {
+    "Operation": [
+      "Autobahn (highway without a speed limit)",
+      "Federal highway",
+      "Other street",
+      "Cycling path",
+      "District road",
+      "State road"
+    ],
+    "Underneath": [
+      "Highway",
+      "Typical street",
+      "River",
+      "Small intervention",
+      "Train"
+    ],
+    "Bridge_length": [
+      "[1.6; 4.28]",
+      "(4.28; 8.26]",
+      "(8.26; 14.5]",
+      "(14.5; 45.5]",
+      "(45.5; 1.02 \u00d7 10^3]"
+    ],
+    "Pier_height": [
+      "[0; 1]",
+      "(1; 3]",
+      "(3; 4.6]",
+      "(4.6; 6.5]",
+      "(6.5; 78.6]"
+    ],
+    "Span_No": [
+      "1 span",
+      "2 spans",
+      ">2 spans"
+    ],
+    "Bridge_type": [
+      "Beam bridge",
+      "Arch bridge",
+      "Frame bridge",
+      "Plate girder"
+    ],
+    "Max_span_length": [
+      "[0.7; 3.4]",
+      "(3.4; 7.78]",
+      "(7.78; 13]",
+      "(13; 22.9]",
+      "(22.9; 171]"
+    ],
+    "Cross_section_type": [
+      "Single girder",
+      "Hollow",
+      "Other",
+      "Multiple girders"
+    ],
+    "Cross_section_depth": [
+      "(0.1; 0.49]",
+      "(0.49; 0.6]",
+      "(0.6; 0.9]",
+      "(0.9; 1.42]",
+      "(1.42; 7.25]"
+    ]
+  },
+  "structure": [
+    [
+      "Bridge_length",
+      "Pier_height"
+    ],
+    [
+      "Bridge_length",
+      "Underneath"
+    ],
+    [
+      "Bridge_length",
+      "Span_No"
+    ],
+    [
+      "Bridge_length",
+      "Max_span_length"
+    ],
+    [
+      "Bridge_length",
+      "Cross_section_type"
+    ],
+    [
+      "Span_No",
+      "Underneath"
+    ],
+    [
+      "Span_No",
+      "Bridge_type"
+    ],
+    [
+      "Span_No",
+      "Max_span_length"
+    ],
+    [
+      "Underneath",
+      "Pier_height"
+    ],
+    [
+      "Underneath",
+      "Operation"
+    ],
+    [
+      "Max_span_length",
+      "Bridge_type"
+    ],
+    [
+      "Max_span_length",
+      "Cross_section_depth"
+    ],
+    [
+      "Bridge_type",
+      "Cross_section_type"
+    ]
+  ],
+  "source": {
+    "paper": "Using Bayesian networks to estimate bridge characteristics in early road designs"
+  }
+}

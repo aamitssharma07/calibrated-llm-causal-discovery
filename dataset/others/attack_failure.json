@@ -1,0 +1,82 @@
+{
+  "BN_IDEA_EXPLANATION": "The purpose of the Bayesian Network is to distinguish between intentional attacks and accidental technical failures in industrial control systems (ICS). The BN is designed to help diagnose the cause of abnormal behavior in system components by analyzing contributory factors and observations (or test results). The Bayesian Network enables diagnostic reasoning by updating probabilities based on new information and symptoms, which helps identify whether the cause is more likely due to an intentional attack or an accidental failure.",
+  "KNOWLEDGE_AREA": "Cybersecurity, Industrial Control Systems (ICS), Water management systems, Safety engineering, Security engineering, Risk assessment, Root cause analysis, Incident response, Diagnostic modeling, Systems engineering.",
+  "short2clear_nodes_dict": {
+    "Weak Physical Access-control": "Weak Physical Access-control",
+    "Outdated Technology": "Outdated Technology",
+    "Poor Maintenance": "Poor Maintenance",
+    "Sensor without Self-diagnostic Function": "Sensor without Self-diagnostic Function",
+    "Sensor S1 sends incorrect water level measurements": "Water level sensor sends incorrect measurements",
+    "Sensor S1 sends correct water level measurements after the recalibration of the sensor": "Water level sensor sends correct measurements after the recalibration of the sensor",
+    "Abnormalities in the other locations": "Abnormalities in the other locations",
+    "Sensor S1 sends correct water level measurements after cleaning the sensor": "Water level sensor sends correct measurements after cleaning the sensor"
+  },
+  "states": {
+    "Weak Physical Access-control": [
+      "Yes",
+      "No"
+    ],
+    "Outdated Technology": [
+      "Yes",
+      "No"
+    ],
+    "Poor Maintenance": [
+      "Yes",
+      "No"
+    ],
+    "Sensor without Self-diagnostic Function": [
+      "Yes",
+      "No"
+    ],
+    "Sensor S1 sends incorrect water level measurements": [
+      "Intentional Attack",
+      "Accidental Technical Failure",
+      "Others"
+    ],
+    "Sensor S1 sends correct water level measurements after the recalibration of the sensor": [
+      "Yes",
+      "No"
+    ],
+    "Abnormalities in the other locations": [
+      "Yes",
+      "No"
+    ],
+    "Sensor S1 sends correct water level measurements after cleaning the sensor": [
+      "Yes",
+      "No"
+    ]
+  },
+  "structure": [
+    [
+      "Weak Physical Access-control",
+      "Sensor S1 sends incorrect water level measurements"
+    ],
+    [
+      "Outdated Technology",
+      "Sensor S1 sends incorrect water level measurements"
+    ],
+    [
+      "Poor Maintenance",
+      "Sensor S1 sends incorrect water level measurements"
+    ],
+    [
+      "Sensor without Self-diagnostic Function",
+      "Sensor S1 sends incorrect water level measurements"
+    ],
+    [
+      "Sensor S1 sends incorrect water level measurements",
+      "Sensor S1 sends correct water level measurements after the recalibration of the sensor"
+    ],
+    [
+      "Sensor S1 sends incorrect water level measurements",
+      "Abnormalities in the other locations"
+    ],
+    [
+      "Abnormalities in the other locations",
+      "Sensor S1 sends correct water level measurements after cleaning the sensor"
+    ]
+  ],
+  "source": {
+    "paper": "Combining Bayesian networks and fishbone diagrams to distinguish between intentional attacks and accidental technical failures"
+  }
+}

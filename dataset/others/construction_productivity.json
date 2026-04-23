@@ -1,0 +1,105 @@
+{
+  "BN_IDEA_EXPLANATION": "predict construction productivity by determining critical factors, analyzing their causal relationships, and validating predictions using real-case scenarios from construction projects in Vietnam",
+  "KNOWLEDGE_AREA": "construction productivity, causal relationship analysis, labour productivity factors, predictive modeling, construction management, data collection methods, structured questionnaire survey, conditional probability, expert judgment.",
+  "short2clear_nodes_dict": {
+      "Owner_finance": "Owner financial capacity",
+      "Material_presence": "Presence of required materials",
+      "Working_tools": "Appropriation of working tools",
+      "Age": "Worker age",
+      "Sex": "Worker gender",
+      "Attitude": "Worker attitude",
+      "Adverse_weather": "Impact of adverse weather",
+      "Health_status": "Worker health condition",
+      "Experience": "Worker experience",
+      "Engineer_qualification": "Engineers qualification",
+      "Skilled_workers": "Number of skilled workers",
+      "Working_frequency": "Working frequency",
+      "Workmanship": "Quality of workmanship",
+      "Planning_and_method": "Construction planning and methods",
+      "Task_complexity": "Complexity of construction tasks",
+      "Technology_level": "Technology application level",
+      "Accidents": "Occurrence of accidents",
+      "Productivity": "Construction productivity level"
+    },
+  "structure": [
+    [
+      "Adverse_weather",
+      "Health_status"
+    ],
+    [
+      "Health_status",
+      "Accidents"
+    ],
+    [
+      "Accidents",
+      "Productivity"
+    ],
+    [
+      "Owner_finance",
+      "Skilled_workers"
+    ],
+    [
+      "Owner_finance",
+      "Material_presence"
+    ],
+    [
+      "Owner_finance",
+      "Working_tools"
+    ],
+    [
+      "Material_presence",
+      "Working_frequency"
+    ],
+    [
+      "Working_tools",
+      "Working_frequency"
+    ],
+    [
+      "Skilled_workers",
+      "Working_frequency"
+    ],
+    [
+      "Sex",
+      "Working_frequency"
+    ],
+    [
+      "Attitude",
+      "Working_frequency"
+    ],
+    [
+      "Working_frequency",
+      "Productivity"
+    ],
+    [
+      "Age",
+      "Experience"
+    ],
+    [
+      "Experience",
+      "Workmanship"
+    ],
+    [
+      "Workmanship",
+      "Task_complexity"
+    ],
+    [
+      "Task_complexity",
+      "Productivity"
+    ],
+    [
+      "Engineer_qualification",
+      "Planning_and_method"
+    ],
+    [
+      "Planning_and_method",
+      "Technology_level"
+    ],
+    [
+      "Technology_level",
+      "Productivity"
+    ]
+  ],
+  "source": {
+    "paper": "Construction productivity prediction through Bayesian networks for building projects: case from Vietnam"
+  }
+}

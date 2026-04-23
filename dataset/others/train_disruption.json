@@ -1,0 +1,86 @@
+{
+  "BN_IDEA_EXPLANATION": "Bayesian Network modeling and reasoning about the disruption patterns in a train system",
+  "KNOWLEDGE_AREA": "Train systems operations, disruption management in public transportation, artificial intelligence in transportation systems, logic programming, expert systems, transportation infrastructure, causative relationships in complex systems.",
+  "comments": "BN4 from Figure 6 was used. The nodes not engaged into connection were dropped.",
+  "short2clear_nodes_dict": {
+    "FallenTree": "Tree obstruction disruption",
+    "Pantograph": "Power collection device",
+    "OverheadLine": "Electrical supply line",
+    "Fire": "Fire disruption event",
+    "StaticInverter": "Current conversion system",
+    "AC": "Air conditioning system",
+    "Compressor": "Air pressure generator",
+    "Door": "Train door mechanism",
+    "Horn": "Audible alert system",
+    "Brake": "Train braking system",
+    "Series": "Train operational system",
+    "Traction": "Train driving control",
+    "Wiper": "Windshield cleaning device",
+    "Speedometer": "Speed measurement tool"
+  },
+  "structure": [
+    [
+      "FallenTree",
+      "Pantograph"
+    ],
+    [
+      "FallenTree",
+      "OverheadLine"
+    ],
+    [
+      "Fire",
+      "OverheadLine"
+    ],
+    [
+      "OverheadLine",
+      "StaticInverter"
+    ],
+    [
+      "StaticInverter",
+      "AC"
+    ],
+    [
+      "Compressor",
+      "Door"
+    ],
+    [
+      "Compressor",
+      "Horn"
+    ],
+    [
+      "Compressor",
+      "Brake"
+    ],
+    [
+      "AC",
+      "Series"
+    ],
+    [
+      "Door",
+      "Series"
+    ],
+    [
+      "Horn",
+      "Series"
+    ],
+    [
+      "Brake",
+      "Series"
+    ],
+    [
+      "Traction",
+      "Series"
+    ],
+    [
+      "Wiper",
+      "Series"
+    ],
+    [
+      "Speedometer",
+      "Series"
+    ]
+  ],
+  "source": {
+    "paper": "Reasoning about the disruption patterns for train system using Bayesian Network and Prolog"
+  }
+}
