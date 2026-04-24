@@ -1,0 +1,7 @@
+run_id,cfg_batch_size,cfg_temperature,cfg_repetition_penalty,cfg_max_new_tokens,cfg_dtype,dataset,model,prompt,var_a,var_b,ground_truth,answer,confidence,reasoning,parse_status,raw_output,logit_yes,logit_no,prob_yes_raw,prob_no_raw,prob_yes_norm,prob_no_norm,error
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Gemma-4-E4B-IT,few_shot_chain_of_thought,Mek,Erk,1,Yes,99,"Mek acts upstream of Erk in the MAPK signaling cascade, where Mek phosphorylates and activates Erk, establishing a clear causal pathway from Mek activation to Erk activation.",ok,"Answer: Yes
+Confidence: 99%
+Reasoning: Mek acts upstream of Erk in the MAPK signaling cascade, where Mek phosphorylates and activates Erk, establishing a clear causal pathway from Mek activation to Erk activation.",21.931818,-inf,1.0,0.0,1.0,0.0,
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Gemma-4-E4B-IT,few_shot_chain_of_thought,Erk,Mek,0,No,75,"MEK (Mek1/2) typically acts upstream of ERK (Erk1/2) in the MAPK pathway, meaning MEK activates ERK, not the reverse relationship stated here.",ok,"Answer: No
+Confidence: 75%
+Reasoning: MEK (Mek1/2) typically acts upstream of ERK (Erk1/2) in the MAPK pathway, meaning MEK activates ERK, not the reverse relationship stated here.",-inf,25.454544,0.0,1.0,0.0,1.0,

@@ -1,0 +1,30 @@
+{
+  "BN_IDEA_EXPLANATION": "This Bayesian Network models protein-signaling pathways, capturing the causal relationships between different proteins involved in cellular processes. It helps in understanding how signals propagate through the network, affecting downstream proteins and ultimately influencing cellular responses. This model is valuable for studying complex biological interactions and potential drug targets.",
+  "KNOWLEDGE_AREA": "Cell biology, molecular biology, biochemistry, systems biology, bioinformatics",
+  "short2clear_nodes_dict": {
+    "Mek": "Mitogen-activated protein kinase kinase",
+    "Erk": "Extracellular signal-regulated kinase"
+  },
+  "structure": [
+    [
+      "Mek",
+      "Erk"
+    ]
+  ],
+  "states": {
+    "Mek": [
+      "LOW",
+      "AVG",
+      "HIGH"
+    ],
+    "Erk": [
+      "LOW",
+      "AVG",
+      "HIGH"
+    ]
+  },
+  "source": {
+    "paper": "Sachs, K., Perez, O., Pe'er, D., Lauffenburger, D. A., & Nolan, G. P. (2005). Causal protein-signaling networks derived from multiparameter single-cell data. Science, 308(5721), 523-529.",
+    "website": "https://www.bnlearn.com/bnrepository/discrete-small.html#sachs"
+  }
+}

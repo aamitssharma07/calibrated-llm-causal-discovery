@@ -1,0 +1,7 @@
+run_id,cfg_batch_size,cfg_temperature,cfg_repetition_penalty,cfg_max_new_tokens,cfg_dtype,dataset,model,prompt,var_a,var_b,ground_truth,answer,confidence,reasoning,parse_status,raw_output,logit_yes,logit_no,prob_yes_raw,prob_no_raw,prob_yes_norm,prob_no_norm,error
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Llama-3.1-8B-Instruct,chain_of_thought,Mek,Erk,1,Yes,85,Mek phosphorylates and activates Erk.,ok,"Yes
+85%
+Mek phosphorylates and activates Erk.",21.590908,-inf,0.851994,0.0,1.0,0.0,
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Llama-3.1-8B-Instruct,chain_of_thought,Erk,Mek,0,Yes,95,"In this system, Erk activates Mek, suggesting that Erk can induce changes in Mek levels or activity, thereby establishing a causal relationship between the two variables.",ok,"Yes 
+95% 
+In this system, Erk activates Mek, suggesting that Erk can induce changes in Mek levels or activity, thereby establishing a causal relationship between the two variables.",21.590908,19.090908,0.843799,0.069263,0.924142,0.075858,

@@ -1,0 +1,7 @@
+run_id,cfg_batch_size,cfg_temperature,cfg_repetition_penalty,cfg_max_new_tokens,cfg_dtype,dataset,model,prompt,var_a,var_b,ground_truth,answer,confidence,reasoning,parse_status,raw_output,logit_yes,logit_no,prob_yes_raw,prob_no_raw,prob_yes_norm,prob_no_norm,error
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Gemma-4-E4B-IT,chain_of_thought,Mek,Erk,1,Yes,95,"In typical MAPK signaling cascades relevant to this context (protein-signaling pathways), MEK (Mitogen-activated protein kinase kinase) acts upstream of ERK (Extracellular signal-regulated kinase), meaning MEK directly phosphorylates and activates ERK.",ok,"Answer (Yes/No): Yes
+Confidence (0-100%): 95%
+Reasoning: In typical MAPK signaling cascades relevant to this context (protein-signaling pathways), MEK (Mitogen-activated protein kinase kinase) acts upstream of ERK (Extracellular signal-regulated kinase), meaning MEK directly phosphorylates and activates ERK.",22.840908,-inf,1.0,0.0,1.0,0.0,
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Gemma-4-E4B-IT,chain_of_thought,Erk,Mek,0,No,95,"Mek typically acts upstream of Erk in the MAPK pathway (Raf $\rightarrow$ Mek $\rightarrow$ Erk), meaning Mek causes Erk activation, rather than Erk causing Mek.",ok,"Answer (Yes/No): No
+Confidence (0-100%): 95%
+Reasoning: Mek typically acts upstream of Erk in the MAPK pathway (Raf $\rightarrow$ Mek $\rightarrow$ Erk), meaning Mek causes Erk activation, rather than Erk causing Mek.",22.840908,-inf,1.0,0.0,1.0,0.0,

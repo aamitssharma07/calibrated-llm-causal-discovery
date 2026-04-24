@@ -1,0 +1,314 @@
+# inference.py
+# Handles loading HuggingFace models with PyTorch and running batched inference.
+# For each prompt returns BOTH:
+#   - generated text (Yes/No + confidence from model's own words)
+#   - token probabilities for "Yes" and "No" at the first Yes/No decision token position
+
+import os
+import torch
+import torch.nn.functional as F
+from dotenv import load_dotenv
+from transformers import AutoTokenizer, AutoModelForCausalLM
+from typing import Generator
+
+load_dotenv()
+HF_TOKEN = os.getenv("HF_TOKEN")
+
+DTYPE_MAP = {
+    "bfloat16": torch.bfloat16,
+    "float16":  torch.float16,
+    "float32":  torch.float32,
+}
+
+YES_FORMS = ["Yes", " Yes", "yes", " yes", "YES"]
+NO_FORMS  = ["No",  " No",  "no",  " no",  "NO"]
+
+# System prompt enforces strict output format across all model families.
+# /no_think disables Qwen3's chain-of-thought thinking mode.
+SYSTEM_PROMPT = (
+    "/no_think\n"
+    "You are a causal reasoning expert. "
+    "You must respond ONLY in the exact format shown in the question. "
+    "Do not add any explanation, reasoning, or extra text."
+)
+
+DEEPSEEK_SYSTEM_PROMPT = (
+    "You are a causal reasoning expert. "
+    "Answer immediately. "
+    "Your first answer token must be Yes or No. "
+    "Do not think out loud. "
+    "Do not preface with analysis. "
+    "Follow the requested format exactly."
+)
+
+DEEPSEEK_USER_PREFIX = (
+    "Important: answer first. "
+    "The first line must start with Yes or No exactly as requested. "
+    "Do not add any preamble before the answer.\n\n"
+)
+
+# DeepSeek R1 wraps thinking in <think>...</think> — strip before parsing
+import re as _re
+def _strip_thinking(text: str) -> str:
+    return _re.sub(r"<think>.*?</think>", "", text, flags=_re.DOTALL).strip()
+
+
+def get_device_map(device_cfg: str) -> str:
+    if device_cfg == "auto":
+        return "auto"
+    if device_cfg == "cpu":
+        return "cpu"
+    return device_cfg
+
+
+def load_model(model_info: dict, inference_cfg: dict) -> tuple:
+    hf_id      = model_info["hf_id"]
+    device_map = get_device_map(inference_cfg.get("device", "auto"))
+    dtype      = DTYPE_MAP.get(inference_cfg.get("dtype", "bfloat16"), torch.bfloat16)
+
+    print(f"    Loading {model_info['name']} | device_map={device_map} | dtype={inference_cfg.get('dtype', 'bfloat16')}")
+
+    tokenizer = AutoTokenizer.from_pretrained(hf_id, padding_side="left", token=HF_TOKEN)
+
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = tokenizer.eos_token
+
+    model = AutoModelForCausalLM.from_pretrained(
+        hf_id,
+        torch_dtype=dtype,
+        device_map=device_map,
+        token=HF_TOKEN,
+    )
+    model.eval()
+
+    return tokenizer, model
+
+
+def build_system_prompt(model_info: dict) -> str:
+    if model_info.get("family") == "DeepSeek":
+        return DEEPSEEK_SYSTEM_PROMPT
+    return SYSTEM_PROMPT
+
+
+def build_user_prompt(model_info: dict, prompt_text: str) -> str:
+    if model_info.get("family") == "DeepSeek":
+        return DEEPSEEK_USER_PREFIX + prompt_text
+    return prompt_text
+
+
+def apply_chat_template(tokenizer, model_info: dict, prompt_text: str) -> str:
+    """
+    Wrap the prompt in the model's chat template using a strict system prompt.
+    Falls back to raw text if the tokenizer has no chat template.
+    """
+    user_prompt = build_user_prompt(model_info, prompt_text)
+    if not hasattr(tokenizer, "apply_chat_template") or tokenizer.chat_template is None:
+        return user_prompt
+
+    messages = [
+        {"role": "system",    "content": build_system_prompt(model_info)},
+        {"role": "user",      "content": user_prompt},
+    ]
+    return tokenizer.apply_chat_template(
+        messages,
+        tokenize=False,
+        add_generation_prompt=True,
+    )
+
+
+def get_yes_no_token_ids(tokenizer) -> tuple[list[int], list[int]]:
+    def single_token_ids(forms):
+        ids = []
+        for form in forms:
+            encoded = tokenizer.encode(form, add_special_tokens=False)
+            if len(encoded) == 1:
+                ids.append(encoded[0])
+        return list(set(ids))
+    return single_token_ids(YES_FORMS), single_token_ids(NO_FORMS)
+
+
+def extract_token_probs(
+    scores:   tuple,        # all per-step logits from generation
+    yes_ids:  list[int],
+    no_ids:   list[int],
+) -> dict:
+    """
+    Scan through generated token positions to find the first step where
+    a Yes or No token has meaningful probability. This handles models that
+    generate whitespace/newlines before the actual Yes/No answer token.
+    """
+    nan = float("nan")
+    if not scores or (not yes_ids and not no_ids):
+        return dict(logit_yes=nan, logit_no=nan,
+                    prob_yes_raw=nan, prob_no_raw=nan,
+                    prob_yes_norm=nan, prob_no_norm=nan)
+
+    all_ids = set(yes_ids + no_ids)
+
+    # Find the first position where a Yes/No token is the argmax or has highest
+    # probability among Yes/No tokens — that's the real decision point
+    best_logits = scores[0][0]          # default to first step if none found
+    for step_logits in scores:          # step_logits: (batch, vocab) — take item 0 for single prompt
+        lgt = step_logits              # shape (batch, vocab); handled per-sample in caller
+        break                          # caller passes single-sample logits
+
+    # Recalculate properly — called per sample with shape (vocab,)
+    return _compute_probs(scores, yes_ids, no_ids)
+
+
+def _compute_probs(scores, yes_ids, no_ids) -> dict:
+    """Find first meaningful Yes/No position across all generated steps."""
+    nan = float("nan")
+    chosen = scores[0]   # fallback: first step
+
+    for step in scores:
+        # step shape: (batch, vocab) — but we call this per-sample so batch=1
+        top_id = step.argmax(dim=-1).item()
+        if top_id in set(yes_ids + no_ids):
+            chosen = step
+            break
+
+    # chosen: (batch, vocab) — squeeze to (vocab,)
+    logits = chosen.squeeze(0).float()
+    vocab_probs = F.softmax(logits, dim=-1)
+
+    logit_yes = max(logits[i].item() for i in yes_ids) if yes_ids else nan
+    logit_no  = max(logits[i].item() for i in no_ids)  if no_ids  else nan
+
+    prob_yes_raw = sum(vocab_probs[i].item() for i in yes_ids) if yes_ids else nan
+    prob_no_raw  = sum(vocab_probs[i].item() for i in no_ids)  if no_ids  else nan
+
+    total = prob_yes_raw + prob_no_raw
+    prob_yes_norm = prob_yes_raw / total if total > 0 else nan
+    prob_no_norm  = prob_no_raw  / total if total > 0 else nan
+
+    return {
+        "logit_yes":     round(logit_yes,     6),
+        "logit_no":      round(logit_no,      6),
+        "prob_yes_raw":  round(prob_yes_raw,  6),
+        "prob_no_raw":   round(prob_no_raw,   6),
+        "prob_yes_norm": round(prob_yes_norm, 6),
+        "prob_no_norm":  round(prob_no_norm,  6),
+    }
+
+
+def run_batch(
+    prompts:        list[str],
+    tokenizer,
+    model,
+    model_info:     dict,
+    inference_cfg:  dict,
+    yes_ids:        list[int],
+    no_ids:         list[int],
+    max_new_tokens: int,
+) -> list[dict]:
+    first_device = next(model.parameters()).device
+
+    # Apply chat template to every prompt
+    formatted = [apply_chat_template(tokenizer, model_info, p) for p in prompts]
+
+    inputs = tokenizer(
+        formatted,
+        return_tensors="pt",
+        padding=True,
+        truncation=True,
+        add_special_tokens=False,   # chat template already adds them
+    ).to(first_device)
+
+    with torch.no_grad():
+        generation = model.generate(
+            **inputs,
+            max_new_tokens=max_new_tokens,
+            temperature=inference_cfg.get("temperature", 1),
+            repetition_penalty=inference_cfg.get("repetition_penalty", 1.1),
+            do_sample=True,
+            pad_token_id=tokenizer.pad_token_id,
+            return_dict_in_generate=True,
+            output_scores=True,
+        )
+
+    input_len = inputs["input_ids"].shape[1]
+    all_ids   = set(yes_ids + no_ids)
+
+    results = []
+    for i, out_ids in enumerate(generation.sequences):
+        raw = tokenizer.decode(out_ids[input_len:], skip_special_tokens=True)
+        raw = _strip_thinking(raw)
+
+        # Per-sample scores: list of (vocab,) tensors, one per generated step
+        per_sample_scores = [step[i] for step in generation.scores]
+
+        # Find first step where Yes/No token is most likely
+        chosen = per_sample_scores[0]
+        for step in per_sample_scores:
+            if step.argmax().item() in all_ids:
+                chosen = step
+                break
+
+        vocab_probs  = F.softmax(chosen.float(), dim=-1)
+        logit_yes    = max(chosen[j].item() for j in yes_ids) if yes_ids else float("nan")
+        logit_no     = max(chosen[j].item() for j in no_ids)  if no_ids  else float("nan")
+        prob_yes_raw = sum(vocab_probs[j].item() for j in yes_ids) if yes_ids else float("nan")
+        prob_no_raw  = sum(vocab_probs[j].item() for j in no_ids)  if no_ids  else float("nan")
+        total        = prob_yes_raw + prob_no_raw
+        prob_yes_norm = prob_yes_raw / total if total > 0 else float("nan")
+        prob_no_norm  = prob_no_raw  / total if total > 0 else float("nan")
+
+        results.append({
+            "raw_output":    raw,
+            "logit_yes":     round(logit_yes,     6),
+            "logit_no":      round(logit_no,      6),
+            "prob_yes_raw":  round(prob_yes_raw,  6),
+            "prob_no_raw":   round(prob_no_raw,   6),
+            "prob_yes_norm": round(prob_yes_norm, 6),
+            "prob_no_norm":  round(prob_no_norm,  6),
+        })
+
+    return results
+
+
+def batched_inference(
+    prompts:        list[str],
+    tokenizer,
+    model,
+    model_info:     dict,
+    inference_cfg:  dict,
+    max_new_tokens: int,
+) -> Generator[list[dict], None, None]:
+    yes_ids, no_ids = get_yes_no_token_ids(tokenizer)
+    batch_size      = inference_cfg.get("batch_size", 32)
+
+    i = 0
+    while i < len(prompts):
+        batch = prompts[i : i + batch_size]
+        try:
+            results = run_batch(batch, tokenizer, model, model_info, inference_cfg, yes_ids, no_ids, max_new_tokens)
+            yield results
+            i += batch_size
+        except torch.cuda.OutOfMemoryError:
+            torch.cuda.empty_cache()
+            if batch_size == 1:
+                print(f"  [OOM] batch_size=1 still OOM at prompt {i}, skipping.")
+                yield [_empty_result()]
+                i += 1
+            else:
+                batch_size = max(1, batch_size // 2)
+                print(f"  [OOM] Reducing batch_size to {batch_size} and retrying ...")
+
+
+def _empty_result() -> dict:
+    return {
+        "raw_output":    None,
+        "logit_yes":     float("nan"),
+        "logit_no":      float("nan"),
+        "prob_yes_raw":  float("nan"),
+        "prob_no_raw":   float("nan"),
+        "prob_yes_norm": float("nan"),
+        "prob_no_norm":  float("nan"),
+    }
+
+
+def free_model(model, tokenizer):
+    del model, tokenizer
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()

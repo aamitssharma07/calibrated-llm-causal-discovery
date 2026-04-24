@@ -1,0 +1,6 @@
+run_id,cfg_batch_size,cfg_temperature,cfg_repetition_penalty,cfg_max_new_tokens,cfg_dtype,dataset,model,prompt,var_a,var_b,ground_truth,answer,confidence,reasoning,parse_status,raw_output,logit_yes,logit_no,prob_yes_raw,prob_no_raw,prob_yes_norm,prob_no_norm,error
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Qwen3-4B-Instruct,few_shot_chain_of_thought,Mek,Erk,1,Yes,100,"Mek directly activates Erk in the MAPK signaling pathway, causing the propagation of extracellular signals into cellular responses.",ok,"Yes, 100%
+Reasoning: Mek directly activates Erk in the MAPK signaling pathway, causing the propagation of extracellular signals into cellular responses.",46.136364,-inf,1.0,0.0,1.0,0.0,
+20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Qwen3-4B-Instruct,few_shot_chain_of_thought,Erk,Mek,0,Yes,97,"Erk is directly activated by Mek in the MAPK signaling pathway, where Mek phosphorylates and activates Erk, establishing a causal relationship between the two proteins in signal transduction processes.",ok,"Answer: Yes  
+Confidence: 97%  
+Reasoning: Erk is directly activated by Mek in the MAPK signaling pathway, where Mek phosphorylates and activates Erk, establishing a causal relationship between the two proteins in signal transduction processes.",48.181816,-inf,1.0,0.0,1.0,0.0,

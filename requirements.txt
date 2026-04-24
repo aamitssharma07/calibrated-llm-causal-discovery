@@ -1,0 +1,11 @@
+# Core ML
+torch>=2.2.0
+transformers>=4.40.0
+accelerate>=0.29.0          # required for device_map support in HuggingFace
+
+# Config & utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0        # loads HF_TOKEN from .env file
+
+# Data
+pandas>=2.0.0               # optional but useful for analysing result CSVs
