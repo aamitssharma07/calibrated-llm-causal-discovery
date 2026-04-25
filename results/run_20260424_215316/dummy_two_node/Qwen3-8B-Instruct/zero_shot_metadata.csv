@@ -1,3 +1,0 @@
-run_id,cfg_batch_size,cfg_temperature,cfg_repetition_penalty,cfg_max_new_tokens,cfg_dtype,dataset,model,prompt,var_a,var_b,ground_truth,answer,confidence,reasoning,parse_status,raw_output,logit_yes,logit_no,prob_yes_raw,prob_no_raw,prob_yes_norm,prob_no_norm,error
-20260424_215316,32,1,1.1,32,bfloat16,dummy_two_node,Qwen3-8B-Instruct,zero_shot_metadata,Mek,Erk,1,Yes,95,,ok,"Answer (Yes/No, Confidence%): Yes, 95%",44.772728,-inf,0.664145,0.0,1.0,0.0,
-20260424_215316,32,1,1.1,32,bfloat16,dummy_two_node,Qwen3-8B-Instruct,zero_shot_metadata,Erk,Mek,0,Yes,95,,ok,"Answer (Yes/No, Confidence%): Yes, 95%",55.0,-inf,1.0,0.0,1.0,0.0,

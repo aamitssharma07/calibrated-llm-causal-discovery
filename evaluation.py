@@ -1,9 +1,9 @@
 import argparse
-import csv
 import math
 from collections import defaultdict
 from pathlib import Path
 
+import pandas as pd
 import yaml
 
 from parser import parse_output
@@ -104,14 +104,14 @@ def load_run_rows(results_dir: Path, run_id: str) -> list[dict]:
     if not run_dir.exists():
         raise FileNotFoundError(f"Run directory not found: {run_dir}")
 
-    rows = []
+    frames = []
     for csv_path in sorted(run_dir.glob("*/*/*.csv")):
-        with open(csv_path, "r", newline="", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                row["_source_file"] = str(csv_path)
-                rows.append(row)
-    return rows
+        frame = pd.read_csv(csv_path, dtype=str, keep_default_na=False)
+        frame["_source_file"] = str(csv_path)
+        frames.append(frame)
+    if not frames:
+        return []
+    return pd.concat(frames, ignore_index=True).to_dict(orient="records")
 
 
 def prepare_rows(rows: list[dict]) -> list[dict]:
@@ -340,10 +340,12 @@ def summarize_group(rows: list[dict]) -> dict:
 
 def write_csv(path: Path, rows: list[dict], fieldnames: list[str]):
     path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(rows)
+    frame = pd.DataFrame(rows)
+    for field in fieldnames:
+        if field not in frame.columns:
+            frame[field] = pd.NA
+    frame = frame[fieldnames]
+    frame.to_csv(path, index=False)
 
 
 def collect_base_fields(rows: list[dict]) -> list[str]:

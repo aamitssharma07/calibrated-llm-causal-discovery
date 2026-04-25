@@ -1,3 +1,0 @@
-run_id,cfg_batch_size,cfg_temperature,cfg_repetition_penalty,cfg_max_new_tokens,cfg_dtype,dataset,model,prompt,var_a,var_b,ground_truth,answer,confidence,reasoning,parse_status,raw_output,logit_yes,logit_no,prob_yes_raw,prob_no_raw,prob_yes_norm,prob_no_norm,error
-20260424_215316,32,1,1.1,32,bfloat16,dummy_two_node,Ministral-8B-Instruct-2410,zero_shot,Mek,Erk,1,Yes,50,,ok,Answer:ĠYes/ĠNoĠ(50%),19.65909,19.545454,0.479103,0.427016,0.528742,0.471258,
-20260424_215316,32,1,1.1,32,bfloat16,dummy_two_node,Ministral-8B-Instruct-2410,zero_shot,Erk,Mek,0,Yes,95,,ok,YesĊ95%,19.772726,19.65909,0.482073,0.429694,0.528724,0.471276,

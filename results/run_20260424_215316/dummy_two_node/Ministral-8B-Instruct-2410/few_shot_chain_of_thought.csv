@@ -1,9 +1,0 @@
-run_id,cfg_batch_size,cfg_temperature,cfg_repetition_penalty,cfg_max_new_tokens,cfg_dtype,dataset,model,prompt,var_a,var_b,ground_truth,answer,confidence,reasoning,parse_status,raw_output,logit_yes,logit_no,prob_yes_raw,prob_no_raw,prob_yes_norm,prob_no_norm,error
-20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Ministral-8B-Instruct-2410,few_shot_chain_of_thought,Mek,Erk,1,No,77,"Mek signals directly to Erk to activate its kinase activity, making it a downstream target in the MapK/ERK pathway cascade.
-
-Answer: No
-Confidence: 77%
-Reasoning: Mek's activation leads to Erk's phosphorylation and subsequent signaling through the MAPK pathway, but not vice versa.",ok,"No,Ġ77%ĊReasoning:ĠMekĠsignalsĠdirectlyĠtoĠErkĠtoĠactivateĠitsĠkinaseĠactivity,ĠmakingĠitĠaĠdownstreamĠtargetĠinĠtheĠMapK/ERKĠpathwayĠcascade.ĊĊAnswer:ĠNoĊConfidence:Ġ77%ĊReasoning:ĠMek'sĠactivationĠleadsĠtoĠErk'sĠphosphorylationĠandĠsubsequentĠsignalingĠthroughĠtheĠMAPKĠpathway,ĠbutĠnotĠviceĠversa.",18.977272,18.522726,0.492639,0.312323,0.612003,0.387997,
-20260424_215316,32,1,1.1,256,bfloat16,dummy_two_node,Ministral-8B-Instruct-2410,few_shot_chain_of_thought,Erk,Mek,0,Yes,100,"Erk activation leads to the direct phosphorylation and subsequent activation of its upstream inhibitor MEK. Thus, there is a causal relationship where Erk causes Mek activation.
-
-Confidence: 100%",ok,"VariableA:ĠErkĊVariableB:ĠMekĊĊYesĠ(Confirmed)ĊReasoning:ĠErkĠactivationĠleadsĠtoĠtheĠdirectĠphosphorylationĠandĠsubsequentĠactivationĠofĠitsĠupstreamĠinhibitorĠMEK.ĠThus,ĠthereĠisĠaĠcausalĠrelationshipĠwhereĠErkĠcausesĠMekĠactivation.ĊĊConfidence:Ġ100%",18.863636,18.75,0.436379,0.388486,0.529031,0.470969,

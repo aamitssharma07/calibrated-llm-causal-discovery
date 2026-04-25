@@ -262,6 +262,7 @@ def run_batch(
             "prob_no_raw":   round(prob_no_raw,   6),
             "prob_yes_norm": round(prob_yes_norm, 6),
             "prob_no_norm":  round(prob_no_norm,  6),
+            "used_max_new_tokens": max_new_tokens,
         })
 
     return results
@@ -305,7 +306,22 @@ def _empty_result() -> dict:
         "prob_no_raw":   float("nan"),
         "prob_yes_norm": float("nan"),
         "prob_no_norm":  float("nan"),
+        "used_max_new_tokens": None,
     }
+
+
+def infer_single_prompt(
+    prompt: str,
+    tokenizer,
+    model,
+    model_info: dict,
+    inference_cfg: dict,
+    max_new_tokens: int,
+) -> dict:
+    """Run inference for a single prompt and return a single result row."""
+    yes_ids, no_ids = get_yes_no_token_ids(tokenizer)
+    results = run_batch([prompt], tokenizer, model, model_info, inference_cfg, yes_ids, no_ids, max_new_tokens)
+    return results[0]
 
 
 def free_model(model, tokenizer):

@@ -97,6 +97,12 @@ model_overrides:
       chain_of_thought: 384
       few_shot_chain_of_thought: 384
 
+# Optional parse retry. If a row comes back without a usable answer/confidence,
+# rerun that single prompt once with a larger token budget.
+parse_retry:
+  max_new_tokens_multiplier: 2
+  max_new_tokens_cap: 1024
+
 # ---------------------------------------------------------------------------
 # Output
 # ---------------------------------------------------------------------------
@@ -111,3 +117,14 @@ evaluation:
   run_ids:
     - "20260424_205858"
   output_dir: results/evaluated_results/
+
+# ---------------------------------------------------------------------------
+# Calibration
+# Calibration reads saved run CSVs and computes four confidence methods:
+# verbalized, logit-based, cross-prompt agreement, and cross-model agreement.
+# Leave run_ids empty to calibrate every available run.
+# ---------------------------------------------------------------------------
+calibration:
+  run_ids:
+    - "20260424_215316"
+  output_dir: results/calibrated_results/

@@ -10,7 +10,7 @@ from datetime import datetime
 from models   import MODEL_REGISTRY
 from prompts  import PROMPT_REGISTRY
 from dataset  import load_dataset, get_all_pairs, dataset_name
-from inference import load_model, batched_inference, free_model
+from inference import load_model, batched_inference, free_model, infer_single_prompt
 from parser   import parse_output
 from output   import (
     make_run_dir, save_config_snapshot,
@@ -53,6 +53,39 @@ def get_max_new_tokens(config: dict, model_name: str, prompt_name: str) -> int:
     if prompt_name in model_prompt_max:
         return model_prompt_max[prompt_name]
     return config.get("prompt_max_tokens", {}).get(prompt_name, 64)
+
+
+def get_retry_max_new_tokens(config: dict, base_max_new_tokens: int) -> int:
+    retry_cfg = config.get("parse_retry", {})
+    multiplier = retry_cfg.get("max_new_tokens_multiplier", 2)
+    max_cap = retry_cfg.get("max_new_tokens_cap", 1024)
+    return min(max_cap, max(base_max_new_tokens + 1, int(base_max_new_tokens * multiplier)))
+
+
+def should_retry_parse(parsed: dict) -> bool:
+    return parsed.get("parse_status") in {
+        "missing_answer_confidence",
+        "missing_answer",
+        "missing_confidence",
+    }
+
+
+def build_output_row(output: dict, parsed: dict) -> dict:
+    return {
+        "answer":        parsed["answer"],
+        "confidence":    parsed["confidence"],
+        "reasoning":     parsed["reasoning"],
+        "parse_status":  parsed["parse_status"],
+        "raw_output":    output["raw_output"],
+        "logit_yes":     output["logit_yes"],
+        "logit_no":      output["logit_no"],
+        "prob_yes_raw":  output["prob_yes_raw"],
+        "prob_no_raw":   output["prob_no_raw"],
+        "prob_yes_norm": output["prob_yes_norm"],
+        "prob_no_norm":  output["prob_no_norm"],
+        "cfg_max_new_tokens": output.get("used_max_new_tokens"),
+        "error":         None,
+    }
 
 
 def empty_output(error_msg: str) -> dict:
@@ -140,20 +173,27 @@ def run_experiment(config_path: str = "config.yaml"):
                             # --- Output parsing ---
                             try:
                                 parsed  = parse_output(output["raw_output"])
-                                out_row = {
-                                    "answer":        parsed["answer"],
-                                    "confidence":    parsed["confidence"],
-                                    "reasoning":     parsed["reasoning"],
-                                    "parse_status":  parsed["parse_status"],
-                                    "raw_output":    output["raw_output"],
-                                    "logit_yes":     output["logit_yes"],
-                                    "logit_no":      output["logit_no"],
-                                    "prob_yes_raw":  output["prob_yes_raw"],
-                                    "prob_no_raw":   output["prob_no_raw"],
-                                    "prob_yes_norm": output["prob_yes_norm"],
-                                    "prob_no_norm":  output["prob_no_norm"],
-                                    "error":         None,
-                                }
+                                if should_retry_parse(parsed):
+                                    retry_max_new_tokens = get_retry_max_new_tokens(config, max_new_tokens)
+                                    if retry_max_new_tokens > max_new_tokens:
+                                        retry_output = infer_single_prompt(
+                                            all_prompts[pair_idx],
+                                            tokenizer,
+                                            model,
+                                            model_info,
+                                            inference_cfg,
+                                            retry_max_new_tokens,
+                                        )
+                                        retry_parsed = parse_output(retry_output["raw_output"])
+                                        if retry_parsed["parse_status"] == "ok" or (
+                                            retry_parsed["answer"] is not None and parsed["answer"] is None
+                                        ) or (
+                                            retry_parsed["confidence"] is not None and parsed["confidence"] is None
+                                        ):
+                                            output = retry_output
+                                            parsed = retry_parsed
+
+                                out_row = build_output_row(output, parsed)
                             except Exception as e:
                                 print(f"    [ERROR] Parsing failed for pair ({pair['var_a']}, {pair['var_b']}): {e}")
                                 out_row = empty_output(f"parse_error: {e}")
@@ -167,6 +207,7 @@ def run_experiment(config_path: str = "config.yaml"):
                                 "var_a":        pair["var_a"],
                                 "var_b":        pair["var_b"],
                                 "ground_truth": pair["ground_truth"],
+                                "cfg_max_new_tokens": cfg_cols["cfg_max_new_tokens"],
                                 **out_row,
                             })
                             pair_idx += 1
