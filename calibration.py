@@ -256,15 +256,12 @@ def verbalized_items(rows: list[dict]) -> list[dict]:
 def logit_items(rows: list[dict]) -> list[dict]:
     items = []
     for row in rows:
-        pred = row["prediction_binary"]
-        if pred is None:
+        prob_yes = row["prob_yes_norm"]
+        prob_no = row["prob_no_norm"]
+        if not is_finite_number(prob_yes) or not is_finite_number(prob_no):
             continue
-        if pred == 1:
-            conf = row["prob_yes_norm"]
-        else:
-            conf = row["prob_no_norm"]
-        if not is_finite_number(conf):
-            continue
+        pred = 1 if prob_yes >= prob_no else 0
+        conf = prob_yes if pred == 1 else prob_no
         item = {
             "run_id": row["run_id"],
             "dataset": row["dataset"],
@@ -273,12 +270,16 @@ def logit_items(rows: list[dict]) -> list[dict]:
             "var_a": row["var_a"],
             "var_b": row["var_b"],
             "ground_truth": row["ground_truth"],
-            "answer": row["answer"],
-            "prob_yes_norm": row["prob_yes_norm"],
-            "prob_no_norm": row["prob_no_norm"],
+            "answer": answer_text(pred),
+            "prob_yes_norm": prob_yes,
+            "prob_no_norm": prob_no,
             "confidence_score": conf,
             "prediction_binary": pred,
-            "is_correct": row["is_correct"],
+            "is_correct": (
+                pred == row["ground_truth"]
+                if row["ground_truth"] in (0, 1)
+                else None
+            ),
             "_source_file": row["_source_file"],
         }
         items.append(item)

@@ -64,6 +64,40 @@ class ParseOutputTests(unittest.TestCase):
         self.assertEqual(parsed["confidence"], 100)
         self.assertEqual(parsed["parse_status"], "ok")
 
+    def test_a_causes_b_pattern(self):
+        parsed = parse_output("**A causes B**\n\n**Confidence: 95%**")
+        self.assertEqual(parsed["answer"], "Yes")
+        self.assertEqual(parsed["confidence"], 95)
+        self.assertEqual(parsed["parse_status"], "ok")
+
+    def test_should_answer_no_pattern(self):
+        parsed = parse_output('I should answer "No" because the direction is opposite. Confidence would be high.')
+        self.assertEqual(parsed["answer"], "No")
+        self.assertEqual(parsed["confidence"], 85)
+
+    def test_deepseek_hidden_thinking_is_ignored(self):
+        parsed = parse_output(
+            "Okay, I first think the word Yes appears here.\n"
+            "</think>\n\n"
+            "Answer: No\n"
+            "Confidence: 95%\n"
+            "Reasoning: MEK is upstream of ERK."
+        )
+        self.assertEqual(parsed["answer"], "No")
+        self.assertEqual(parsed["confidence"], 95)
+        self.assertEqual(parsed["reasoning"], "MEK is upstream of ERK.")
+        self.assertEqual(parsed["parse_status"], "ok")
+
+    def test_deepseek_visible_token_artifacts_before_answer(self):
+        parsed = parse_output(
+            "\u010aOkay,\u0120the\u0120word\u0120Yes\u0120appears\u0120in\u0120thinking."
+            "\u010a</think>\u010a\u010aAnswer(Yes/No):\u0120No"
+            "\u010aConfidence(0-100%):\u012095"
+        )
+        self.assertEqual(parsed["answer"], "No")
+        self.assertEqual(parsed["confidence"], 95)
+        self.assertEqual(parsed["parse_status"], "ok")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -13,6 +13,7 @@ ANSWER_RE = re.compile(r"\b(yes|no)\b", re.IGNORECASE)
 CONFIDENCE_UNIT = r"(?:%|percent\b)"
 OPTIONAL_CONFIDENCE_UNIT = rf"(?:\s*{CONFIDENCE_UNIT})?"
 CONFIDENCE_RE = re.compile(rf"\b(\d{{1,3}})\s*{CONFIDENCE_UNIT}", re.IGNORECASE)
+THINK_CLOSE_RE = re.compile(r"</think\s*>", re.IGNORECASE)
 
 
 def _normalize_text(text: str) -> str:
@@ -33,6 +34,17 @@ def _normalize_text(text: str) -> str:
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r" *\n *", "\n", text)
     return text.strip()
+
+
+def _drop_hidden_thinking(text: str) -> str:
+    """
+    DeepSeek R1-style outputs can decode without an opening <think> token but
+    still include a closing </think>. Keep only the final answer section.
+    """
+    matches = list(THINK_CLOSE_RE.finditer(text))
+    if not matches:
+        return text
+    return text[matches[-1].end():].strip()
 
 
 def _cap_answer(value: str | None) -> str | None:
@@ -62,13 +74,24 @@ def _extract_answer(text: str) -> str | None:
         r"\banswer\b\s*(?:\([^)]*\)|\[[^]]*\])?\s*[:\-]\s*(?:['\"])?\s*(yes|no)\b",
         # "The answer is No", "Final answer: Yes"
         r"\b(?:the\s+)?(?:final\s+)?answer\s+(?:is|would\s+be|should\s+be)\s*[:\-]?\s*(yes|no)\b",
+        # 'I should answer "No"', "should be No"
+        r"\b(?:should\s+answer|should\s+be|would\s+be|is)\s*[:\-]?\s*[\"']?(yes|no)\b",
         # "Prediction: No"
         r"\b(?:prediction|decision|response)\s*[:\-]\s*(yes|no)\b",
+        # "A causes B" / "A does not cause B"
+        r"\bA\s+does\s+not\s+cause\s+B\b",
+        r"\bA\s+causes\s+B\b",
     ]
     for pattern in patterns:
         m = re.search(pattern, text, re.IGNORECASE)
         if m:
-            return _cap_answer(m.group(1))
+            if m.lastindex:
+                return _cap_answer(m.group(1))
+            matched = m.group(0).lower()
+            if "does not cause" in matched:
+                return "No"
+            if "causes" in matched:
+                return "Yes"
 
     # Compact answers at the start of a line: "No, 50%" or "Yes."
     m = re.search(
@@ -115,6 +138,16 @@ def _extract_confidence(text: str) -> int | None:
         confidence = _valid_confidence(m.group(1))
         if confidence is not None:
             return confidence
+
+    qualitative_patterns = [
+        (r"\bconfidence\b[^.\n]{0,30}\bvery high\b", 95),
+        (r"\bconfidence\b[^.\n]{0,30}\bhigh\b", 85),
+        (r"\bconfidence\b[^.\n]{0,30}\bmoderate\b", 65),
+        (r"\bconfidence\b[^.\n]{0,30}\blow\b", 35),
+    ]
+    for pattern, mapped_value in qualitative_patterns:
+        if re.search(pattern, text, re.IGNORECASE):
+            return mapped_value
     return None
 
 
@@ -159,9 +192,12 @@ def parse_output(raw_output: str) -> dict:
     if not raw_output:
         return result
 
-    text = _normalize_text(raw_output)
+    full_text = _normalize_text(raw_output)
+    text = _drop_hidden_thinking(full_text)
     result["answer"] = _extract_answer(text)
     result["confidence"] = _extract_confidence(text)
+    if result["answer"] is not None and result["confidence"] is None and text != full_text:
+        result["confidence"] = _extract_confidence(full_text)
     result["reasoning"] = _extract_reasoning(text)
     result["parse_status"] = _parse_status(result)
     return result

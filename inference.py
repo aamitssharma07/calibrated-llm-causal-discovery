@@ -28,29 +28,36 @@ NO_FORMS  = ["No",  " No",  "no",  " no",  "NO"]
 SYSTEM_PROMPT = (
     "/no_think\n"
     "You are a causal reasoning expert. "
-    "You must respond ONLY in the exact format shown in the question. "
-    "Do not add any explanation, reasoning, or extra text."
+    "You must begin your response with the exact answer format shown in the question. "
+    "If the question asks for reasoning, place it only after the answer and confidence lines. "
+    "Otherwise do not add extra text."
 )
 
 DEEPSEEK_SYSTEM_PROMPT = (
     "You are a causal reasoning expert. "
     "Answer immediately. "
-    "Your first answer token must be Yes or No. "
+    "Your response must begin with the exact answer format requested in the question. "
     "Do not think out loud. "
     "Do not preface with analysis. "
+    "If reasoning is requested, give it only after the answer and confidence lines. "
     "Follow the requested format exactly."
 )
 
 DEEPSEEK_USER_PREFIX = (
     "Important: answer first. "
-    "The first line must start with Yes or No exactly as requested. "
+    "The answer and confidence lines must come before any reasoning. "
     "Do not add any preamble before the answer.\n\n"
 )
 
-# DeepSeek R1 wraps thinking in <think>...</think> — strip before parsing
+# DeepSeek R1 can wrap thinking in <think>...</think>, and decoded text may
+# retain only the closing tag. Strip hidden thinking before saving raw output.
 import re as _re
 def _strip_thinking(text: str) -> str:
-    return _re.sub(r"<think>.*?</think>", "", text, flags=_re.DOTALL).strip()
+    text = _re.sub(r"<think>.*?</think\s*>", "", text, flags=_re.DOTALL | _re.IGNORECASE)
+    matches = list(_re.finditer(r"</think\s*>", text, flags=_re.IGNORECASE))
+    if matches:
+        text = text[matches[-1].end():]
+    return text.strip()
 
 
 def get_device_map(device_cfg: str) -> str:
@@ -160,13 +167,20 @@ def _compute_probs(scores, yes_ids, no_ids) -> dict:
     """Find first meaningful Yes/No position across all generated steps."""
     nan = float("nan")
     chosen = scores[0]   # fallback: first step
+    all_ids = set(yes_ids + no_ids)
+    best_yes_no_mass = -1.0
 
     for step in scores:
         # step shape: (batch, vocab) — but we call this per-sample so batch=1
         top_id = step.argmax(dim=-1).item()
-        if top_id in set(yes_ids + no_ids):
+        if top_id in all_ids:
             chosen = step
             break
+        probs = F.softmax(step.squeeze(0).float(), dim=-1)
+        yes_no_mass = sum(probs[i].item() for i in yes_ids) + sum(probs[i].item() for i in no_ids)
+        if yes_no_mass > best_yes_no_mass:
+            best_yes_no_mass = yes_no_mass
+            chosen = step
 
     # chosen: (batch, vocab) — squeeze to (vocab,)
     logits = chosen.squeeze(0).float()
@@ -238,12 +252,19 @@ def run_batch(
         # Per-sample scores: list of (vocab,) tensors, one per generated step
         per_sample_scores = [step[i] for step in generation.scores]
 
-        # Find first step where Yes/No token is most likely
+        # Prefer the first explicit Yes/No step; otherwise fall back to the
+        # step with the strongest combined Yes/No probability mass.
         chosen = per_sample_scores[0]
+        best_yes_no_mass = -1.0
         for step in per_sample_scores:
             if step.argmax().item() in all_ids:
                 chosen = step
                 break
+            probs = F.softmax(step.float(), dim=-1)
+            yes_no_mass = sum(probs[j].item() for j in yes_ids) + sum(probs[j].item() for j in no_ids)
+            if yes_no_mass > best_yes_no_mass:
+                best_yes_no_mass = yes_no_mass
+                chosen = step
 
         vocab_probs  = F.softmax(chosen.float(), dim=-1)
         logit_yes    = max(chosen[j].item() for j in yes_ids) if yes_ids else float("nan")

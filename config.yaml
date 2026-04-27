@@ -17,15 +17,15 @@ datasets:
   # - dataset/small/asiam.json
   # - dataset/small/river_status.json
 
-  # # Medium (2 datasets)
+  # # # Medium (2 datasets)
   # - dataset/medium/covid.json
   # - dataset/medium/coal_gasifier_risk.json
 
-  # # Large (2 datasets)
+  # # # Large (2 datasets)
   # - dataset/large/hepar2.json
   # - dataset/large/win95pts.json
 
-  # # Very large (2 datasets) — comment out if compute is limited
+  # # # Very large (2 datasets) — comment out if compute is limited
   # - dataset/very_large/munin1.json
   # - dataset/very_large/neuro.json
 
@@ -34,11 +34,11 @@ datasets:
 # Options: zero_shot, zero_shot_metadata, chain_of_thought, few_shot, few_shot_chain_of_thought
 # ---------------------------------------------------------------------------
 prompts:
-  - zero_shot
-  - zero_shot_metadata
-  - chain_of_thought
+  # - zero_shot
+  # - zero_shot_metadata
+  # - chain_of_thought
   - few_shot
-  - few_shot_chain_of_thought
+  # - few_shot_chain_of_thought
 
 # ---------------------------------------------------------------------------
 # Models
@@ -46,17 +46,20 @@ prompts:
 # ---------------------------------------------------------------------------
 models:
   # Small models (≤ 8B)
-  - Qwen3-4B-Instruct
-  - Qwen3-8B-Instruct
-  - Gemma-4-E4B-IT
-  - Llama-3.1-8B-Instruct
-  - Ministral-8B-Instruct-2410
-  - DeepSeek-R1-Distill-Qwen-7B
-  - DeepSeek-R1-Distill-Llama-8B
+  # - Qwen3-4B-Instruct
+  # - Qwen3-8B-Instruct
+  # - Gemma-4-E4B-IT
+  # - Llama-3.1-8B-Instruct
+  # - Ministral-8B-Instruct-2410
+  - Phi-4-Mini-Instruct
+  - Phi-4
+  # - DeepSeek-R1-Distill-Qwen-7B
+  # - DeepSeek-R1-Distill-Llama-8B
   # Large models (≥ 27B) — comment out if GPU memory is limited
   # - Qwen3-32B-Instruct
+  # - Qwen2.5-72B-Instruct
   # - Gemma-4-31B-IT
-  # - DeepSeek-R1-Distill-Qwen-32B
+  # - DeepSeek-R1-Distill-Qwen-32B     #Don't uncommnet it, the outparser is not working for it
   # - Mixtral-8x7B-Instruct
   # - Llama-3.3-70B-Instruct
 
@@ -70,32 +73,25 @@ inference:
   device: auto                # auto | cuda | cpu
   dtype: bfloat16             # bfloat16 | float16 | float32
 
-# Per-prompt max_new_tokens — tight for simple Yes/No, generous for CoT reasoning.
-# On OOM the batch size is halved automatically and retried (see inference.py).
+# Per-prompt max_new_tokens — larger defaults reduce truncation for models that
+# reason before producing the final structured answer. On OOM the batch size is
+# halved automatically and retried (see inference.py).
 prompt_max_tokens:
-  zero_shot: 32
-  zero_shot_metadata: 32
-  few_shot: 32
-  chain_of_thought: 256
-  few_shot_chain_of_thought: 256
+  zero_shot: 128
+  zero_shot_metadata: 128
+  few_shot: 128
+  chain_of_thought: 384
+  few_shot_chain_of_thought: 384
 
-# Optional per-model overrides. Useful for models that need more space to
-# reach the final answer line before truncation.
+# Optional per-model overrides. DeepSeek R1 distills often spend extra tokens
+# in hidden reasoning before the final structured answer.
 model_overrides:
   DeepSeek-R1-Distill-Qwen-7B:
     prompt_max_tokens:
-      zero_shot: 128
-      zero_shot_metadata: 128
-      few_shot: 128
-      chain_of_thought: 384
-      few_shot_chain_of_thought: 384
+      few_shot: 384
   DeepSeek-R1-Distill-Llama-8B:
     prompt_max_tokens:
-      zero_shot: 128
-      zero_shot_metadata: 128
-      few_shot: 128
-      chain_of_thought: 384
-      few_shot_chain_of_thought: 384
+      few_shot: 384
 
 # Optional parse retry. If a row comes back without a usable answer/confidence,
 # rerun that single prompt once with a larger token budget.
@@ -115,7 +111,7 @@ output_dir: results/
 # ---------------------------------------------------------------------------
 evaluation:
   run_ids:
-    - "20260424_205858"
+    - "20260426_062205"
   output_dir: results/evaluated_results/
 
 # ---------------------------------------------------------------------------
@@ -126,5 +122,5 @@ evaluation:
 # ---------------------------------------------------------------------------
 calibration:
   run_ids:
-    - "20260424_215316"
+    - "20260426_062205"
   output_dir: results/calibrated_results/

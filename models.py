@@ -1,11 +1,12 @@
 # models.py
 # Registry of all HuggingFace models used in the causal discovery experiment.
-# Models are grouped by size (small ≤ 8B, large ≥ 27B) and span 5 model families:
-# Google (Gemma), Meta (Llama), Alibaba (Qwen), Mistral (Mixtral/Ministral), DeepSeek (R1 Distill).
+# Models are grouped by size and span multiple model families:
+# Google (Gemma), Meta (Llama), Alibaba (Qwen), Mistral (Mixtral/Ministral),
+# Microsoft (Phi), and DeepSeek.
 # This diversity avoids single-company bias and covers dense, MoE, and reasoning-optimized architectures.
 
 # ---------------------------------------------------------------------------
-# Small Models (≤ 8B parameters) — 7 models
+# Small Models (≤ 8B parameters) — 8 models
 # ---------------------------------------------------------------------------
 
 SMALL_MODELS = [
@@ -22,22 +23,41 @@ SMALL_MODELS = [
     # --- Mistral family ---
     {"name": "Ministral-8B-Instruct-2410",     "hf_id": "mistralai/Ministral-8B-Instruct-2410",        "family": "Mistral",  "size_b": 8,  "architecture": "Dense"},           # Dense
 
+    # --- Microsoft / Phi family ---
+    {"name": "Phi-4-Mini-Instruct",            "hf_id": "microsoft/Phi-4-mini-instruct",              "family": "Phi",      "size_b": 3.8, "architecture": "Dense"},           # Dense
+
     # --- DeepSeek / R1 Distill family ---
-    {"name": "DeepSeek-R1-Distill-Qwen-7B",   "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",    "family": "DeepSeek", "size_b": 7,  "architecture": "Reasoning/Distill"}, # Reasoning/Distill
-    {"name": "DeepSeek-R1-Distill-Llama-8B",  "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",   "family": "DeepSeek", "size_b": 8,  "architecture": "Reasoning/Distill"}, # Reasoning/Distill
+    {"name": "DeepSeek-R1-Distill-Qwen-7B",    "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",    "family": "DeepSeek", "size_b": 7,   "architecture": "Reasoning/Distill"}, # Reasoning/Distill
+    {"name": "DeepSeek-R1-Distill-Llama-8B",   "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",   "family": "DeepSeek", "size_b": 8,   "architecture": "Reasoning/Distill"}, # Reasoning/Distill
 ]
 
 # ---------------------------------------------------------------------------
-# Large Models (≥ 27B parameters) — 5 models
+# Mid/Large Models (> 8B parameters) — 6 models
 # ---------------------------------------------------------------------------
 
 LARGE_MODELS = [
+    # --- Microsoft / Phi family ---
+    {
+        "name": "Phi-4",
+        "hf_id": "microsoft/phi-4",
+        "family": "Phi",
+        "size_b": 14,
+        "architecture": "dense",
+    },
+
     # --- Alibaba / Qwen family ---
     {
         "name": "Qwen3-32B-Instruct",
         "hf_id": "Qwen/Qwen3-32B",
         "family": "Qwen",
         "size_b": 32,
+        "architecture": "dense",
+    },
+    {
+        "name": "Qwen2.5-72B-Instruct",
+        "hf_id": "Qwen/Qwen2.5-72B-Instruct",
+        "family": "Qwen",
+        "size_b": 72,
         "architecture": "dense",
     },
 
