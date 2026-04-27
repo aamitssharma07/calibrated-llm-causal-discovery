@@ -12,33 +12,33 @@ datasets:
   - dataset/small/dummy_two_node.json
 
   # Small (4 datasets)
-  # - dataset/small/sachs.json
-  # - dataset/small/aircraft_vulnerability.json
-  # - dataset/small/asiam.json
-  # - dataset/small/river_status.json
+  - dataset/small/sachs.json
+  - dataset/small/aircraft_vulnerability.json
+  - dataset/small/asiam.json
+  - dataset/small/river_status.json
 
   # # # Medium (2 datasets)
-  # - dataset/medium/covid.json
-  # - dataset/medium/coal_gasifier_risk.json
+  - dataset/medium/covid.json
+  - dataset/medium/coal_gasifier_risk.json
 
   # # # Large (2 datasets)
-  # - dataset/large/hepar2.json
-  # - dataset/large/win95pts.json
+  - dataset/large/hepar2.json
+  - dataset/large/win95pts.json
 
   # # # Very large (2 datasets) — comment out if compute is limited
-  # - dataset/very_large/munin1.json
-  # - dataset/very_large/neuro.json
+  - dataset/very_large/munin1.json
+  - dataset/very_large/neuro.json
 
 # ---------------------------------------------------------------------------
 # Prompts
 # Options: zero_shot, zero_shot_metadata, chain_of_thought, few_shot, few_shot_chain_of_thought
 # ---------------------------------------------------------------------------
 prompts:
-  # - zero_shot
-  # - zero_shot_metadata
-  # - chain_of_thought
+  - zero_shot
+  - zero_shot_metadata
+  - chain_of_thought
   - few_shot
-  # - few_shot_chain_of_thought
+  - few_shot_chain_of_thought
 
 # ---------------------------------------------------------------------------
 # Models
@@ -46,22 +46,21 @@ prompts:
 # ---------------------------------------------------------------------------
 models:
   # Small models (≤ 8B)
-  # - Qwen3-4B-Instruct
-  # - Qwen3-8B-Instruct
-  # - Gemma-4-E4B-IT
-  # - Llama-3.1-8B-Instruct
-  # - Ministral-8B-Instruct-2410
+  - Qwen3-4B-Instruct
+  - Qwen3-8B-Instruct
+  - Gemma-4-E4B-IT
+  - Llama-3.1-8B-Instruct
+  - Ministral-8B-Instruct-2410
   - Phi-4-Mini-Instruct
   - Phi-4
-  # - DeepSeek-R1-Distill-Qwen-7B
-  # - DeepSeek-R1-Distill-Llama-8B
+  - DeepSeek-R1-Distill-Qwen-7B
+  - DeepSeek-R1-Distill-Llama-8B
   # Large models (≥ 27B) — comment out if GPU memory is limited
-  # - Qwen3-32B-Instruct
-  # - Qwen2.5-72B-Instruct
-  # - Gemma-4-31B-IT
-  # - DeepSeek-R1-Distill-Qwen-32B     #Don't uncommnet it, the outparser is not working for it
-  # - Mixtral-8x7B-Instruct
-  # - Llama-3.3-70B-Instruct
+  - Qwen3-32B-Instruct
+  - Qwen2.5-72B-Instruct
+  - Gemma-4-31B-IT
+  - Mixtral-8x7B-Instruct
+  - Llama-3.3-70B-Instruct
 
 # ---------------------------------------------------------------------------
 # Inference settings
