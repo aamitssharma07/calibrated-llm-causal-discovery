@@ -32,7 +32,7 @@ results/          # generated outputs
 Download or clone the repository from GitHub:
 
 ```bash
-git clone https://github.com/aamitssharma07/calibrated-llm-causal-discovery.git
+git clone https://github.com/aamitssharma/calibrated-llm-causal-discovery.git
 cd calibrated-llm-causal-discovery
 ```
 
