@@ -3,7 +3,7 @@
 venv/
 env/
 ENV/
-.env
+# .env
 results/
 
 # Byte-compiled / optimized / DLL files
