@@ -4,6 +4,7 @@ venv/
 env/
 ENV/
 .env
+results/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

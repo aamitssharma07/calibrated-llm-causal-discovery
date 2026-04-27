@@ -29,17 +29,20 @@ results/          # generated outputs
 
 ## Setup
 
+Download or clone the repository from GitHub:
+
+```bash
+git clone https://github.com/aamitssharma07/calibrated-llm-causal-discovery.git
+cd calibrated-llm-causal-discovery
+```
+
+Create the environment and install dependencies:
+
 ```bash
 python3 -m venv venv
 source venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
-```
-
-If using gated Hugging Face models, create `.env`:
-
-```bash
-HF_TOKEN=your_huggingface_token_here
 ```
 
 GPU access is strongly recommended.
@@ -228,12 +231,10 @@ Missing packages:
 pip install -r requirements.txt
 ```
 
-Hugging Face download failures:
+Model download failures:
 
-- check `HF_TOKEN`
 - check network access
-- confirm gated-model access was approved
-- confirm the token has permission to download the model
+- confirm you can access the selected model files on the machine running the experiment
 
 ## Citation / Framing
 

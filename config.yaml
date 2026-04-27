@@ -9,7 +9,7 @@
 datasets:
 
   # Dummy smoke-test dataset (2 ordered pairs)
-  - dataset/small/dummy_two_node.json
+  # - dataset/small/dummy_two_node.json
 
   # Small (4 datasets)
   - dataset/small/sachs.json
@@ -53,14 +53,12 @@ models:
   - Ministral-8B-Instruct-2410
   - Phi-4-Mini-Instruct
   - Phi-4
-  - DeepSeek-R1-Distill-Qwen-7B
-  - DeepSeek-R1-Distill-Llama-8B
   # Large models (≥ 27B) — comment out if GPU memory is limited
-  - Qwen3-32B-Instruct
-  - Qwen2.5-72B-Instruct
-  - Gemma-4-31B-IT
-  - Mixtral-8x7B-Instruct
-  - Llama-3.3-70B-Instruct
+  # - Qwen3-32B-Instruct
+  # - Qwen2.5-72B-Instruct
+  # - Gemma-4-31B-IT
+  # - Mixtral-8x7B-Instruct
+  # - Llama-3.3-70B-Instruct
 
 # ---------------------------------------------------------------------------
 # Inference settings

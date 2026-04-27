@@ -52,12 +52,30 @@ DEEPSEEK_USER_PREFIX = (
 # DeepSeek R1 can wrap thinking in <think>...</think>, and decoded text may
 # retain only the closing tag. Strip hidden thinking before saving raw output.
 import re as _re
+THINK_CLOSE_RE = _re.compile(r"</think\s*>", flags=_re.IGNORECASE)
+
+
 def _strip_thinking(text: str) -> str:
     text = _re.sub(r"<think>.*?</think\s*>", "", text, flags=_re.DOTALL | _re.IGNORECASE)
-    matches = list(_re.finditer(r"</think\s*>", text, flags=_re.IGNORECASE))
+    matches = list(THINK_CLOSE_RE.finditer(text))
     if matches:
         text = text[matches[-1].end():]
     return text.strip()
+
+
+def _post_thinking_step(tokenizer, generated_ids) -> int:
+    """
+    Return the first generated-token index after the last </think> marker.
+    This keeps logit confidence aligned with the final answer section that is
+    saved in raw_output after hidden reasoning is stripped.
+    """
+    text = ""
+    start = 0
+    for idx, token_id in enumerate(generated_ids):
+        text += tokenizer.decode([int(token_id)], skip_special_tokens=True)
+        if THINK_CLOSE_RE.search(text):
+            start = idx + 1
+    return start
 
 
 def get_device_map(device_cfg: str) -> str:
@@ -116,11 +134,18 @@ def apply_chat_template(tokenizer, model_info: dict, prompt_text: str) -> str:
         {"role": "system",    "content": build_system_prompt(model_info)},
         {"role": "user",      "content": user_prompt},
     ]
-    return tokenizer.apply_chat_template(
-        messages,
-        tokenize=False,
-        add_generation_prompt=True,
-    )
+    template_kwargs = {
+        "tokenize": False,
+        "add_generation_prompt": True,
+    }
+    if model_info.get("family") in {"Qwen", "Gemma"}:
+        template_kwargs["enable_thinking"] = False
+
+    try:
+        return tokenizer.apply_chat_template(messages, **template_kwargs)
+    except TypeError:
+        template_kwargs.pop("enable_thinking", None)
+        return tokenizer.apply_chat_template(messages, **template_kwargs)
 
 
 def get_yes_no_token_ids(tokenizer) -> tuple[list[int], list[int]]:
@@ -246,17 +271,20 @@ def run_batch(
 
     results = []
     for i, out_ids in enumerate(generation.sequences):
-        raw = tokenizer.decode(out_ids[input_len:], skip_special_tokens=True)
+        generated_ids = out_ids[input_len:]
+        raw = tokenizer.decode(generated_ids, skip_special_tokens=True)
         raw = _strip_thinking(raw)
 
         # Per-sample scores: list of (vocab,) tensors, one per generated step
         per_sample_scores = [step[i] for step in generation.scores]
+        score_start = _post_thinking_step(tokenizer, generated_ids)
+        score_steps = per_sample_scores[score_start:]
 
         # Prefer the first explicit Yes/No step; otherwise fall back to the
         # step with the strongest combined Yes/No probability mass.
-        chosen = per_sample_scores[0]
+        chosen = score_steps[0] if score_steps else None
         best_yes_no_mass = -1.0
-        for step in per_sample_scores:
+        for step in score_steps:
             if step.argmax().item() in all_ids:
                 chosen = step
                 break
@@ -266,14 +294,19 @@ def run_batch(
                 best_yes_no_mass = yes_no_mass
                 chosen = step
 
-        vocab_probs  = F.softmax(chosen.float(), dim=-1)
-        logit_yes    = max(chosen[j].item() for j in yes_ids) if yes_ids else float("nan")
-        logit_no     = max(chosen[j].item() for j in no_ids)  if no_ids  else float("nan")
-        prob_yes_raw = sum(vocab_probs[j].item() for j in yes_ids) if yes_ids else float("nan")
-        prob_no_raw  = sum(vocab_probs[j].item() for j in no_ids)  if no_ids  else float("nan")
-        total        = prob_yes_raw + prob_no_raw
-        prob_yes_norm = prob_yes_raw / total if total > 0 else float("nan")
-        prob_no_norm  = prob_no_raw  / total if total > 0 else float("nan")
+        if chosen is None:
+            logit_yes = logit_no = float("nan")
+            prob_yes_raw = prob_no_raw = float("nan")
+            prob_yes_norm = prob_no_norm = float("nan")
+        else:
+            vocab_probs  = F.softmax(chosen.float(), dim=-1)
+            logit_yes    = max(chosen[j].item() for j in yes_ids) if yes_ids else float("nan")
+            logit_no     = max(chosen[j].item() for j in no_ids)  if no_ids  else float("nan")
+            prob_yes_raw = sum(vocab_probs[j].item() for j in yes_ids) if yes_ids else float("nan")
+            prob_no_raw  = sum(vocab_probs[j].item() for j in no_ids)  if no_ids  else float("nan")
+            total        = prob_yes_raw + prob_no_raw
+            prob_yes_norm = prob_yes_raw / total if total > 0 else float("nan")
+            prob_no_norm  = prob_no_raw  / total if total > 0 else float("nan")
 
         results.append({
             "raw_output":    raw,
