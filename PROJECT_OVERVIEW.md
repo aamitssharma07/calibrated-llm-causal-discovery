@@ -258,8 +258,8 @@ Confidence: 80%
 Answer (Yes/No, Confidence%): Yes, 90%
 ```
 
-It also normalizes visible token artifacts and strips DeepSeek-style hidden
-thinking when a closing `</think>` tag appears before the final answer.
+It also normalizes visible token artifacts and strips hidden thinking when a
+closing `</think>` tag appears before the final answer.
 
 Common parse statuses:
 

@@ -56,6 +56,7 @@ The main sections are:
 - `prompts`: prompt styles
 - `models`: model names from [models.py](/home/akumar3/ResearchProjects/CausalDiscovery/models.py)
 - `inference`: batch size, temperature, device, dtype
+- `parallel_models`: optional multi-GPU model scheduling
 - `prompt_max_tokens`: generation budget per prompt type
 - `model_overrides`: optional per-model token budgets
 - `evaluation.run_ids` and `calibration.run_ids`: saved runs to process
@@ -75,6 +76,22 @@ models:
 
 The dummy dataset has two ordered pairs, so each model/prompt combination writes
 two rows.
+
+### Two-GPU Model Parallelism
+
+If you have two GPUs and want to run two models at the same time, enable this in
+`config.yaml`:
+
+```yaml
+parallel_models:
+  enabled: true
+  devices:
+    - cuda:0
+    - cuda:1
+```
+
+When enabled, the experiment scheduler assigns one model per listed GPU and
+starts the next waiting model as soon as either GPU becomes free.
 
 ## Run
 
@@ -163,14 +180,11 @@ models:
   # - Llama-3.1-8B-Instruct
   # - Ministral-8B-Instruct-2410
   # - Phi-4-Mini-Instruct
-  # - DeepSeek-R1-Distill-Qwen-7B
-  # - DeepSeek-R1-Distill-Llama-8B
 
   # Large models
   - Qwen2.5-72B-Instruct
   # - Qwen3-32B-Instruct
   # - Gemma-4-31B-IT
-  # - DeepSeek-R1-Distill-Qwen-32B
   # - Mixtral-8x7B-Instruct
   # - Llama-3.3-70B-Instruct
 ```
@@ -213,7 +227,7 @@ Possible parse statuses include:
 
 Missing answer/confidence usually means the model did not follow the requested
 format or generation ended before the final answer. The pipeline includes parser
-normalization, DeepSeek hidden-thinking cleanup, and a one-time parse retry with
+normalization, hidden-thinking tag cleanup, and a one-time parse retry with
 a larger token budget.
 
 ## Tests

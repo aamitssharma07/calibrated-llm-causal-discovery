@@ -2,11 +2,11 @@
 # Registry of all HuggingFace models used in the causal discovery experiment.
 # Models are grouped by size and span multiple model families:
 # Google (Gemma), Meta (Llama), Alibaba (Qwen), Mistral (Mixtral/Ministral),
-# Microsoft (Phi), and DeepSeek.
-# This diversity avoids single-company bias and covers dense, MoE, and reasoning-optimized architectures.
+# and Microsoft (Phi).
+# This diversity avoids single-company bias and covers dense and MoE architectures.
 
 # ---------------------------------------------------------------------------
-# Small Models (≤ 8B parameters) — 8 models
+# Small Models (≤ 8B parameters) — 6 models
 # ---------------------------------------------------------------------------
 
 SMALL_MODELS = [
@@ -25,10 +25,6 @@ SMALL_MODELS = [
 
     # --- Microsoft / Phi family ---
     {"name": "Phi-4-Mini-Instruct",            "hf_id": "microsoft/Phi-4-mini-instruct",              "family": "Phi",      "size_b": 3.8, "architecture": "Dense"},           # Dense
-
-    # --- DeepSeek / R1 Distill family ---
-    {"name": "DeepSeek-R1-Distill-Qwen-7B",    "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",    "family": "DeepSeek", "size_b": 7,   "architecture": "Reasoning/Distill"}, # Reasoning/Distill
-    {"name": "DeepSeek-R1-Distill-Llama-8B",   "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",   "family": "DeepSeek", "size_b": 8,   "architecture": "Reasoning/Distill"}, # Reasoning/Distill
 ]
 
 # ---------------------------------------------------------------------------
@@ -67,15 +63,6 @@ LARGE_MODELS = [
         "hf_id": "google/gemma-4-31b-it",   # update if HF repo name differs
         "family": "Gemma",
         "size_b": 31,
-        "architecture": "dense",
-    },
-
-    # --- DeepSeek / R1 Distill family (reasoning-optimized) ---
-    {
-        "name": "DeepSeek-R1-Distill-Qwen-32B",
-        "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-        "family": "DeepSeek",
-        "size_b": 32,
         "architecture": "dense",
     },
 

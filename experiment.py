@@ -6,6 +6,9 @@
 import yaml
 import traceback
 from datetime import datetime
+from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
+import multiprocessing as mp
+import os
 
 from models   import MODEL_REGISTRY
 from prompts  import PROMPT_REGISTRY
@@ -44,6 +47,24 @@ def validate_config(config: dict):
         assert m in MODEL_REGISTRY, f"Unknown model '{m}' in config.yaml"
     for model_name in config.get("model_overrides", {}):
         assert model_name in MODEL_REGISTRY, f"Unknown model override '{model_name}' in config.yaml"
+    if parallel_models_enabled(config):
+        devices = get_parallel_devices(config)
+        assert devices, "parallel_models.enabled is true but parallel_models.devices is empty"
+
+
+def get_parallel_cfg(config: dict) -> dict:
+    return config.get("parallel_models", {})
+
+
+def parallel_models_enabled(config: dict) -> bool:
+    parallel_cfg = get_parallel_cfg(config)
+    return bool(parallel_cfg.get("enabled"))
+
+
+def get_parallel_devices(config: dict) -> list[str]:
+    parallel_cfg = get_parallel_cfg(config)
+    devices = parallel_cfg.get("devices", [])
+    return [str(device) for device in devices]
 
 
 def get_max_new_tokens(config: dict, model_name: str, prompt_name: str) -> int:
@@ -106,6 +127,236 @@ def empty_output(error_msg: str) -> dict:
     }
 
 
+def run_model_for_dataset(
+    dataset_path: str,
+    model_name: str,
+    prompt_names: list[str],
+    config: dict,
+    run_id: str,
+    output_dir: str,
+    device_override: str | None = None,
+) -> dict:
+    inference_cfg = dict(config.get("inference", {}))
+    if device_override is not None:
+        if device_override.startswith("cuda:"):
+            os.environ["CUDA_VISIBLE_DEVICES"] = device_override.split(":", 1)[1]
+            inference_cfg["device"] = "auto"
+        else:
+            inference_cfg["device"] = device_override
+
+    ds = load_dataset(dataset_path)
+    ds_name = dataset_name(dataset_path)
+    pairs = get_all_pairs(ds)
+    model_info = MODEL_REGISTRY[model_name]
+    tokenizer, model = load_model(model_info, inference_cfg)
+    run_dir = make_run_dir(output_dir, run_id)
+    all_result_rows = []
+    prompt_summaries = []
+
+    try:
+        for prompt_name in prompt_names:
+            template = PROMPT_REGISTRY[prompt_name]
+            run_csv = get_run_csv_path(run_dir, ds_name, model_name, prompt_name)
+            init_run_csv(run_csv)
+            max_new_tokens = get_max_new_tokens(config, model_name, prompt_name)
+            cfg_cols = build_cfg_columns(inference_cfg, max_new_tokens)
+
+            print(f"  {model_name} | {prompt_name} | device={inference_cfg.get('device', 'auto')}", flush=True)
+
+            all_prompts = [format_prompt(template, p) for p in pairs]
+            result_rows = []
+            pair_idx = 0
+
+            try:
+                for batch_outputs in batched_inference(all_prompts, tokenizer, model, model_info, inference_cfg, max_new_tokens):
+                    for output in batch_outputs:
+                        pair = pairs[pair_idx]
+                        try:
+                            parsed = parse_output(output["raw_output"])
+                            if should_retry_parse(parsed):
+                                retry_max_new_tokens = get_retry_max_new_tokens(config, max_new_tokens)
+                                if retry_max_new_tokens > max_new_tokens:
+                                    retry_output = infer_single_prompt(
+                                        all_prompts[pair_idx],
+                                        tokenizer,
+                                        model,
+                                        model_info,
+                                        inference_cfg,
+                                        retry_max_new_tokens,
+                                    )
+                                    retry_parsed = parse_output(retry_output["raw_output"])
+                                    if retry_parsed["parse_status"] == "ok" or (
+                                        retry_parsed["answer"] is not None and parsed["answer"] is None
+                                    ) or (
+                                        retry_parsed["confidence"] is not None and parsed["confidence"] is None
+                                    ):
+                                        output = retry_output
+                                        parsed = retry_parsed
+
+                            out_row = build_output_row(output, parsed)
+                        except Exception as e:
+                            print(f"    [ERROR] Parsing failed for pair ({pair['var_a']}, {pair['var_b']}): {e}", flush=True)
+                            out_row = empty_output(f"parse_error: {e}")
+
+                        result_rows.append({
+                            "run_id":       run_id,
+                            **cfg_cols,
+                            "dataset":      ds_name,
+                            "model":        model_name,
+                            "prompt":       prompt_name,
+                            "var_a":        pair["var_a"],
+                            "var_b":        pair["var_b"],
+                            "ground_truth": pair["ground_truth"],
+                            "cfg_max_new_tokens": cfg_cols["cfg_max_new_tokens"],
+                            **out_row,
+                        })
+                        pair_idx += 1
+
+            except Exception as e:
+                print(f"    [ERROR] Inference failed at pair {pair_idx}: {e}", flush=True)
+                print(traceback.format_exc(), flush=True)
+                for pair in pairs[pair_idx:]:
+                    result_rows.append({
+                        "run_id":       run_id,
+                        **cfg_cols,
+                        "dataset":      ds_name,
+                        "model":        model_name,
+                        "prompt":       prompt_name,
+                        "var_a":        pair["var_a"],
+                        "var_b":        pair["var_b"],
+                        "ground_truth": pair["ground_truth"],
+                        **empty_output(f"inference_error: {e}"),
+                    })
+
+            append_rows(run_csv, result_rows)
+            errors = sum(1 for row in result_rows if row["error"])
+            prompt_summaries.append({
+                "run_csv": str(run_csv),
+                "rows": len(result_rows),
+                "errors": errors,
+            })
+            all_result_rows.extend(result_rows)
+
+    finally:
+        free_model(model, tokenizer)
+
+    return {
+        "dataset": ds_name,
+        "model": model_name,
+        "result_rows": all_result_rows,
+        "prompt_summaries": prompt_summaries,
+    }
+
+
+def run_dataset_sequential(
+    dataset_path: str,
+    prompt_names: list[str],
+    model_names: list[str],
+    config: dict,
+    run_id: str,
+    run_dir,
+    output_dir: str,
+):
+    master_csv = None
+    ds_name = None
+    pairs = None
+
+    try:
+        ds = load_dataset(dataset_path)
+        ds_name = dataset_name(dataset_path)
+        pairs = get_all_pairs(ds)
+        print(f"\nDataset: {ds_name} | {len(pairs)} pairs")
+    except Exception as e:
+        print(f"[ERROR] Failed to load dataset {dataset_path}: {e}")
+        return master_csv
+
+    for model_name in model_names:
+        try:
+            result = run_model_for_dataset(dataset_path, model_name, prompt_names, config, run_id, output_dir)
+        except Exception as e:
+            print(f"[ERROR] Failed to load model {model_name}: {e}")
+            print(traceback.format_exc())
+            continue
+
+        for summary in result["prompt_summaries"]:
+            print(f"    Saved {summary['rows']} rows ({summary['errors']} errors) -> {summary['run_csv']}")
+        master_csv = append_to_master(output_dir, result["result_rows"])
+
+    return master_csv
+
+
+def run_dataset_parallel(
+    dataset_path: str,
+    prompt_names: list[str],
+    model_names: list[str],
+    config: dict,
+    run_id: str,
+    run_dir,
+    output_dir: str,
+):
+    try:
+        ds = load_dataset(dataset_path)
+        ds_name = dataset_name(dataset_path)
+        pairs = get_all_pairs(ds)
+        print(f"\nDataset: {ds_name} | {len(pairs)} pairs")
+    except Exception as e:
+        print(f"[ERROR] Failed to load dataset {dataset_path}: {e}")
+        return None
+
+    devices = get_parallel_devices(config)
+    if not devices:
+        raise ValueError("parallel_models.enabled is true but no devices were configured.")
+
+    master_csv = None
+    ctx = mp.get_context("spawn")
+
+    with ProcessPoolExecutor(max_workers=len(devices), mp_context=ctx) as executor:
+        pending: dict = {}
+        model_iter = iter(model_names)
+
+        def submit_next(device: str) -> bool:
+            try:
+                model_name = next(model_iter)
+            except StopIteration:
+                return False
+
+            future = executor.submit(
+                run_model_for_dataset,
+                dataset_path,
+                model_name,
+                prompt_names,
+                config,
+                run_id,
+                output_dir,
+                device,
+            )
+            pending[future] = (model_name, device)
+            print(f"  Scheduled {model_name} on {device}")
+            return True
+
+        for device in devices:
+            if not submit_next(device):
+                break
+
+        while pending:
+            done, _ = wait(set(pending.keys()), return_when=FIRST_COMPLETED)
+            for future in done:
+                model_name, device = pending.pop(future)
+                try:
+                    result = future.result()
+                except Exception as e:
+                    print(f"[ERROR] Parallel worker failed for {model_name} on {device}: {e}")
+                    print(traceback.format_exc())
+                else:
+                    for summary in result["prompt_summaries"]:
+                        print(f"    Saved {summary['rows']} rows ({summary['errors']} errors) -> {summary['run_csv']}")
+                    master_csv = append_to_master(output_dir, result["result_rows"])
+
+                submit_next(device)
+
+    return master_csv
+
+
 def run_experiment(config_path: str = "config.yaml"):
     config        = load_config(config_path)
     validate_config(config)
@@ -126,115 +377,31 @@ def run_experiment(config_path: str = "config.yaml"):
     print(f"Prompts  : {prompt_names}")
     print(f"Models   : {model_names}")
     print(f"Inference: {inference_cfg}")
+    if parallel_models_enabled(config):
+        print(f"Parallel : {get_parallel_devices(config)}")
     print("-" * 60)
 
     for dataset_path in dataset_paths:
-
-        # --- Dataset loading ---
-        try:
-            ds      = load_dataset(dataset_path)
-            ds_name = dataset_name(dataset_path)
-            pairs   = get_all_pairs(ds)
-            print(f"\nDataset: {ds_name} | {len(pairs)} pairs")
-        except Exception as e:
-            print(f"[ERROR] Failed to load dataset {dataset_path}: {e}")
-            continue
-
-        for model_name in model_names:
-
-            # --- Model loading ---
-            try:
-                model_info       = MODEL_REGISTRY[model_name]
-                tokenizer, model = load_model(model_info, inference_cfg)
-            except Exception as e:
-                print(f"[ERROR] Failed to load model {model_name}: {e}")
-                print(traceback.format_exc())
-                continue
-
-            for prompt_name in prompt_names:
-                template       = PROMPT_REGISTRY[prompt_name]
-                run_csv        = get_run_csv_path(run_dir, ds_name, model_name, prompt_name)
-                init_run_csv(run_csv)
-                max_new_tokens = get_max_new_tokens(config, model_name, prompt_name)
-                cfg_cols       = build_cfg_columns(inference_cfg, max_new_tokens)
-
-                print(f"  {model_name} | {prompt_name}")
-
-                all_prompts = [format_prompt(template, p) for p in pairs]
-                result_rows = []
-                pair_idx    = 0
-
-                try:
-                    for batch_outputs in batched_inference(all_prompts, tokenizer, model, model_info, inference_cfg, max_new_tokens):
-
-                        for output in batch_outputs:
-                            pair = pairs[pair_idx]
-
-                            # --- Output parsing ---
-                            try:
-                                parsed  = parse_output(output["raw_output"])
-                                if should_retry_parse(parsed):
-                                    retry_max_new_tokens = get_retry_max_new_tokens(config, max_new_tokens)
-                                    if retry_max_new_tokens > max_new_tokens:
-                                        retry_output = infer_single_prompt(
-                                            all_prompts[pair_idx],
-                                            tokenizer,
-                                            model,
-                                            model_info,
-                                            inference_cfg,
-                                            retry_max_new_tokens,
-                                        )
-                                        retry_parsed = parse_output(retry_output["raw_output"])
-                                        if retry_parsed["parse_status"] == "ok" or (
-                                            retry_parsed["answer"] is not None and parsed["answer"] is None
-                                        ) or (
-                                            retry_parsed["confidence"] is not None and parsed["confidence"] is None
-                                        ):
-                                            output = retry_output
-                                            parsed = retry_parsed
-
-                                out_row = build_output_row(output, parsed)
-                            except Exception as e:
-                                print(f"    [ERROR] Parsing failed for pair ({pair['var_a']}, {pair['var_b']}): {e}")
-                                out_row = empty_output(f"parse_error: {e}")
-
-                            result_rows.append({
-                                "run_id":       run_id,
-                                **cfg_cols,
-                                "dataset":      ds_name,
-                                "model":        model_name,
-                                "prompt":       prompt_name,
-                                "var_a":        pair["var_a"],
-                                "var_b":        pair["var_b"],
-                                "ground_truth": pair["ground_truth"],
-                                "cfg_max_new_tokens": cfg_cols["cfg_max_new_tokens"],
-                                **out_row,
-                            })
-                            pair_idx += 1
-
-                except Exception as e:
-                    # Batch-level failure — fill remaining pairs with error rows
-                    print(f"    [ERROR] Inference failed at pair {pair_idx}: {e}")
-                    print(traceback.format_exc())
-                    for pair in pairs[pair_idx:]:
-                        result_rows.append({
-                            "run_id":       run_id,
-                            **cfg_cols,
-                            "dataset":      ds_name,
-                            "model":        model_name,
-                            "prompt":       prompt_name,
-                            "var_a":        pair["var_a"],
-                            "var_b":        pair["var_b"],
-                            "ground_truth": pair["ground_truth"],
-                            **empty_output(f"inference_error: {e}"),
-                        })
-
-                append_rows(run_csv, result_rows)
-                master_csv = append_to_master(output_dir, result_rows)
-                errors = sum(1 for r in result_rows if r["error"])
-                print(f"    Saved {len(result_rows)} rows ({errors} errors) → {run_csv}")
-
-            free_model(model, tokenizer)
+        if parallel_models_enabled(config):
+            master_csv = run_dataset_parallel(
+                dataset_path,
+                prompt_names,
+                model_names,
+                config,
+                run_id,
+                run_dir,
+                output_dir,
+            )
+        else:
+            master_csv = run_dataset_sequential(
+                dataset_path,
+                prompt_names,
+                model_names,
+                config,
+                run_id,
+                run_dir,
+                output_dir,
+            )
 
     print(f"\nDone. Results in : {run_dir}")
     print(f"Master file      : {master_csv if 'master_csv' in locals() else output_dir + '/all_results.csv'}")

@@ -33,24 +33,8 @@ SYSTEM_PROMPT = (
     "Otherwise do not add extra text."
 )
 
-DEEPSEEK_SYSTEM_PROMPT = (
-    "You are a causal reasoning expert. "
-    "Answer immediately. "
-    "Your response must begin with the exact answer format requested in the question. "
-    "Do not think out loud. "
-    "Do not preface with analysis. "
-    "If reasoning is requested, give it only after the answer and confidence lines. "
-    "Follow the requested format exactly."
-)
-
-DEEPSEEK_USER_PREFIX = (
-    "Important: answer first. "
-    "The answer and confidence lines must come before any reasoning. "
-    "Do not add any preamble before the answer.\n\n"
-)
-
-# DeepSeek R1 can wrap thinking in <think>...</think>, and decoded text may
-# retain only the closing tag. Strip hidden thinking before saving raw output.
+# Some models can emit hidden-thinking tags; strip them before saving raw
+# output and before aligning token-probability extraction to the final answer.
 import re as _re
 THINK_CLOSE_RE = _re.compile(r"</think\s*>", flags=_re.IGNORECASE)
 
@@ -110,14 +94,10 @@ def load_model(model_info: dict, inference_cfg: dict) -> tuple:
 
 
 def build_system_prompt(model_info: dict) -> str:
-    if model_info.get("family") == "DeepSeek":
-        return DEEPSEEK_SYSTEM_PROMPT
     return SYSTEM_PROMPT
 
 
 def build_user_prompt(model_info: dict, prompt_text: str) -> str:
-    if model_info.get("family") == "DeepSeek":
-        return DEEPSEEK_USER_PREFIX + prompt_text
     return prompt_text
 
 

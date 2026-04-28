@@ -38,8 +38,8 @@ def _normalize_text(text: str) -> str:
 
 def _drop_hidden_thinking(text: str) -> str:
     """
-    DeepSeek R1-style outputs can decode without an opening <think> token but
-    still include a closing </think>. Keep only the final answer section.
+    Some model outputs can decode without an opening <think> token but still
+    include a closing </think>. Keep only the final answer section.
     """
     matches = list(THINK_CLOSE_RE.finditer(text))
     if not matches:

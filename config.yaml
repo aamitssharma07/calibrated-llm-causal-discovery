@@ -12,8 +12,8 @@ datasets:
   # - dataset/small/dummy_two_node.json
 
   # Small (4 datasets)
-  - dataset/small/sachs.json
-  - dataset/small/aircraft_vulnerability.json
+  # - dataset/small/sachs.json
+  # - dataset/small/aircraft_vulnerability.json
   - dataset/small/asiam.json
   - dataset/small/river_status.json
 
@@ -45,7 +45,7 @@ prompts:
 # Options match the "name" field in models.py
 # ---------------------------------------------------------------------------
 models:
-  # Small models (≤ 8B)
+  # Small models (≤ 14B)
   - Qwen3-4B-Instruct
   - Qwen3-8B-Instruct
   - Gemma-4-E4B-IT
@@ -70,6 +70,15 @@ inference:
   device: auto                # auto | cuda | cpu
   dtype: bfloat16             # bfloat16 | float16 | float32
 
+# Optional parallel model execution. Enable this when you want to run multiple
+# models at the same time on different GPUs. Keep the number of devices small
+# enough that each model fits on its assigned GPU.
+parallel_models:
+  enabled: true
+  devices:
+    - cuda:0
+    - cuda:1
+
 # Per-prompt max_new_tokens — larger defaults reduce truncation for models that
 # reason before producing the final structured answer. On OOM the batch size is
 # halved automatically and retried (see inference.py).
@@ -80,15 +89,9 @@ prompt_max_tokens:
   chain_of_thought: 384
   few_shot_chain_of_thought: 384
 
-# Optional per-model overrides. DeepSeek R1 distills often spend extra tokens
-# in hidden reasoning before the final structured answer.
-model_overrides:
-  DeepSeek-R1-Distill-Qwen-7B:
-    prompt_max_tokens:
-      few_shot: 384
-  DeepSeek-R1-Distill-Llama-8B:
-    prompt_max_tokens:
-      few_shot: 384
+# Optional per-model overrides. Leave empty unless a specific model needs a
+# custom token budget later.
+model_overrides: {}
 
 # Optional parse retry. If a row comes back without a usable answer/confidence,
 # rerun that single prompt once with a larger token budget.
