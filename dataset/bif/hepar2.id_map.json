@@ -1,0 +1,386 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/large/hepar2.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/hepar2.bif",
+  "node_ids": {
+    "transfusion": "transfusion",
+    "vh_amn": "vh_amn",
+    "injections": "injections",
+    "ChHepatitis": "ChHepatitis",
+    "fibrosis": "fibrosis",
+    "Steatosis": "Steatosis",
+    "Cirrhosis": "Cirrhosis",
+    "PBC": "PBC",
+    "Hyperbilirubinemia": "Hyperbilirubinemia",
+    "ESR": "ESR",
+    "age": "age",
+    "sex": "sex",
+    "hepatotoxic": "hepatotoxic",
+    "RHepatitis": "RHepatitis",
+    "obesity": "obesity",
+    "alcoholism": "alcoholism",
+    "THepatitis": "THepatitis",
+    "albumin": "albumin",
+    "alcohol": "alcohol",
+    "alt": "alt",
+    "ama": "ama",
+    "gallstones": "gallstones",
+    "amylase": "amylase",
+    "anorexia": "anorexia",
+    "proteins": "proteins",
+    "ascites": "ascites",
+    "ast": "ast",
+    "bilirubin": "bilirubin",
+    "platelet": "platelet",
+    "inr": "inr",
+    "bleeding": "bleeding",
+    "carcinoma": "carcinoma",
+    "choledocholithotomy": "choledocholithotomy",
+    "cholesterol": "cholesterol",
+    "encephalopathy": "encephalopathy",
+    "consciousness": "consciousness",
+    "density": "density",
+    "diabetes": "diabetes",
+    "edema": "edema",
+    "edge": "edge",
+    "fat": "fat",
+    "fatigue": "fatigue",
+    "flatulence": "flatulence",
+    "ggtp": "ggtp",
+    "hbc_anti": "hbc_anti",
+    "hbeag": "hbeag",
+    "hbsag": "hbsag",
+    "hbsag_anti": "hbsag_anti",
+    "hcv_anti": "hcv_anti",
+    "hepatomegaly": "hepatomegaly",
+    "hepatalgia": "hepatalgia",
+    "hospital": "hospital",
+    "surgery": "surgery",
+    "irregular_liver": "irregular_liver",
+    "itching": "itching",
+    "jaundice": "jaundice",
+    "joints": "joints",
+    "le_cells": "le_cells",
+    "nausea": "nausea",
+    "pain": "pain",
+    "pain_ruq": "pain_ruq",
+    "palms": "palms",
+    "phosphatase": "phosphatase",
+    "pressure_ruq": "pressure_ruq",
+    "skin": "skin",
+    "spiders": "spiders",
+    "spleen": "spleen",
+    "triglycerides": "triglycerides",
+    "upper_pain": "upper_pain",
+    "urea": "urea"
+  },
+  "state_ids": {
+    "transfusion": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "vh_amn": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "injections": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "ChHepatitis": {
+      "active": "active",
+      "persistent": "persistent",
+      "absent": "absent"
+    },
+    "fibrosis": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "Steatosis": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "Cirrhosis": {
+      "decompensate": "decompensate",
+      "compensate": "compensate",
+      "absent": "absent"
+    },
+    "PBC": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "Hyperbilirubinemia": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "ESR": {
+      "a200_50": "a200_50",
+      "a49_15": "a49_15",
+      "a14_0": "a14_0"
+    },
+    "age": {
+      "age65_100": "age65_100",
+      "age51_65": "age51_65",
+      "age31_50": "age31_50",
+      "age0_30": "age0_30"
+    },
+    "sex": {
+      "female": "female",
+      "male": "male"
+    },
+    "hepatotoxic": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "RHepatitis": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "obesity": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "alcoholism": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "THepatitis": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "albumin": {
+      "a70_50": "a70_50",
+      "a49_30": "a49_30",
+      "a29_0": "a29_0"
+    },
+    "alcohol": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "alt": {
+      "a850_200": "a850_200",
+      "a199_100": "a199_100",
+      "a99_35": "a99_35",
+      "a34_0": "a34_0"
+    },
+    "ama": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "gallstones": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "amylase": {
+      "a1400_500": "a1400_500",
+      "a499_300": "a499_300",
+      "a299_0": "a299_0"
+    },
+    "anorexia": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "proteins": {
+      "a10_6": "a10_6",
+      "a5_2": "a5_2"
+    },
+    "ascites": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "ast": {
+      "a700_400": "a700_400",
+      "a399_150": "a399_150",
+      "a149_40": "a149_40",
+      "a39_0": "a39_0"
+    },
+    "bilirubin": {
+      "a88_20": "a88_20",
+      "a19_7": "a19_7",
+      "a6_2": "a6_2",
+      "a1_0": "a1_0"
+    },
+    "platelet": {
+      "a597_300": "a597_300",
+      "a299_150": "a299_150",
+      "a149_100": "a149_100",
+      "a99_0": "a99_0"
+    },
+    "inr": {
+      "a200_110": "a200_110",
+      "a109_70": "a109_70",
+      "a69_0": "a69_0"
+    },
+    "bleeding": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "carcinoma": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "choledocholithotomy": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "cholesterol": {
+      "a999_350": "a999_350",
+      "a349_240": "a349_240",
+      "a239_0": "a239_0"
+    },
+    "encephalopathy": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "consciousness": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "density": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "diabetes": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "edema": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "edge": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "fat": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "fatigue": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "flatulence": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "ggtp": {
+      "a640_70": "a640_70",
+      "a69_30": "a69_30",
+      "a29_10": "a29_10",
+      "a9_0": "a9_0"
+    },
+    "hbc_anti": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "hbeag": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "hbsag": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "hbsag_anti": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "hcv_anti": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "hepatomegaly": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "hepatalgia": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "hospital": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "surgery": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "irregular_liver": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "itching": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "jaundice": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "joints": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "le_cells": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "nausea": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "pain": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "pain_ruq": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "palms": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "phosphatase": {
+      "a4000_700": "a4000_700",
+      "a699_240": "a699_240",
+      "a239_0": "a239_0"
+    },
+    "pressure_ruq": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "skin": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "spiders": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "spleen": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "triglycerides": {
+      "a17_4": "a17_4",
+      "a3_2": "a3_2",
+      "a1_0": "a1_0"
+    },
+    "upper_pain": {
+      "present": "present",
+      "absent": "absent"
+    },
+    "urea": {
+      "a165_50": "a165_50",
+      "a49_40": "a49_40",
+      "a39_0": "a39_0"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

@@ -1,0 +1,129 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/medium/covid.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/covid.bif",
+  "node_ids": {
+    "AZ vaccine doses (n1)": "AZ_vaccine_doses_n1",
+    "Age distribution of population (n2)": "Age_distribution_of_population_n2",
+    "Background CSVT over 6 weeks (n7)": "Background_CSVT_over_6_weeks_n7",
+    "Background PVT over 6 weeks (n8)": "Background_PVT_over_6_weeks_n8",
+    "COVID-19 associated CSVT (n13)": "COVID_19_associated_CSVT_n13",
+    "COVID-19 associated PVT (n14)": "COVID_19_associated_PVT_n14",
+    "Die from COVID-19 (n18)": "Die_from_COVID_19_n18",
+    "Die from COVID-19 associated CSVT (n19)": "Die_from_COVID_19_associated_CSVT_n19",
+    "Die from COVID-19 associated PVT (n20)": "Die_from_COVID_19_associated_PVT_n20",
+    "Die from background CSVT (n16)": "Die_from_background_CSVT_n16",
+    "Die from background PVT (n17)": "Die_from_background_PVT_n17",
+    "Die from vaccine-associated TTS (n15)": "Die_from_vaccine_associated_TTS_n15",
+    "Intensity of community transmission - x% over 6 months (n4)": "Intensity_of_community_transmission_x_over_6_months_n4",
+    "Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)": "Risk_of_symptomatic_infection_by_age_and_variant_if_overall_risk_10_n11",
+    "Risk of symptomatic infection under current transmission and vaccination status (n12)": "Risk_of_symptomatic_infection_under_current_transmission_and_vaccination_status_n12",
+    "SARS CoV-2 variant (n3)": "SARS_CoV_2_variant_n3",
+    "Sex (n5)": "Sex_n5",
+    "Vaccine effectiveness against death if infected (n10)": "Vaccine_effectiveness_against_death_if_infected_n10",
+    "Vaccine effectiveness against symptomatic infection (n9)": "Vaccine_effectiveness_against_symptomatic_infection_n9",
+    "Vaccine-associated TTS (n6)": "Vaccine_associated_TTS_n6"
+  },
+  "state_ids": {
+    "AZ vaccine doses (n1)": {
+      "None": "None",
+      "One": "One",
+      "Two": "Two"
+    },
+    "Age distribution of population (n2)": {
+      "age_0_9": "age_0_9",
+      "age_10_19": "age_10_19",
+      "age_20_29": "age_20_29",
+      "Age_30_39": "Age_30_39",
+      "age_40_49": "age_40_49",
+      "age_50_59": "age_50_59",
+      "age_60_69": "age_60_69",
+      "age_70plus": "age_70plus"
+    },
+    "Background CSVT over 6 weeks (n7)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Background PVT over 6 weeks (n8)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "COVID-19 associated CSVT (n13)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "COVID-19 associated PVT (n14)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Die from COVID-19 (n18)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Die from COVID-19 associated CSVT (n19)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Die from COVID-19 associated PVT (n20)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Die from background CSVT (n16)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Die from background PVT (n17)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Die from vaccine-associated TTS (n15)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Intensity of community transmission - x% over 6 months (n4)": {
+      "None": "None",
+      "ATAGI_Low": "ATAGI_Low",
+      "ATAGI_Med": "ATAGI_Med",
+      "ATAGI_High": "ATAGI_High",
+      "One_percent": "One_percent",
+      "Two_percent": "Two_percent",
+      "NSW_200_daily": "NSW_200_daily",
+      "NSW_1000_daily": "NSW_1000_daily",
+      "VIC_1000_daily": "VIC_1000_daily",
+      "QLD_1000_daily": "QLD_1000_daily"
+    },
+    "Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Risk of symptomatic infection under current transmission and vaccination status (n12)": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "SARS CoV-2 variant (n3)": {
+      "Alpha_Wild": "Alpha_Wild",
+      "Delta": "Delta"
+    },
+    "Sex (n5)": {
+      "Male": "Male",
+      "Female": "Female"
+    },
+    "Vaccine effectiveness against death if infected (n10)": {
+      "Effective": "Effective",
+      "Not_effective": "Not_effective"
+    },
+    "Vaccine effectiveness against symptomatic infection (n9)": {
+      "Effective": "Effective",
+      "Not_effective": "Not_effective"
+    },
+    "Vaccine-associated TTS (n6)": {
+      "Yes": "Yes",
+      "No": "No"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

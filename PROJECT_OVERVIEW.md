@@ -127,15 +127,26 @@ pairs.
 Prompt templates are defined in
 [prompts.py](/home/akumar3/ResearchProjects/CausalDiscovery/prompts.py).
 
-The project supports:
-
-- `zero_shot`: variable names and context only
-- `zero_shot_metadata`: adds variable definitions
-- `chain_of_thought`: asks for reasoning
-- `few_shot`: includes labeled examples
-- `few_shot_chain_of_thought`: examples plus reasoning
-
-All prompts ask for a Yes/No answer and a confidence value from 0 to 100%.
+Prior work has shown that prompt design can substantially influence the
+performance of LLMs across tasks (White et al., 2023). Because causal discovery
+requires models to distinguish direct causal relations from non-causal or
+indirect associations, we examine whether LLMs make robust causal-edge
+judgments under different prompting patterns. Rather than varying only surface
+wording, we design five prompt styles that differ in the amount of task
+context, metadata, reasoning instruction, and in-context supervision provided
+to the model: (1) Zero-shot pairwise QA: the model is given the dataset
+context and two variable names, then asked whether variable A directly causes
+variable B. (2) Pairwise QA with metadata: the model receives the same
+pairwise causal question, supplemented with textual definitions for both
+variables. (3) Chain-of-thought (CoT) prompting (Wei et al., 2022): the model
+is instructed to reason step by step before producing the causal judgment.
+(4) Few-shot prompting: the model is shown five labeled causal and non-causal
+examples before answering the target pair. (5) Few-shot with chain-of-thought:
+the model receives the same five labeled examples together with short
+reasoning explanations, then provides its answer and reasoning for the target
+pair. Across all prompt styles, the final prediction is standardized as a
+binary Yes/No judgment indicating whether A directly causes B, accompanied by
+a confidence score from 0 to 100%.
 
 ## Model Registry
 

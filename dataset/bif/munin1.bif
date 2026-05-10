@@ -1,0 +1,1868 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/very_large/munin1.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network munin1 {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/very_large/munin1.json";
+  property "source_website=https://www.bnlearn.com/bnrepository/discrete-verylarge.html#munin4-1";
+  property "source_paper=MUNIN - an Expert EMG Assistant.";
+}
+
+variable DIFFN_DISTR {
+  type discrete [ 3 ] { DIST, PROX, RANDOM };
+  property "original_name=DIFFN_DISTR";
+  property "description=Differentiation Distribution";
+}
+
+variable DIFFN_SEV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=DIFFN_SEV";
+  property "description=Differentiation Severity";
+}
+
+variable DIFFN_TYPE {
+  type discrete [ 3 ] { MOTOR, MIXED, SENS };
+  property "original_name=DIFFN_TYPE";
+  property "description=Differentiation Type";
+}
+
+variable DIFFN_MOT_SEV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=DIFFN_MOT_SEV";
+  property "description=Differentiation Motor Severity";
+}
+
+variable DIFFN_M_SEV_DIST {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=DIFFN_M_SEV_DIST";
+  property "description=Differentiation Motor Severity at Distal";
+}
+
+variable DIFFN_M_SEV_PROX {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=DIFFN_M_SEV_PROX";
+  property "description=Differentiation Motor Severity at Proximal";
+}
+
+variable DIFFN_PATHO {
+  type discrete [ 5 ] { DEMY, BLOCK, AXONAL, V_E_REIN, E_REIN };
+  property "original_name=DIFFN_PATHO";
+  property "description=Differentiation Pathology";
+}
+
+variable DIFFN_SENS_SEV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=DIFFN_SENS_SEV";
+  property "description=Differentiation Sensory Severity";
+}
+
+variable DIFFN_S_SEV_DIST {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=DIFFN_S_SEV_DIST";
+  property "description=Differentiation Sensory Severity at Distal";
+}
+
+variable DIFFN_TIME {
+  type discrete [ 4 ] { ACUTE, SUBACUTE, CHRONIC, OLD };
+  property "original_name=DIFFN_TIME";
+  property "description=Differentiation Timeframe";
+}
+
+variable R_APB_EFFMUS {
+  type discrete [ 7 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE, OTHER };
+  property "original_name=R_APB_EFFMUS";
+  property "description=APB Affected Muscle Efficiency";
+}
+
+variable R_APB_MULOSS {
+  type discrete [ 6 ] { NO, MILD, MOD, SEV, TOTAL, OTHER };
+  property "original_name=R_APB_MULOSS";
+  property "description=APB Muscle Loss";
+}
+
+variable R_APB_ALLAMP_WA {
+  type discrete [ 9 ] { ZERO, A0_01, A0_10, A0_30, A0_70, A1_00, A2_00, A4_00, A8_00 };
+  property "original_name=R_APB_ALLAMP_WA";
+  property "description=APB All Amplitude, Weakness Assessment";
+}
+
+variable R_MUSCLE_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MUSCLE_APB_DENERV";
+  property "description=Muscle APB Denervation";
+}
+
+variable R_LNL_DIFFN_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNL_DIFFN_APB_DENERV";
+  property "description=Linen Differential APB Denervation";
+}
+
+variable R_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_APB_DENERV";
+  property "description=APB Denervation";
+}
+
+variable R_LNL_DIFFN_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_LNL_DIFFN_APB_DE_REGEN";
+  property "description=Linen Differential APB De-Regeneration";
+}
+
+variable R_MYOP_MYDY_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_MYOP_MYDY_APB_DE_REGEN";
+  property "description=Myopathy and Myodystrophy in APB De-Regeneration";
+}
+
+variable R_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_APB_DE_REGEN";
+  property "description=APB De-Regeneration";
+}
+
+variable R_APB_NMT {
+  type discrete [ 7 ] { NO, MOD_PRE, SEV_PRE, MLD_POST, MOD_POST, SEV_POST, MIXED };
+  property "original_name=R_APB_NMT";
+  property "description=APB Neuromuscular Transmission";
+}
+
+variable R_APB_MUSIZE {
+  type discrete [ 7 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE, OTHER };
+  property "original_name=R_APB_MUSIZE";
+  property "description=Right Abductor Pollicis Brevis Muscle Size";
+}
+
+variable R_APB_VOL_ACT {
+  type discrete [ 4 ] { NORMAL, REDUCED, V_RED, ABSENT };
+  property "original_name=R_APB_VOL_ACT";
+  property "description=Right Abductor Pollicis Brevis Voluntary Activation";
+}
+
+variable R_APB_FORCE {
+  type discrete [ 6 ] { n_5, n_4, n_3, n_2, n_1, n_0 };
+  property "original_name=R_APB_FORCE";
+  property "description=Right Abductor Pollicis Brevis Force";
+}
+
+variable R_LNLT1_LP_BE_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLT1_LP_BE_APB_MALOSS";
+  property "description=Longitudinal Nerve Loss Test 1 Before Abductor Pollicis Brevis Muscle Atrophy Loss";
+}
+
+variable R_DIFFN_LNLW_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_DIFFN_LNLW_APB_MALOSS";
+  property "description=Difference in Long Nerve Latency Wave Abductor Pollicis Brevis Muscle Atrophy Loss";
+}
+
+variable R_APB_MALOSS {
+  type discrete [ 6 ] { NO, MILD, MOD, SEV, TOTAL, OTHER };
+  property "original_name=R_APB_MALOSS";
+  property "description=Right Abductor Pollicis Brevis Muscle Atrophy Loss";
+}
+
+variable R_LNL_DIFFN_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_LNL_DIFFN_APB_MUDENS";
+  property "description=Longitudinal Nerve Latency Difference Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_MUSCLE_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_MUSCLE_APB_MUDENS";
+  property "description=Right Muscle Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_APB_MUDENS";
+  property "description=Right Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_MED_BLOCK_WA {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_MED_BLOCK_WA";
+  property "description=Right Median Nerve Block With Anesthesia";
+}
+
+variable R_APB_MUPAMP {
+  type discrete [ 7 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE, OTHER };
+  property "original_name=R_APB_MUPAMP";
+  property "description=Right Abductor Pollicis Brevis Motor Unit Potential Amplitude";
+}
+
+variable R_APB_MUPDUR {
+  type discrete [ 7 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE, OTHER };
+  property "original_name=R_APB_MUPDUR";
+  property "description=Right Abductor Pollicis Brevis Motor Unit Potential Duration";
+}
+
+variable R_APB_MUPINSTAB {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_APB_MUPINSTAB";
+  property "description=Right Abductor Pollicis Brevis Motor Unit Potential Instability";
+}
+
+variable R_APB_MUPSATEL {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_APB_MUPSATEL";
+  property "description=Right Abductor Pollicis Brevis Motor Unit Potential Satellite Potentials";
+}
+
+variable R_APB_MUSCLE_VOL {
+  type discrete [ 2 ] { ATROPHIC, NORMAL };
+  property "original_name=R_APB_MUSCLE_VOL";
+  property "description=Right Abductor Pollicis Brevis Muscle Volume";
+}
+
+variable R_MYOP_MYDY_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_MYOP_MYDY_APB_MUSIZE";
+  property "description=Myopathy Muscular Dystrophy Right Abductor Pollicis Brevis Muscle Size";
+}
+
+variable R_LNL_DIFFN_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_LNL_DIFFN_APB_MUSIZE";
+  property "description=Longitudinal Nerve Latency Difference Abductor Pollicis Brevis Muscle Size";
+}
+
+variable R_APB_MVA_AMP {
+  type discrete [ 3 ] { INCR, NORMAL, REDUCED };
+  property "original_name=R_APB_MVA_AMP";
+  property "description=Right Abductor Pollicis Brevis Maximal Voluntary Activity Amplitude";
+}
+
+variable R_APB_MVA_RECRUIT {
+  type discrete [ 4 ] { FULL, REDUCED, DISCRETE, NO_UNITS };
+  property "original_name=R_APB_MVA_RECRUIT";
+  property "description=Right Abductor Pollicis Brevis Maximal Voluntary Activity Recruitment";
+}
+
+variable R_LNLT1_LP_BE_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_LNLT1_LP_BE_APB_NEUR_ACT";
+  property "description=Longitudinal Nerve Latency Test 1 Before Abductor Pollicis Brevis Neuronal Activity";
+}
+
+variable R_DIFFN_LNLW_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_DIFFN_LNLW_APB_NEUR_ACT";
+  property "description=Fibrillation or fasciculation activity in APB";
+}
+
+variable R_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_APB_NEUR_ACT";
+  property "description=Neural activity type in APB";
+}
+
+variable R_DE_REGEN_APB_NMT {
+  type discrete [ 7 ] { NO, MOD_PRE, SEV_PRE, MLD_POST, MOD_POST, SEV_POST, MIXED };
+  property "original_name=R_DE_REGEN_APB_NMT";
+  property "description=Degree of reinnervation or regeneration in APB neuromuscular transmission";
+}
+
+variable R_MYAS_APB_NMT {
+  type discrete [ 7 ] { NO, MOD_PRE, SEV_PRE, MLD_POST, MOD_POST, SEV_POST, MIXED };
+  property "original_name=R_MYAS_APB_NMT";
+  property "description=Myasthenic symptoms in APB neuromuscular transmission";
+}
+
+variable R_APB_QUAL_MUPAMP {
+  type discrete [ 5 ] { V_RED, REDUCED, NORMAL, INCR, V_INCR };
+  property "original_name=R_APB_QUAL_MUPAMP";
+  property "description=Quality of motor unit potential amplitude in APB";
+}
+
+variable R_APB_QUAL_MUPDUR {
+  type discrete [ 3 ] { SMALL, NORMAL, INCR };
+  property "original_name=R_APB_QUAL_MUPDUR";
+  property "description=Quality of motor unit potential duration in APB";
+}
+
+variable R_APB_QUAN_MUPPOLY {
+  type discrete [ 3 ] { n_12, n_12_24, n_24 };
+  property "original_name=R_APB_QUAN_MUPPOLY";
+  property "description=Quantitative polyphasic motor unit potentials in APB";
+}
+
+variable R_APB_QUAL_MUPPOLY {
+  type discrete [ 2 ] { NORMAL, INCR };
+  property "original_name=R_APB_QUAL_MUPPOLY";
+  property "description=Quality of polyphasic motor unit potentials in APB";
+}
+
+variable R_APB_QUAN_MUPAMP {
+  type discrete [ 20 ] { UV34, UV44, UV58, UV74, UV94, UV122, UV156, UV200, UV260, UV330, UV420, UV540, UV700, UV900, UV1150, UV1480, UV1900, UV2440, UV3130, UV4020 };
+  property "original_name=R_APB_QUAN_MUPAMP";
+  property "description=Quantitative motor unit potential amplitude in APB";
+}
+
+variable R_APB_QUAN_MUPDUR {
+  type discrete [ 19 ] { MS3, MS4, MS5, MS6, MS7, MS8, MS9, MS10, MS11, MS12, MS13, MS14, MS15, MS16, MS17, MS18, MS19, MS20, MS_20 };
+  property "original_name=R_APB_QUAN_MUPDUR";
+  property "description=Quantitative motor unit potential duration in APB";
+}
+
+variable R_APB_REPSTIM_CMAPAMP {
+  type discrete [ 21 ] { MV_000, MV_032, MV_044, MV_063, MV_088, MV_13, MV_18, MV_25, MV_35, MV_5, MV_71, MV1, MV1_4, MV2, MV2_8, MV4, MV5_6, MV8, MV11_3, MV16, MV22_6 };
+  property "original_name=R_APB_REPSTIM_CMAPAMP";
+  property "description=Compound muscle action potential amplitude with repetitive stimulation in APB";
+}
+
+variable R_APB_REPSTIM_DECR {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, INCON };
+  property "original_name=R_APB_REPSTIM_DECR";
+  property "description=Decrease in response to repetitive stimulation in APB";
+}
+
+variable R_APB_REPSTIM_FACILI {
+  type discrete [ 4 ] { NO, MOD, SEV, REDUCED };
+  property "original_name=R_APB_REPSTIM_FACILI";
+  property "description=Facilitation with repetitive stimulation in APB";
+}
+
+variable R_APB_REPSTIM_POST_DECR {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, INCON };
+  property "original_name=R_APB_REPSTIM_POST_DECR";
+  property "description=Post-exercise decrement in response to repetitive stimulation in APB";
+}
+
+variable R_APB_SF_DENSITY {
+  type discrete [ 3 ] { n_2SD, n_2_4SD, n_4SD };
+  property "original_name=R_APB_SF_DENSITY";
+  property "description=Single fiber density in APB";
+}
+
+variable R_APB_SF_JITTER {
+  type discrete [ 4 ] { NORMAL, n_2_5, n_5_10, n_10 };
+  property "original_name=R_APB_SF_JITTER";
+  property "description=Jitter in single fiber electromyography of APB";
+}
+
+variable R_APB_SPONT_DENERV_ACT {
+  type discrete [ 4 ] { NO, SOME, MOD, ABUNDANT };
+  property "original_name=R_APB_SPONT_DENERV_ACT";
+  property "description=Spontaneous denervation activity in APB";
+}
+
+variable R_APB_SPONT_HF_DISCH {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_APB_SPONT_HF_DISCH";
+  property "description=High-frequency discharges spontaneously in APB";
+}
+
+variable R_APB_SPONT_INS_ACT {
+  type discrete [ 2 ] { NORMAL, INCR };
+  property "original_name=R_APB_SPONT_INS_ACT";
+  property "description=Spontaneous insertional activity in APB";
+}
+
+variable R_APB_SPONT_NEUR_DISCH {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_APB_SPONT_NEUR_DISCH";
+  property "description=Spontaneous neural discharges in APB";
+}
+
+variable R_APB_TA_CONCL {
+  type discrete [ 6 ] { n_5ABOVE, n_2_5ABOVE, NORMAL, n_2_5BELOW, n_5BELOW, OTHER };
+  property "original_name=R_APB_TA_CONCL";
+  property "description=Right Abductor Pollicis Brevis Terminal Assessment Conclusion";
+}
+
+variable R_DIFFN_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_DIFFN_APB_DENERV";
+  property "description=Right Differential Abductor Pollicis Brevis Denervation";
+}
+
+variable R_DIFFN_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_DIFFN_APB_DE_REGEN";
+  property "description=Right Differential Abductor Pollicis Brevis Denervation Regeneration";
+}
+
+variable R_DIFFN_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_DIFFN_APB_MALOSS";
+  property "description=Right Differential Abductor Pollicis Brevis Motor Axonal Loss";
+}
+
+variable R_DIFFN_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_DIFFN_APB_MUDENS";
+  property "description=Right Differential Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_DIFFN_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_DIFFN_APB_MUSIZE";
+  property "description=Right Differential Abductor Pollicis Brevis Motor Unit Size";
+}
+
+variable R_DIFFN_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_DIFFN_APB_NEUR_ACT";
+  property "description=Right Differential Abductor Pollicis Brevis Neural Activity";
+}
+
+variable R_LNLW_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLW_APB_DENERV";
+  property "description=Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation";
+}
+
+variable R_DIFFN_LNLW_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_DIFFN_LNLW_APB_DENERV";
+  property "description=Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation";
+}
+
+variable R_LNLW_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_LNLW_APB_DE_REGEN";
+  property "description=Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation Regeneration";
+}
+
+variable R_DIFFN_LNLW_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_DIFFN_LNLW_APB_DE_REGEN";
+  property "description=Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Denervation Regeneration";
+}
+
+variable R_LNLW_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLW_APB_MALOSS";
+  property "description=Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Axonal Loss";
+}
+
+variable R_LNLW_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_LNLW_APB_MUDENS";
+  property "description=Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_DIFFN_LNLW_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_DIFFN_LNLW_APB_MUDENS";
+  property "description=Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_LNLW_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_LNLW_APB_MUSIZE";
+  property "description=Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Size";
+}
+
+variable R_DIFFN_LNLW_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_DIFFN_LNLW_APB_MUSIZE";
+  property "description=Right Differential Longitudinal Nerve Line Width Abductor Pollicis Brevis Motor Unit Size";
+}
+
+variable R_LNLW_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_LNLW_APB_NEUR_ACT";
+  property "description=Right Longitudinal Nerve Line Width Abductor Pollicis Brevis Neural Activity";
+}
+
+variable R_LNLW_MEDD2_DISP_WD {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLW_MEDD2_DISP_WD";
+  property "description=Right Longitudinal Nerve Line Width MEDD2 Displacement Width";
+}
+
+variable R_DIFFN_MEDD2_DISP {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_DIFFN_MEDD2_DISP";
+  property "description=Right Differential MEDD2 Displacement";
+}
+
+variable R_DIFFN_LNLW_MEDD2_DISP_WD {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_DIFFN_LNLW_MEDD2_DISP_WD";
+  property "description=Right Differential Longitudinal Nerve Line Width MEDD2 Displacement Width";
+}
+
+variable R_LNLW_MEDD2_SALOSS_WD {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLW_MEDD2_SALOSS_WD";
+  property "description=Lumbar Nerve Lower Showed Muscle Strength Loss Severity";
+}
+
+variable R_DIFFN_MEDD2_SALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_DIFFN_MEDD2_SALOSS";
+  property "description=Difference in Median Nerve Muscle Strength Loss";
+}
+
+variable R_DIFFN_LNLW_MEDD2_SALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_DIFFN_LNLW_MEDD2_SALOSS";
+  property "description=Difference in Lumbar Nerve Lower Showed Median Nerve Muscle Strength Loss";
+}
+
+variable R_DIFFN_MEDD2_BLOCK {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_DIFFN_MEDD2_BLOCK";
+  property "description=Difference in Median Nerve Conduction Block";
+}
+
+variable R_DIFFN_MEDD2_DIFSLOW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_DIFFN_MEDD2_DIFSLOW";
+  property "description=Difference in Median Nerve Conduction Slowing";
+}
+
+variable R_DIFFN_MED_BLOCK {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_DIFFN_MED_BLOCK";
+  property "description=Difference in Median Nerve Blockage";
+}
+
+variable R_DIFFN_MED_DIFSLOW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_DIFFN_MED_DIFSLOW";
+  property "description=Difference in Median Nerve Slowing";
+}
+
+variable R_LNLBE_MED_SEV {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLBE_MED_SEV";
+  property "description=Lumbar Nerve Lower Showed Median Nerve Severity";
+}
+
+variable R_LNLBE_MED_TIME {
+  type discrete [ 4 ] { ACUTE, SUBACUTE, CHRONIC, OLD };
+  property "original_name=R_LNLBE_MED_TIME";
+  property "description=Lumbar Nerve Lower Exposed to Median Condition Duration";
+}
+
+variable R_LNLBE_MED_PATHO {
+  type discrete [ 5 ] { DEMY, BLOCK, AXONAL, V_E_REIN, E_REIN };
+  property "original_name=R_LNLBE_MED_PATHO";
+  property "description=Lumbar Nerve Lower Exposed to Median Pathology";
+}
+
+variable R_LNLBE_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLBE_APB_DENERV";
+  property "description=Lumbar Nerve Lower Thenar Muscle Denervation";
+}
+
+variable R_LNLBE_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_LNLBE_APB_DE_REGEN";
+  property "description=Lumbar Nerve Lower Thenar Muscle Denervation Regeneration";
+}
+
+variable R_LNLBE_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLBE_APB_MALOSS";
+  property "description=Lumbar Nerve Lower Thenar Muscle Mass Loss";
+}
+
+variable R_LNLBE_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_LNLBE_APB_MUDENS";
+  property "description=Lumbar Nerve Lower Thenar Muscle Unit Density";
+}
+
+variable R_LNLBE_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_LNLBE_APB_MUSIZE";
+  property "description=Lumbar Nerve Lower Thenar Muscle Size";
+}
+
+variable R_LNLBE_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_LNLBE_APB_NEUR_ACT";
+  property "description=Lumbar Nerve Lower Thenar Neuromuscular Activity";
+}
+
+variable R_LNLBE_MEDD2_BLOCK_EW {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLBE_MEDD2_BLOCK_EW";
+  property "description=Lumbar Nerve Lower Showed Median Nerve Conduction Block in Electrical Wave";
+}
+
+variable R_LNLBE_MEDD2_DIFSLOW_WD {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLBE_MEDD2_DIFSLOW_WD";
+  property "description=Lumbar Nerve Lower Showed Median Nerve Conduction Slowing with Denervation";
+}
+
+variable R_LNLBE_MEDD2_DISP_EW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLBE_MEDD2_DISP_EW";
+  property "description=Lumbar Nerve Lower Showed Median Nerve Dispersion in Electrical Wave";
+}
+
+variable R_LNLBE_MEDD2_LD_EW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLBE_MEDD2_LD_EW";
+  property "description=Lumbar Nerve Lower Showed Median Nerve Latency Delay in Electrical Wave";
+}
+
+variable R_LNLBE_MEDD2_RD_EW {
+  type discrete [ 3 ] { NO, MOD, SEV };
+  property "original_name=R_LNLBE_MEDD2_RD_EW";
+  property "description=Root Level Neurological Lower Back Extremity Medical Loss Degree 2 Radiculopathy Electro Weakness";
+}
+
+variable R_LNLBE_MEDD2_SALOSS_EW {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLBE_MEDD2_SALOSS_EW";
+  property "description=Root Level Neurological Lower Back Extremity Medical Loss Degree 2 Sensory And Loss Electro Weakness";
+}
+
+variable R_LNLBE_MED_BLOCK {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLBE_MED_BLOCK";
+  property "description=Root Level Neurological Lower Back Extremity Medical Block";
+}
+
+variable R_LNLBE_MED_DIFSLOW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLBE_MED_DIFSLOW";
+  property "description=Root Level Neurological Lower Back Extremity Medical Differential Slowing";
+}
+
+variable R_LNLLP_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLLP_APB_DENERV";
+  property "description=Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Denervation";
+}
+
+variable R_LNLLP_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_LNLLP_APB_DE_REGEN";
+  property "description=Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Denervation Regeneration";
+}
+
+variable R_LNLLP_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLLP_APB_MALOSS";
+  property "description=Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Muscle Atrophy Loss";
+}
+
+variable R_LNLLP_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_LNLLP_APB_MUDENS";
+  property "description=Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_LNLLP_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_LNLLP_APB_MUSIZE";
+  property "description=Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Muscle Size";
+}
+
+variable R_LNLLP_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_LNLLP_APB_NEUR_ACT";
+  property "description=Root Level Neurological Lower Limb Paralysis Abductor Pollicis Brevis Neural Activity";
+}
+
+variable R_LNLT1_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLT1_APB_DENERV";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Denervation";
+}
+
+variable R_LNLT1_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_LNLT1_APB_DE_REGEN";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Denervation Regeneration";
+}
+
+variable R_LNLT1_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLT1_APB_MALOSS";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Muscle Atrophy Loss";
+}
+
+variable R_LNLT1_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_LNLT1_APB_MUDENS";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_LNLT1_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_LNLT1_APB_MUSIZE";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Muscle Size";
+}
+
+variable R_LNLT1_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_LNLT1_APB_NEUR_ACT";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Abductor Pollicis Brevis Neural Activity";
+}
+
+variable R_LNLT1_LP_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLT1_LP_APB_DENERV";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Denervation";
+}
+
+variable R_LNLT1_LP_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_LNLT1_LP_APB_DE_REGEN";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Denervation Regeneration";
+}
+
+variable R_LNLT1_LP_APB_MALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLT1_LP_APB_MALOSS";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Muscle Atrophy Loss";
+}
+
+variable R_LNLT1_LP_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_LNLT1_LP_APB_MUDENS";
+  property "description=Root Level Neurological Lower Limb Thoracic Level 1 Lower Paralysis Abductor Pollicis Brevis Motor Unit Density";
+}
+
+variable R_LNLT1_LP_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_LNLT1_LP_APB_MUSIZE";
+  property "description=APB Motor Unit Size";
+}
+
+variable R_LNLT1_LP_APB_NEUR_ACT {
+  type discrete [ 6 ] { NO, FASCIC, NEUROMYO, MYOKYMIA, TETANUS, OTHER };
+  property "original_name=R_LNLT1_LP_APB_NEUR_ACT";
+  property "description=APB Neurological Activity";
+}
+
+variable R_LNLT1_LP_BE_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLT1_LP_BE_APB_DENERV";
+  property "description=APB Denervation";
+}
+
+variable R_LNLT1_LP_BE_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_LNLT1_LP_BE_APB_DE_REGEN";
+  property "description=APB Denervation with Regeneration";
+}
+
+variable R_LNLT1_LP_BE_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_LNLT1_LP_BE_APB_MUDENS";
+  property "description=APB Motor Unit Density";
+}
+
+variable R_LNLT1_LP_BE_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_LNLT1_LP_BE_APB_MUSIZE";
+  property "description=APB Muscle Fiber Size";
+}
+
+variable R_LNLW_MED_SEV {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLW_MED_SEV";
+  property "description=Median Nerve Lesion Severity";
+}
+
+variable R_LNLW_MED_TIME {
+  type discrete [ 4 ] { ACUTE, SUBACUTE, CHRONIC, OLD };
+  property "original_name=R_LNLW_MED_TIME";
+  property "description=Median Nerve Lesion Duration";
+}
+
+variable R_LNLW_MED_PATHO {
+  type discrete [ 5 ] { DEMY, BLOCK, AXONAL, V_E_REIN, E_REIN };
+  property "original_name=R_LNLW_MED_PATHO";
+  property "description=Median Nerve Pathology Type";
+}
+
+variable R_LNLW_MEDD2_BLOCK_WD {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLW_MEDD2_BLOCK_WD";
+  property "description=Median Nerve Distal Block (Wrist Drop)";
+}
+
+variable R_LNLW_MEDD2_LD_WD {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_LNLW_MEDD2_LD_WD";
+  property "description=Median Nerve Lesion Degree (Wrist Drop)";
+}
+
+variable R_LNLW_MEDD2_RD_WD {
+  type discrete [ 3 ] { NO, MOD, SEV };
+  property "original_name=R_LNLW_MEDD2_RD_WD";
+  property "description=Median Nerve Reaction Degree (Wrist Drop)";
+}
+
+variable R_LNLW_MED_BLOCK {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_LNLW_MED_BLOCK";
+  property "description=Median Nerve Blockage";
+}
+
+variable R_MEDD2_DISP_WD {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MEDD2_DISP_WD";
+  property "description=Median Nerve Distal Amplitude Dispersion (Wrist Drop)";
+}
+
+variable R_MEDD2_EFFAXLOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_MEDD2_EFFAXLOSS";
+  property "description=Effective Axonal Loss";
+}
+
+variable R_MEDD2_ALLAMP_WD {
+  type discrete [ 6 ] { ZERO, A0_01, A0_10, A0_30, A0_70, A1_00 };
+  property "original_name=R_MEDD2_ALLAMP_WD";
+  property "description=Overall Amplitude (Wrist Drop)";
+}
+
+variable R_MEDD2_LSLOW_EW {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, V_SEV };
+  property "original_name=R_MEDD2_LSLOW_EW";
+  property "description=Latent Slowing (Elbow to Wrist)";
+}
+
+variable R_MEDD2_DSLOW_EW {
+  type discrete [ 9 ] { M_S60, M_S52, M_S44, M_S36, M_S28, M_S20, M_S14, M_S08, M_S00 };
+  property "original_name=R_MEDD2_DSLOW_EW";
+  property "description=Distal Slowing (Elbow to Wrist)";
+}
+
+variable R_MEDD2_ALLCV_EW {
+  type discrete [ 9 ] { M_S60, M_S52, M_S44, M_S36, M_S28, M_S20, M_S14, M_S08, M_S00 };
+  property "original_name=R_MEDD2_ALLCV_EW";
+  property "description=Overall Conduction Velocity (Elbow to Wrist)";
+}
+
+variable R_MEDD2_LSLOW_WD {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, V_SEV };
+  property "original_name=R_MEDD2_LSLOW_WD";
+  property "description=Latent Slowing (Wrist Drop)";
+}
+
+variable R_MEDD2_DSLOW_WD {
+  type discrete [ 9 ] { M_S60, M_S52, M_S44, M_S36, M_S28, M_S20, M_S14, M_S08, M_S00 };
+  property "original_name=R_MEDD2_DSLOW_WD";
+  property "description=Distal Slowing in Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_ALLCV_WD {
+  type discrete [ 9 ] { M_S60, M_S52, M_S44, M_S36, M_S28, M_S20, M_S14, M_S08, M_S00 };
+  property "original_name=R_MEDD2_ALLCV_WD";
+  property "description=All Compound Velocity in Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_DISP_EWD {
+  type discrete [ 9 ] { R0_15, R0_25, R0_35, R0_45, R0_55, R0_65, R0_75, R0_85, R0_95 };
+  property "original_name=R_MEDD2_DISP_EWD";
+  property "description=Distal Latency Dispersion in Elbow-to-Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_BLOCK_EW {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_MEDD2_BLOCK_EW";
+  property "description=Conduction Block in Elbow-to-Wrist Segment";
+}
+
+variable R_MEDD2_AMPR_EW {
+  type discrete [ 12 ] { R0_0, R0_1, R0_2, R0_3, R0_4, R0_5, R0_6, R0_7, R0_8, R0_9, R1_0, R_1_1 };
+  property "original_name=R_MEDD2_AMPR_EW";
+  property "description=Amplitude Reduction in Elbow-to-Wrist Segment";
+}
+
+variable R_MEDD2_AMP_WD {
+  type discrete [ 15 ] { UV_0_63, UV0_88, UV1_25, UV1_77, UV2_50, UV3_50, UV5_00, UV7_10, UV10_0, UV14_0, UV20_0, UV28_0, UV40_0, UV57_0, UV_80_0 };
+  property "original_name=R_MEDD2_AMP_WD";
+  property "description=Amplitude in Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_BLOCK_WD {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_MEDD2_BLOCK_WD";
+  property "description=Conduction Block in Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_CV_EW {
+  type discrete [ 20 ] { M_S00, M_S04, M_S08, M_S12, M_S16, M_S20, M_S24, M_S28, M_S32, M_S36, M_S40, M_S44, M_S48, M_S52, M_S56, M_S60, M_S64, M_S68, M_S72, M_S_76 };
+  property "original_name=R_MEDD2_CV_EW";
+  property "description=Conduction Velocity in Elbow-to-Wrist Segment";
+}
+
+variable R_MEDD2_CV_WD {
+  type discrete [ 19 ] { M_S00, M_S04, M_S08, M_S12, M_S16, M_S20, M_S24, M_S28, M_S32, M_S36, M_S40, M_S44, M_S48, M_S52, M_S56, M_S60, M_S64, M_S68, M_S_72 };
+  property "original_name=R_MEDD2_CV_WD";
+  property "description=Conduction Velocity in Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_DIFSLOW_EW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MEDD2_DIFSLOW_EW";
+  property "description=Diffused Slowing in Elbow-to-Wrist Segment";
+}
+
+variable R_MEDD2_DIFSLOW_WD {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MEDD2_DIFSLOW_WD";
+  property "description=Diffused Slowing in Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_DISP_EW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MEDD2_DISP_EW";
+  property "description=Dispersion in Elbow-to-Wrist Segment";
+}
+
+variable R_MEDD2_SALOSS {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_MEDD2_SALOSS";
+  property "description=Sensory Amplitude Loss";
+}
+
+variable R_MEDD2_LD_EW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MEDD2_LD_EW";
+  property "description=Latency Discrepancy in Elbow-to-Wrist Segment";
+}
+
+variable R_MEDD2_LD_WD {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MEDD2_LD_WD";
+  property "description=Latency Discrepancy in Wrist-to-Digit Segment";
+}
+
+variable R_MEDD2_RD_EW {
+  type discrete [ 3 ] { NO, MOD, SEV };
+  property "original_name=R_MEDD2_RD_EW";
+  property "description=Response Discrepancy in Elbow-to-Wrist Segment";
+}
+
+variable R_MEDD2_RD_WD {
+  type discrete [ 3 ] { NO, MOD, SEV };
+  property "original_name=R_MEDD2_RD_WD";
+  property "description=Response Discrepancy in Wrist-to-Digit Segment";
+}
+
+variable R_MED_DCV_EW {
+  type discrete [ 10 ] { M_S60, M_S56, M_S52, M_S44, M_S36, M_S28, M_S20, M_S14, M_S08, M_S00 };
+  property "original_name=R_MED_DCV_EW";
+  property "description=Decrement in Conduction Velocity in Elbow-to-Wrist Segment";
+}
+
+variable R_MED_RDLDCV_EW {
+  type discrete [ 6 ] { M_S60, M_S52, M_S44, M_S27, M_S15, M_S07 };
+  property "original_name=R_MED_RDLDCV_EW";
+  property "description=Reduction in Latency and Conduction Velocity in Elbow-to-Wrist Segment";
+}
+
+variable R_MED_ALLCV_EW {
+  type discrete [ 10 ] { M_S60, M_S56, M_S52, M_S44, M_S36, M_S28, M_S20, M_S14, M_S08, M_S00 };
+  property "original_name=R_MED_ALLCV_EW";
+  property "description=All Compound Velocity in Elbow-to-Wrist Segment";
+}
+
+variable R_MED_RDLDDEL {
+  type discrete [ 5 ] { MS3_1, MS3_9, MS4_7, MS10_1, MS20_1 };
+  property "original_name=R_MED_RDLDDEL";
+  property "description=Right Median Nerve Relative Distal Latency Difference in Delayed Response";
+}
+
+variable R_MED_DCV_WA {
+  type discrete [ 9 ] { M_S60, M_S52, M_S44, M_S36, M_S28, M_S20, M_S14, M_S08, M_S00 };
+  property "original_name=R_MED_DCV_WA";
+  property "description=Right Median Nerve Distal Conduction Velocity With Anomalies";
+}
+
+variable R_MED_ALLDEL_WA {
+  type discrete [ 9 ] { MS0_0, MS0_4, MS0_8, MS1_6, MS3_2, MS6_4, MS12_8, MS25_6, INFIN };
+  property "original_name=R_MED_ALLDEL_WA";
+  property "description=Right Median Nerve All Delayed Responses With Anomalies";
+}
+
+variable R_MED_BLOCK_EW {
+  type discrete [ 5 ] { NO, MILD, MOD, SEV, TOTAL };
+  property "original_name=R_MED_BLOCK_EW";
+  property "description=Right Median Nerve Conduction Block Severity in Elbow to Wrist segment";
+}
+
+variable R_MED_AMPR_EW {
+  type discrete [ 12 ] { R_1_1, R1_0, R0_9, R0_8, R0_7, R0_6, R0_5, R0_4, R0_3, R0_2, R0_1, R0_0 };
+  property "original_name=R_MED_AMPR_EW";
+  property "description=Right Median Nerve Amplitude Reduction in Elbow to Wrist segment";
+}
+
+variable R_MED_AMP_WA {
+  type discrete [ 17 ] { MV_000, MV_13, MV_18, MV_25, MV_35, MV_5, MV_71, MV1, MV1_4, MV2, MV2_8, MV4, MV5_6, MV8, MV11_3, MV16, MV22_6 };
+  property "original_name=R_MED_AMP_WA";
+  property "description=Right Median Nerve Amplitude With Anomalies";
+}
+
+variable R_MED_CV_EW {
+  type discrete [ 19 ] { M_S00, M_S04, M_S08, M_S12, M_S16, M_S20, M_S24, M_S28, M_S32, M_S36, M_S40, M_S44, M_S48, M_S52, M_S56, M_S60, M_S64, M_S68, M_S72 };
+  property "original_name=R_MED_CV_EW";
+  property "description=Right Median Nerve Conduction Velocity in Elbow to Wrist segment";
+}
+
+variable R_MED_DIFSLOW_EW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MED_DIFSLOW_EW";
+  property "description=Right Median Nerve Diffuse Slowing in Elbow to Wrist segment";
+}
+
+variable R_MED_DIFSLOW_WA {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MED_DIFSLOW_WA";
+  property "description=Right Median Nerve Diffuse Slowing With Anomalies";
+}
+
+variable R_MED_LAT_WA {
+  type discrete [ 19 ] { MS2_3, MS2_7, MS3_1, MS3_5, MS3_9, MS4_3, MS4_7, MS5_3, MS5_9, MS6_5, MS7_1, MS8_0, MS9_0, MS10_0, MS12_0, MS14_0, MS16_0, MS18_0, INFIN };
+  property "original_name=R_MED_LAT_WA";
+  property "description=Right Median Nerve Latency With Anomalies";
+}
+
+variable R_MED_LD_EW {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MED_LD_EW";
+  property "description=Right Median Nerve Latency Delay in Elbow to Wrist segment";
+}
+
+variable R_MED_LD_WA {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MED_LD_WA";
+  property "description=Right Median Nerve Latency Delay With Anomalies";
+}
+
+variable R_MED_RD_EW {
+  type discrete [ 3 ] { NO, MOD, SEV };
+  property "original_name=R_MED_RD_EW";
+  property "description=Right Median Nerve Relative Delay in Elbow to Wrist segment";
+}
+
+variable R_MED_RD_WA {
+  type discrete [ 3 ] { NO, MOD, SEV };
+  property "original_name=R_MED_RD_WA";
+  property "description=Right Median Nerve Relative Delay With Anomalies";
+}
+
+variable R_MYOP_MYDY_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MYOP_MYDY_APB_DENERV";
+  property "description=Right Myopathy and Myopathy-like Denervation in APB (Abductor Pollicis Brevis) Muscle";
+}
+
+variable R_NMT_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_NMT_APB_DENERV";
+  property "description=Right NeuroMuscular Transmission Abnormalities with Denervation in APB Muscle";
+}
+
+variable R_MYOP_MYDY_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_MYOP_MYDY_APB_MUDENS";
+  property "description=Right Myopathy and Myopathy-like MU (Motor Unit) Density in APB Muscle";
+}
+
+variable R_MYAS_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_MYAS_APB_MUDENS";
+  property "description=Right Myasthenic Syndrome Motor Unit Density in APB Muscle";
+}
+
+variable R_MYDY_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MYDY_APB_DENERV";
+  property "description=Right Myopathic Denervation in APB Muscle";
+}
+
+variable R_MYDY_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_MYDY_APB_DE_REGEN";
+  property "description=Right Myopathic Denervation Regeneration in APB Muscle";
+}
+
+variable R_MYDY_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_MYDY_APB_MUDENS";
+  property "description=Recruitment Density of Motor Units in Dynamic EMG of APB";
+}
+
+variable R_MYDY_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_MYDY_APB_MUSIZE";
+  property "description=Motor Unit Size in Dynamic EMG of APB";
+}
+
+variable R_MYOP_APB_DENERV {
+  type discrete [ 4 ] { NO, MILD, MOD, SEV };
+  property "original_name=R_MYOP_APB_DENERV";
+  property "description=Denervation Degree in Myopathic EMG of APB";
+}
+
+variable R_MYOP_APB_DE_REGEN {
+  type discrete [ 2 ] { NO, YES };
+  property "original_name=R_MYOP_APB_DE_REGEN";
+  property "description=Denervation-Regeneration Evidence in Myopathic EMG of APB";
+}
+
+variable R_MYOP_APB_MUDENS {
+  type discrete [ 3 ] { NORMAL, INCR, V_INCR };
+  property "original_name=R_MYOP_APB_MUDENS";
+  property "description=Motor Unit Density in Myopathic EMG of APB";
+}
+
+variable R_MYOP_APB_MUSIZE {
+  type discrete [ 6 ] { V_SMALL, SMALL, NORMAL, INCR, LARGE, V_LARGE };
+  property "original_name=R_MYOP_APB_MUSIZE";
+  property "description=Motor Unit Size in Myopathic EMG of APB";
+}
+
+probability ( DIFFN_DISTR ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( DIFFN_SEV ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( DIFFN_TYPE ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( DIFFN_MOT_SEV | DIFFN_TYPE, DIFFN_SEV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( DIFFN_M_SEV_DIST | DIFFN_MOT_SEV, DIFFN_DISTR ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( DIFFN_M_SEV_PROX | DIFFN_MOT_SEV, DIFFN_DISTR ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( DIFFN_PATHO ) {
+  table 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( DIFFN_SENS_SEV | DIFFN_TYPE, DIFFN_SEV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( DIFFN_S_SEV_DIST | DIFFN_DISTR, DIFFN_SENS_SEV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( DIFFN_TIME ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_APB_EFFMUS | R_APB_NMT, R_APB_MUSIZE ) {
+  default 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( R_APB_MULOSS | R_MED_BLOCK_WA, R_APB_MALOSS ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_APB_ALLAMP_WA | R_APB_EFFMUS, R_APB_MULOSS ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MUSCLE_APB_DENERV | R_NMT_APB_DENERV, R_MYOP_MYDY_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNL_DIFFN_APB_DENERV | R_DIFFN_LNLW_APB_DENERV, R_LNLT1_LP_BE_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_APB_DENERV | R_LNL_DIFFN_APB_DENERV, R_MUSCLE_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNL_DIFFN_APB_DE_REGEN | R_DIFFN_LNLW_APB_DE_REGEN, R_LNLT1_LP_BE_APB_DE_REGEN ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_MYOP_MYDY_APB_DE_REGEN | R_MYDY_APB_DE_REGEN, R_MYOP_APB_DE_REGEN ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_APB_DE_REGEN | R_MYOP_MYDY_APB_DE_REGEN, R_LNL_DIFFN_APB_DE_REGEN ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_APB_NMT | R_MYAS_APB_NMT, R_DE_REGEN_APB_NMT ) {
+  default 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( R_APB_MUSIZE | R_LNL_DIFFN_APB_MUSIZE, R_MYOP_MYDY_APB_MUSIZE ) {
+  default 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( R_APB_VOL_ACT ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_APB_FORCE | R_APB_VOL_ACT, R_APB_ALLAMP_WA ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLT1_LP_BE_APB_MALOSS | R_LNLBE_APB_MALOSS, R_LNLT1_LP_APB_MALOSS ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_DIFFN_LNLW_APB_MALOSS | R_DIFFN_APB_MALOSS, R_LNLW_APB_MALOSS ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_APB_MALOSS | R_DIFFN_LNLW_APB_MALOSS, R_LNLT1_LP_BE_APB_MALOSS ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNL_DIFFN_APB_MUDENS | R_DIFFN_LNLW_APB_MUDENS, R_LNLT1_LP_BE_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MUSCLE_APB_MUDENS | R_MYAS_APB_MUDENS, R_MYOP_MYDY_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_APB_MUDENS | R_MUSCLE_APB_MUDENS, R_LNL_DIFFN_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MED_BLOCK_WA | R_LNLW_MED_BLOCK, R_DIFFN_MED_BLOCK ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_APB_MUPAMP | R_APB_EFFMUS ) {
+  default 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( R_APB_MUPDUR | R_APB_EFFMUS ) {
+  default 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( R_APB_MUPINSTAB | R_APB_NMT ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_APB_MUPSATEL | R_APB_DE_REGEN ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_APB_MUSCLE_VOL | R_APB_MALOSS, R_APB_MUSIZE ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_MYOP_MYDY_APB_MUSIZE | R_MYOP_APB_MUSIZE, R_MYDY_APB_MUSIZE ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNL_DIFFN_APB_MUSIZE | R_LNLT1_LP_BE_APB_MUSIZE, R_DIFFN_LNLW_APB_MUSIZE ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_APB_MVA_AMP | R_APB_EFFMUS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_APB_MVA_RECRUIT | R_APB_MULOSS, R_APB_VOL_ACT ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLT1_LP_BE_APB_NEUR_ACT | R_LNLBE_APB_NEUR_ACT, R_LNLT1_LP_APB_NEUR_ACT ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_DIFFN_LNLW_APB_NEUR_ACT | R_LNLW_APB_NEUR_ACT, R_DIFFN_APB_NEUR_ACT ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_APB_NEUR_ACT | R_DIFFN_LNLW_APB_NEUR_ACT, R_LNLT1_LP_BE_APB_NEUR_ACT ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_DE_REGEN_APB_NMT | R_APB_DE_REGEN ) {
+  default 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( R_MYAS_APB_NMT ) {
+  table 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( R_APB_QUAL_MUPAMP | R_APB_MUPAMP ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_APB_QUAL_MUPDUR | R_APB_MUPDUR ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_APB_QUAN_MUPPOLY | R_APB_DE_REGEN, R_APB_EFFMUS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_APB_QUAL_MUPPOLY | R_APB_QUAN_MUPPOLY ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_APB_QUAN_MUPAMP | R_APB_MUPAMP ) {
+  default 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05;
+}
+
+probability ( R_APB_QUAN_MUPDUR | R_APB_MUPDUR ) {
+  default 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474;
+}
+
+probability ( R_APB_REPSTIM_CMAPAMP | R_APB_ALLAMP_WA ) {
+  default 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619, 0.047619047619;
+}
+
+probability ( R_APB_REPSTIM_DECR | R_APB_NMT ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_APB_REPSTIM_FACILI | R_APB_NMT ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_APB_REPSTIM_POST_DECR | R_APB_NMT ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_APB_SF_DENSITY | R_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_APB_SF_JITTER | R_APB_NMT ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_APB_SPONT_DENERV_ACT | R_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_APB_SPONT_HF_DISCH | R_APB_DENERV ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_APB_SPONT_INS_ACT | R_APB_DENERV ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_APB_SPONT_NEUR_DISCH | R_APB_NEUR_ACT ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_APB_TA_CONCL | R_APB_EFFMUS ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_DIFFN_APB_DENERV | DIFFN_TIME, DIFFN_M_SEV_DIST, DIFFN_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_DIFFN_APB_DE_REGEN | DIFFN_TIME, DIFFN_M_SEV_DIST, DIFFN_PATHO ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_DIFFN_APB_MALOSS | DIFFN_M_SEV_DIST, DIFFN_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_DIFFN_APB_MUDENS | DIFFN_TIME, DIFFN_M_SEV_DIST, DIFFN_PATHO ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_DIFFN_APB_MUSIZE | DIFFN_TIME, DIFFN_M_SEV_DIST, DIFFN_PATHO ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_DIFFN_APB_NEUR_ACT | DIFFN_TIME, DIFFN_M_SEV_DIST ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLW_APB_DENERV | R_LNLW_MED_TIME, R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_DIFFN_LNLW_APB_DENERV | R_LNLW_APB_DENERV, R_DIFFN_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLW_APB_DE_REGEN | R_LNLW_MED_TIME, R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_DIFFN_LNLW_APB_DE_REGEN | R_LNLW_APB_DE_REGEN, R_DIFFN_APB_DE_REGEN ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_LNLW_APB_MALOSS | R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLW_APB_MUDENS | R_LNLW_MED_TIME, R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_DIFFN_LNLW_APB_MUDENS | R_LNLW_APB_MUDENS, R_DIFFN_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLW_APB_MUSIZE | R_LNLW_MED_TIME, R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_DIFFN_LNLW_APB_MUSIZE | R_DIFFN_APB_MUSIZE, R_LNLW_APB_MUSIZE ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLW_APB_NEUR_ACT | R_LNLW_MED_TIME, R_LNLW_MED_SEV ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLW_MEDD2_DISP_WD | R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_DIFFN_MEDD2_DISP | DIFFN_PATHO, DIFFN_S_SEV_DIST ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_DIFFN_LNLW_MEDD2_DISP_WD | R_LNLW_MEDD2_DISP_WD, R_DIFFN_MEDD2_DISP ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLW_MEDD2_SALOSS_WD | R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_DIFFN_MEDD2_SALOSS | DIFFN_PATHO, DIFFN_S_SEV_DIST ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_DIFFN_LNLW_MEDD2_SALOSS | R_DIFFN_MEDD2_SALOSS, R_LNLW_MEDD2_SALOSS_WD ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_DIFFN_MEDD2_BLOCK | DIFFN_PATHO, DIFFN_S_SEV_DIST ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_DIFFN_MEDD2_DIFSLOW | DIFFN_PATHO, DIFFN_S_SEV_DIST ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_DIFFN_MED_BLOCK | DIFFN_M_SEV_DIST, DIFFN_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_DIFFN_MED_DIFSLOW | DIFFN_M_SEV_DIST, DIFFN_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLBE_MED_SEV ) {
+  table 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLBE_MED_TIME ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLBE_MED_PATHO ) {
+  table 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLBE_APB_DENERV | R_LNLBE_MED_TIME, R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLBE_APB_DE_REGEN | R_LNLBE_MED_TIME, R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_LNLBE_APB_MALOSS | R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLBE_APB_MUDENS | R_LNLBE_MED_TIME, R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLBE_APB_MUSIZE | R_LNLBE_MED_TIME, R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLBE_APB_NEUR_ACT | R_LNLBE_MED_TIME, R_LNLBE_MED_SEV ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLBE_MEDD2_BLOCK_EW | R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLBE_MEDD2_DIFSLOW_WD | R_LNLBE_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLBE_MEDD2_DISP_EW | R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLBE_MEDD2_LD_EW | R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLBE_MEDD2_RD_EW | R_LNLBE_MED_PATHO ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLBE_MEDD2_SALOSS_EW | R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLBE_MED_BLOCK | R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLBE_MED_DIFSLOW | R_LNLBE_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLLP_APB_DENERV ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLLP_APB_DE_REGEN ) {
+  table 0.5, 0.5;
+}
+
+probability ( R_LNLLP_APB_MALOSS ) {
+  table 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLLP_APB_MUDENS ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLLP_APB_MUSIZE ) {
+  table 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLLP_APB_NEUR_ACT ) {
+  table 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLT1_APB_DENERV ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLT1_APB_DE_REGEN ) {
+  table 0.5, 0.5;
+}
+
+probability ( R_LNLT1_APB_MALOSS ) {
+  table 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLT1_APB_MUDENS ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLT1_APB_MUSIZE ) {
+  table 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLT1_APB_NEUR_ACT ) {
+  table 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLT1_LP_APB_DENERV | R_LNLT1_APB_DENERV, R_LNLLP_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLT1_LP_APB_DE_REGEN | R_LNLT1_APB_DE_REGEN, R_LNLLP_APB_DE_REGEN ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_LNLT1_LP_APB_MALOSS | R_LNLT1_APB_MALOSS, R_LNLLP_APB_MALOSS ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLT1_LP_APB_MUDENS | R_LNLT1_APB_MUDENS, R_LNLLP_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLT1_LP_APB_MUSIZE | R_LNLT1_APB_MUSIZE, R_LNLLP_APB_MUSIZE ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLT1_LP_APB_NEUR_ACT | R_LNLT1_APB_NEUR_ACT, R_LNLLP_APB_NEUR_ACT ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLT1_LP_BE_APB_DENERV | R_LNLBE_APB_DENERV, R_LNLT1_LP_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLT1_LP_BE_APB_DE_REGEN | R_LNLBE_APB_DE_REGEN, R_LNLT1_LP_APB_DE_REGEN ) {
+  default 0.5, 0.5;
+}
+
+probability ( R_LNLT1_LP_BE_APB_MUDENS | R_LNLBE_APB_MUDENS, R_LNLT1_LP_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLT1_LP_BE_APB_MUSIZE | R_LNLT1_LP_APB_MUSIZE, R_LNLBE_APB_MUSIZE ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_LNLW_MED_SEV ) {
+  table 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLW_MED_TIME ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLW_MED_PATHO ) {
+  table 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLW_MEDD2_BLOCK_WD | R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_LNLW_MEDD2_LD_WD | R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_LNLW_MEDD2_RD_WD | R_LNLW_MED_PATHO ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_LNLW_MED_BLOCK | R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MEDD2_DISP_WD | R_DIFFN_LNLW_MEDD2_DISP_WD ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MEDD2_EFFAXLOSS | R_MEDD2_BLOCK_WD, R_MEDD2_SALOSS ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MEDD2_ALLAMP_WD | R_MEDD2_EFFAXLOSS, R_MEDD2_DISP_WD ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_MEDD2_LSLOW_EW | R_MEDD2_RD_EW, R_MEDD2_LD_EW ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MEDD2_DSLOW_EW | R_MEDD2_DIFSLOW_EW, R_MEDD2_SALOSS ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MEDD2_ALLCV_EW | R_MEDD2_DSLOW_EW, R_MEDD2_LSLOW_EW ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MEDD2_LSLOW_WD | R_MEDD2_RD_WD, R_MEDD2_LD_WD ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MEDD2_DSLOW_WD | R_MEDD2_DIFSLOW_WD, R_MEDD2_SALOSS ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MEDD2_ALLCV_WD | R_MEDD2_DSLOW_WD, R_MEDD2_LSLOW_WD ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MEDD2_DISP_EWD | R_MEDD2_DISP_EW, R_MEDD2_DISP_WD ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MEDD2_BLOCK_EW | R_LNLBE_MEDD2_BLOCK_EW, R_DIFFN_MEDD2_BLOCK ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MEDD2_AMPR_EW | R_MEDD2_BLOCK_EW, R_MEDD2_DISP_EWD ) {
+  default 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333;
+}
+
+probability ( R_MEDD2_AMP_WD | R_MEDD2_ALLAMP_WD ) {
+  default 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667, 0.0666666666667;
+}
+
+probability ( R_MEDD2_BLOCK_WD | R_LNLW_MEDD2_BLOCK_WD, R_DIFFN_MEDD2_BLOCK ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MEDD2_CV_EW | R_MEDD2_ALLCV_EW ) {
+  default 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05;
+}
+
+probability ( R_MEDD2_CV_WD | R_MEDD2_ALLCV_WD ) {
+  default 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474;
+}
+
+probability ( R_MEDD2_DIFSLOW_EW | R_DIFFN_MEDD2_DIFSLOW ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MEDD2_DIFSLOW_WD | R_LNLBE_MEDD2_DIFSLOW_WD, R_DIFFN_MEDD2_DIFSLOW ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MEDD2_DISP_EW | R_LNLBE_MEDD2_DISP_EW, R_DIFFN_MEDD2_DISP ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MEDD2_SALOSS | R_LNLBE_MEDD2_SALOSS_EW, R_DIFFN_LNLW_MEDD2_SALOSS ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MEDD2_LD_EW | R_LNLBE_MEDD2_LD_EW ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MEDD2_LD_WD | R_LNLW_MEDD2_LD_WD ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MEDD2_RD_EW | R_LNLBE_MEDD2_RD_EW ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MEDD2_RD_WD | R_LNLW_MEDD2_RD_WD ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MED_DCV_EW | R_MED_DIFSLOW_EW, R_APB_MALOSS ) {
+  default 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1;
+}
+
+probability ( R_MED_RDLDCV_EW | R_MED_RD_EW, R_MED_LD_EW ) {
+  default 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_MED_ALLCV_EW | R_MED_RDLDCV_EW, R_MED_DCV_EW ) {
+  default 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1;
+}
+
+probability ( R_MED_RDLDDEL | R_MED_RD_WA, R_MED_LD_WA ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MED_DCV_WA | R_MED_DIFSLOW_WA, R_APB_MALOSS ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MED_ALLDEL_WA | R_MED_DCV_WA, R_MED_RDLDDEL ) {
+  default 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111, 0.111111111111;
+}
+
+probability ( R_MED_BLOCK_EW | R_LNLBE_MED_BLOCK, R_DIFFN_MED_BLOCK ) {
+  default 0.2, 0.2, 0.2, 0.2, 0.2;
+}
+
+probability ( R_MED_AMPR_EW | R_MED_BLOCK_EW ) {
+  default 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333, 0.0833333333333;
+}
+
+probability ( R_MED_AMP_WA | R_APB_ALLAMP_WA ) {
+  default 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118, 0.0588235294118;
+}
+
+probability ( R_MED_CV_EW | R_MED_ALLCV_EW ) {
+  default 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474;
+}
+
+probability ( R_MED_DIFSLOW_EW | R_DIFFN_MED_DIFSLOW ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MED_DIFSLOW_WA | R_LNLBE_MED_DIFSLOW, R_DIFFN_MED_DIFSLOW ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MED_LAT_WA | R_MED_ALLDEL_WA ) {
+  default 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474, 0.0526315789474;
+}
+
+probability ( R_MED_LD_EW | R_LNLBE_MED_SEV, R_LNLBE_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MED_LD_WA | R_LNLW_MED_SEV, R_LNLW_MED_PATHO ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MED_RD_EW | R_LNLBE_MED_PATHO ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MED_RD_WA | R_LNLW_MED_PATHO ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MYOP_MYDY_APB_DENERV | R_MYDY_APB_DENERV, R_MYOP_APB_DENERV ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_NMT_APB_DENERV | R_APB_NMT ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MYOP_MYDY_APB_MUDENS | R_MYDY_APB_MUDENS, R_MYOP_APB_MUDENS ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MYAS_APB_MUDENS ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MYDY_APB_DENERV ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MYDY_APB_DE_REGEN ) {
+  table 0.5, 0.5;
+}
+
+probability ( R_MYDY_APB_MUDENS ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MYDY_APB_MUSIZE ) {
+  table 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}
+
+probability ( R_MYOP_APB_DENERV ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( R_MYOP_APB_DE_REGEN ) {
+  table 0.5, 0.5;
+}
+
+probability ( R_MYOP_APB_MUDENS ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( R_MYOP_APB_MUSIZE ) {
+  table 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667, 0.166666666667;
+}

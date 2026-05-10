@@ -1,0 +1,394 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/large/win95pts.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/win95pts.bif",
+  "node_ids": {
+    "AppOK": "AppOK",
+    "DataFile": "DataFile",
+    "AppData": "AppData",
+    "PrtSpool": "PrtSpool",
+    "AppDtGnTm": "AppDtGnTm",
+    "PrtPScript": "PrtPScript",
+    "AvlblVrtlMmry": "AvlblVrtlMmry",
+    "CblPrtHrdwrOK": "CblPrtHrdwrOK",
+    "PrtMem": "PrtMem",
+    "PgOrnttnOK": "PgOrnttnOK",
+    "PrntngArOK": "PrntngArOK",
+    "CmpltPgPrntd": "CmpltPgPrntd",
+    "DSApplctn": "DSApplctn",
+    "PrtCbl": "PrtCbl",
+    "PrtPort": "PrtPort",
+    "DS_LCLOK": "DS_LCLOK",
+    "PrtPath": "PrtPath",
+    "PrtMpTPth": "PrtMpTPth",
+    "NtwrkCnfg": "NtwrkCnfg",
+    "PTROFFLINE": "PTROFFLINE",
+    "DS_NTOK": "DS_NTOK",
+    "PrntPrcssTm": "PrntPrcssTm",
+    "DeskPrntSpd": "DeskPrntSpd",
+    "DrvOK": "DrvOK",
+    "DrvSet": "DrvSet",
+    "DskLocal": "DskLocal",
+    "PrtThread": "PrtThread",
+    "EMFOK": "EMFOK",
+    "EPSGrphc": "EPSGrphc",
+    "FllCrrptdBffr": "FllCrrptdBffr",
+    "FntInstlltn": "FntInstlltn",
+    "GDIIN": "GDIIN",
+    "PrtDriver": "PrtDriver",
+    "GDIOUT": "GDIOUT",
+    "NetPrint": "NetPrint",
+    "LclGrbld": "LclGrbld",
+    "NtGrbld": "NtGrbld",
+    "GrbldOtpt": "GrbldOtpt",
+    "GrbldPS": "GrbldPS",
+    "GrphcsRltdDrvrSttngs": "GrphcsRltdDrvrSttngs",
+    "HrglssDrtnAftrPrnt": "HrglssDrtnAftrPrnt",
+    "IncmpltPS": "IncmpltPS",
+    "LclOK": "LclOK",
+    "NetOK": "NetOK",
+    "NnPSGrphc": "NnPSGrphc",
+    "ScrnFntNtPrntrFnt": "ScrnFntNtPrntrFnt",
+    "NnTTOK": "NnTTOK",
+    "PrtQueue": "PrtQueue",
+    "NtSpd": "NtSpd",
+    "PrtDataOut": "PrtDataOut",
+    "PC2PRT": "PC2PRT",
+    "PSERRMEM": "PSERRMEM",
+    "PSGRAPHIC": "PSGRAPHIC",
+    "PrntrAccptsTrtyp": "PrntrAccptsTrtyp",
+    "PrtData": "PrtData",
+    "Problem1": "Problem1",
+    "Problem2": "Problem2",
+    "Problem3": "Problem3",
+    "Problem4": "Problem4",
+    "TrTypFnts": "TrTypFnts",
+    "TTOK": "TTOK",
+    "Problem5": "Problem5",
+    "Problem6": "Problem6",
+    "PrtOn": "PrtOn",
+    "PrtPaper": "PrtPaper",
+    "PrtTimeOut": "PrtTimeOut",
+    "TnrSpply": "TnrSpply",
+    "PrtSel": "PrtSel",
+    "PrtFile": "PrtFile",
+    "PrtIcon": "PrtIcon",
+    "PrtStatMem": "PrtStatMem",
+    "PrtStatOff": "PrtStatOff",
+    "PrtStatPaper": "PrtStatPaper",
+    "PrtStatToner": "PrtStatToner",
+    "REPEAT": "REPEAT",
+    "TstpsTxt": "TstpsTxt"
+  },
+  "state_ids": {
+    "AppOK": {
+      "Correct": "Correct",
+      "Incorrect_Corrupt": "Incorrect_Corrupt"
+    },
+    "DataFile": {
+      "Correct": "Correct",
+      "Incorrect_Corrupt": "Incorrect_Corrupt"
+    },
+    "AppData": {
+      "Correct": "Correct",
+      "Incorrect_or_corrupt": "Incorrect_or_corrupt"
+    },
+    "PrtSpool": {
+      "Enabled": "Enabled",
+      "Disabled": "Disabled"
+    },
+    "AppDtGnTm": {
+      "Fast_Enough": "Fast_Enough",
+      "Too_Long": "Too_Long"
+    },
+    "PrtPScript": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "AvlblVrtlMmry": {
+      "Adequate____1Mb_": "Adequate_1Mb",
+      "Inadequate____1_Mb_": "Inadequate_1_Mb"
+    },
+    "CblPrtHrdwrOK": {
+      "Operational": "Operational",
+      "Not_Operational": "Not_Operational"
+    },
+    "PrtMem": {
+      "Greater_than_2_Mb": "Greater_than_2_Mb",
+      "Less_than_2Mb": "Less_than_2Mb"
+    },
+    "PgOrnttnOK": {
+      "Correct": "Correct",
+      "Incorrect": "Incorrect"
+    },
+    "PrntngArOK": {
+      "Correct": "Correct",
+      "Incorrect": "Incorrect"
+    },
+    "CmpltPgPrntd": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "DSApplctn": {
+      "DOS": "DOS",
+      "Windows": "Windows"
+    },
+    "PrtCbl": {
+      "Connected": "Connected",
+      "Loose": "Loose"
+    },
+    "PrtPort": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "DS_LCLOK": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrtPath": {
+      "Correct": "Correct",
+      "Incorrect": "Incorrect"
+    },
+    "PrtMpTPth": {
+      "Correct": "Correct",
+      "Incorrect": "Incorrect"
+    },
+    "NtwrkCnfg": {
+      "Correct": "Correct",
+      "Incorrect": "Incorrect"
+    },
+    "PTROFFLINE": {
+      "Online": "Online",
+      "Offline": "Offline"
+    },
+    "DS_NTOK": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrntPrcssTm": {
+      "Fast_Enough": "Fast_Enough",
+      "Too_Long": "Too_Long"
+    },
+    "DeskPrntSpd": {
+      "OK": "OK",
+      "Too_Slow": "Too_Slow"
+    },
+    "DrvOK": {
+      "Reinstalled": "Reinstalled",
+      "Corrupt": "Corrupt"
+    },
+    "DrvSet": {
+      "Correct": "Correct",
+      "Incorrect": "Incorrect"
+    },
+    "DskLocal": {
+      "Greater_than_2_Mb": "Greater_than_2_Mb",
+      "Less_than_2_Mb": "Less_than_2_Mb"
+    },
+    "PrtThread": {
+      "OK": "OK",
+      "Corrupt_Buggy": "Corrupt_Buggy"
+    },
+    "EMFOK": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "EPSGrphc": {
+      "No____TIF___WMF___BMP_": "No_TIF_WMF_BMP",
+      "Yes____EPS_": "Yes_EPS"
+    },
+    "FllCrrptdBffr": {
+      "Intact__not_Corrupt_": "Intact_not_Corrupt",
+      "Full_or_Corrupt": "Full_or_Corrupt"
+    },
+    "FntInstlltn": {
+      "Verified": "Verified",
+      "Faulty": "Faulty"
+    },
+    "GDIIN": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrtDriver": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "GDIOUT": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "NetPrint": {
+      "No__Local_printer_": "No_Local_printer",
+      "Yes__Network_printer_": "Yes_Network_printer"
+    },
+    "LclGrbld": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "NtGrbld": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "GrbldOtpt": {
+      "No": "No",
+      "Yes": "Yes"
+    },
+    "GrbldPS": {
+      "No": "No",
+      "Yes": "Yes"
+    },
+    "GrphcsRltdDrvrSttngs": {
+      "Correct": "Correct",
+      "Incorrect": "Incorrect"
+    },
+    "HrglssDrtnAftrPrnt": {
+      "Fast_Enough": "Fast_Enough",
+      "Too_Long": "Too_Long"
+    },
+    "IncmpltPS": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "LclOK": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "NetOK": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "NnPSGrphc": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "ScrnFntNtPrntrFnt": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "NnTTOK": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrtQueue": {
+      "Short": "Short",
+      "Long": "Long"
+    },
+    "NtSpd": {
+      "OK": "OK",
+      "Slow": "Slow"
+    },
+    "PrtDataOut": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PC2PRT": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PSERRMEM": {
+      "No_Error": "No_Error",
+      "Low_Memory": "Low_Memory"
+    },
+    "PSGRAPHIC": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrntrAccptsTrtyp": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrtData": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Problem1": {
+      "Normal_Output": "Normal_Output",
+      "No_Output": "No_Output"
+    },
+    "Problem2": {
+      "OK": "OK",
+      "Too_Long": "Too_Long"
+    },
+    "Problem3": {
+      "No": "No",
+      "Yes": "Yes"
+    },
+    "Problem4": {
+      "No": "No",
+      "Yes": "Yes"
+    },
+    "TrTypFnts": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "TTOK": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "Problem5": {
+      "No": "No",
+      "Yes": "Yes"
+    },
+    "Problem6": {
+      "No": "No",
+      "Yes": "Yes"
+    },
+    "PrtOn": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrtPaper": {
+      "Has_Paper": "Has_Paper",
+      "No_Paper": "No_Paper"
+    },
+    "PrtTimeOut": {
+      "Long_Enough": "Long_Enough",
+      "Too_Short": "Too_Short"
+    },
+    "TnrSpply": {
+      "Adequate": "Adequate",
+      "Low": "Low"
+    },
+    "PrtSel": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrtFile": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "PrtIcon": {
+      "Normal": "Normal",
+      "Grayed_Out": "Grayed_Out"
+    },
+    "PrtStatMem": {
+      "No_Error": "No_Error",
+      "Out_of_Memory": "Out_of_Memory"
+    },
+    "PrtStatOff": {
+      "No_Error": "No_Error",
+      "OFFLINE__OFF": "OFFLINE_OFF"
+    },
+    "PrtStatPaper": {
+      "No_Error": "No_Error",
+      "Jam__Out__Bin_Full": "Jam_Out_Bin_Full"
+    },
+    "PrtStatToner": {
+      "No_Error": "No_Error",
+      "Low__None": "Low_None"
+    },
+    "REPEAT": {
+      "Yes__Always_the_Same_": "Yes_Always_the_Same",
+      "No__Different_Each_Time_": "No_Different_Each_Time"
+    },
+    "TstpsTxt": {
+      "x_1_Mb_Available_VM": "x_1_Mb_Available_VM",
+      "x_1_Mb_Available_VM2": "x_1_Mb_Available_VM2"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

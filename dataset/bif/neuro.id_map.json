@@ -1,0 +1,1347 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/very_large/neuro.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/neuro.bif",
+  "node_ids": {
+    "Injury C1-C2 region": "Injury_C1_C2_region",
+    "Injury C2-C3 region": "Injury_C2_C3_region",
+    "Injury C3-C4 region": "Injury_C3_C4_region",
+    "Injury C4-C5 region": "Injury_C4_C5_region",
+    "Injury C5-C6 region": "Injury_C5_C6_region",
+    "Injury C6-C7 region": "Injury_C6_C7_region",
+    "Injury C7-C8 region": "Injury_C7_C8_region",
+    "Injury C8-T1 region": "Injury_C8_T1_region",
+    "Injury L1-L2 region": "Injury_L1_L2_region",
+    "Injury L2-L3 region": "Injury_L2_L3_region",
+    "Injury L3-L4 region": "Injury_L3_L4_region",
+    "Injury L4-L5 region": "Injury_L4_L5_region",
+    "Injury L5-S1 region": "Injury_L5_S1_region",
+    "Injury S1-S2 region": "Injury_S1_S2_region",
+    "Injury T1-T2 region": "Injury_T1_T2_region",
+    "Injury T10-T11 region": "Injury_T10_T11_region",
+    "Injury T11-T12 region": "Injury_T11_T12_region",
+    "Injury T12-L1 region": "Injury_T12_L1_region",
+    "Injury T2-T3 region": "Injury_T2_T3_region",
+    "Injury T3-T4 region": "Injury_T3_T4_region",
+    "Injury T4-T5 region": "Injury_T4_T5_region",
+    "Injury T5-T6 region": "Injury_T5_T6_region",
+    "Injury T6-T7 region": "Injury_T6_T7_region",
+    "Injury T7-T8 region": "Injury_T7_T8_region",
+    "Injury T8-T9 region": "Injury_T8_T9_region",
+    "Injury T9-T10 region": "Injury_T9_T10_region",
+    "Craniocervical joint injury": "Craniocervical_joint_injury",
+    "Left C2 radiculopathy": "Left_C2_radiculopathy",
+    "Right C2 radiculopathy": "Right_C2_radiculopathy",
+    "Left C3 radiculopathy": "Left_C3_radiculopathy",
+    "Right C3 radiculopathy": "Right_C3_radiculopathy",
+    "Left C4 radiculopathy": "Left_C4_radiculopathy",
+    "Right C4 radiculopathy": "Right_C4_radiculopathy",
+    "Left C5 radiculopathy": "Left_C5_radiculopathy",
+    "Right C5 radiculopathy": "Right_C5_radiculopathy",
+    "Left C6 radiculopathy": "Left_C6_radiculopathy",
+    "Right C6 radiculopathy": "Right_C6_radiculopathy",
+    "Left C7 radiculopathy": "Left_C7_radiculopathy",
+    "Right C7 radiculopathy": "Right_C7_radiculopathy",
+    "Left C8 radiculopathy": "Left_C8_radiculopathy",
+    "Right C8 radiculopathy": "Right_C8_radiculopathy",
+    "Left T1 radiculopathy": "Left_T1_radiculopathy",
+    "Right T1 radiculopathy": "Right_T1_radiculopathy",
+    "Left T2 radiculopathy": "Left_T2_radiculopathy",
+    "Right T2 radiculopathy": "Right_T2_radiculopathy",
+    "Left T3 radiculopathy": "Left_T3_radiculopathy",
+    "Right T3 radiculopathy": "Right_T3_radiculopathy",
+    "Left T4 radiculopathy": "Left_T4_radiculopathy",
+    "Right T4 radiculopathy": "Right_T4_radiculopathy",
+    "Left T5 radiculopathy": "Left_T5_radiculopathy",
+    "Right T5 radiculopathy": "Right_T5_radiculopathy",
+    "Left T6 radiculopathy": "Left_T6_radiculopathy",
+    "Right T6 radiculopathy": "Right_T6_radiculopathy",
+    "Left T7 radiculopathy": "Left_T7_radiculopathy",
+    "Right T7 radiculopathy": "Right_T7_radiculopathy",
+    "Left T8 radiculopathy": "Left_T8_radiculopathy",
+    "Right T8 radiculopathy": "Right_T8_radiculopathy",
+    "Left T9 radiculopathy": "Left_T9_radiculopathy",
+    "Right T9 radiculopathy": "Right_T9_radiculopathy",
+    "Left T10 radiculopathy": "Left_T10_radiculopathy",
+    "Right T10 radiculopathy": "Right_T10_radiculopathy",
+    "Left T11 radiculopathy": "Left_T11_radiculopathy",
+    "Right T11 radiculopathy": "Right_T11_radiculopathy",
+    "Left T12 radiculopathy": "Left_T12_radiculopathy",
+    "Right T12 radiculopathy": "Right_T12_radiculopathy",
+    "Left L1 radiculopathy": "Left_L1_radiculopathy",
+    "Right L1 radiculopathy": "Right_L1_radiculopathy",
+    "Left L2 radiculopathy": "Left_L2_radiculopathy",
+    "Right L2 radiculopathy": "Right_L2_radiculopathy",
+    "Left L3 radiculopathy": "Left_L3_radiculopathy",
+    "Right L3 radiculopathy": "Right_L3_radiculopathy",
+    "Left L4 radiculopathy": "Left_L4_radiculopathy",
+    "Right L4 radiculopathy": "Right_L4_radiculopathy",
+    "Left L5 radiculopathy": "Left_L5_radiculopathy",
+    "Right L5 radiculopathy": "Right_L5_radiculopathy",
+    "Left S1 radiculopathy": "Left_S1_radiculopathy",
+    "Right S1 radiculopathy": "Right_S1_radiculopathy",
+    "Left S2 radiculopathy": "Left_S2_radiculopathy",
+    "Right S2 radiculopathy": "Right_S2_radiculopathy",
+    "Irritable bowel syndrome": "Irritable_bowel_syndrome",
+    "Left neck problems": "Left_neck_problems",
+    "Neck pain": "Neck_pain",
+    "Right neck pain": "Right_neck_pain",
+    "Left tinnitus": "Left_tinnitus",
+    "Left eye problems": "Left_eye_problems",
+    "Left ear problems": "Left_ear_problems",
+    "Right tinnitus": "Right_tinnitus",
+    "Right eye problems": "Right_eye_problems",
+    "Right ear problems": "Right_ear_problems",
+    "Headache": "Headache",
+    "Left jaw problems": "Left_jaw_problems",
+    "Left forehead headache": "Left_forehead_headache",
+    "Mouth problems": "Mouth_problems",
+    "Forehead headache": "Forehead_headache",
+    "Right forehead headache": "Right_forehead_headache",
+    "Right Patellofemoral syndrome": "Right_Patellofemoral_syndrome",
+    "Pharyngeal discomfort": "Pharyngeal_discomfort",
+    "Right jaw problems": "Right_jaw_problems",
+    "Back headache": "Back_headache",
+    "Right back headache": "Right_back_headache",
+    "Left collarbone pain": "Left_collarbone_pain",
+    "Right collarbone pain": "Right_collarbone_pain",
+    "Central chest pain": "Central_chest_pain",
+    "Left central chest pain": "Left_central_chest_pain",
+    "Left central chest disorders": "Left_central_chest_disorders",
+    "Right front shoulder issues": "Right_front_shoulder_issues",
+    "Left shoulder impingement": "Left_shoulder_impingement",
+    "Right shoulder impingement": "Right_shoulder_impingement",
+    "Left shoulder issues": "Left_shoulder_issues",
+    "Left shoulder trouble": "Left_shoulder_trouble",
+    "Right shoulder issues": "Right_shoulder_issues",
+    "Right shoulder trouble": "Right_shoulder_trouble",
+    "Left upper arm issues": "Left_upper_arm_issues",
+    "Left upper elbow pain": "Left_upper_elbow_pain",
+    "Inter-scapular problems": "Inter_scapular_problems",
+    "Left inter-scapular issues": "Left_inter_scapular_issues",
+    "Right inter-scapular issues": "Right_inter_scapular_issues",
+    "Left lateral elbow issues": "Left_lateral_elbow_issues",
+    "Left lateral arm issues": "Left_lateral_arm_issues",
+    "Right lateral elbow issues": "Right_lateral_elbow_issues",
+    "Left elbow issues": "Left_elbow_issues",
+    "Right elbow issues": "Right_elbow_issues",
+    "Left arm issues": "Left_arm_issues",
+    "Left thumb issues": "Left_thumb_issues",
+    "Right thumb issues": "Right_thumb_issues",
+    "Left wrist issues": "Left_wrist_issues",
+    "Right wrist issues": "Right_wrist_issues",
+    "Left forearm issues": "Left_forearm_issues",
+    "Right forearm issues": "Right_forearm_issues",
+    "Left hand issues": "Left_hand_issues",
+    "Right hand issues": "Right_hand_issues",
+    "Left arm fold issues": "Left_arm_fold_issues",
+    "Right arm issues": "Right_arm_issues",
+    "Right arm fold issues": "Right_arm_fold_issues",
+    "Left medial elbow issues": "Left_medial_elbow_issues",
+    "Right medial elbow issues": "Right_medial_elbow_issues",
+    "Left finger issues": "Left_finger_issues",
+    "Right finger issues": "Right_finger_issues",
+    "Left little finger issues": "Left_little_finger_issues",
+    "Right little finger issues": "Right_little_finger_issues",
+    "Left groin issues": "Left_groin_issues",
+    "Left medial groin issues": "Left_medial_groin_issues",
+    "Left lateral groin issues": "Left_lateral_groin_issues",
+    "Central groin issues": "Central_groin_issues",
+    "Right lateral groin issues": "Right_lateral_groin_issues",
+    "Right groin issues": "Right_groin_issues",
+    "Left adductor tendinopathy": "Left_adductor_tendinopathy",
+    "Right adductor tendinopathy": "Right_adductor_tendinopathy",
+    "Left hip issues": "Left_hip_issues",
+    "Left back headache": "Left_back_headache",
+    "Back issues": "Back_issues",
+    "Left lower back pain": "Left_lower_back_pain",
+    "Lower back pain": "Lower_back_pain",
+    "Right lower back pain": "Right_lower_back_pain",
+    "Left front thigh issues": "Left_front_thigh_issues",
+    "Right front thigh issues": "Right_front_thigh_issues",
+    "Right thigh issues": "Right_thigh_issues",
+    "Left leg issues": "Left_leg_issues",
+    "Left thigh issues": "Left_thigh_issues",
+    "Right leg issues": "Right_leg_issues",
+    "Right medial calf issues": "Right_medial_calf_issues",
+    "Left Patellofemoral syndrome": "Left_Patellofemoral_syndrome",
+    "Left iliac crest issues": "Left_iliac_crest_issues",
+    "Right hip issues": "Right_hip_issues",
+    "Right iliac crest issues": "Right_iliac_crest_issues",
+    "Left medial knee issues": "Left_medial_knee_issues",
+    "Left front knee issues": "Left_front_knee_issues",
+    "Right medial knee issues": "Right_medial_knee_issues",
+    "Right front knee issues": "Right_front_knee_issues",
+    "Left tibial periostalgia": "Left_tibial_periostalgia",
+    "Right tibial periostalgia": "Right_tibial_periostalgia",
+    "Left lateral calf issues": "Left_lateral_calf_issues",
+    "Left knee issues": "Left_knee_issues",
+    "Right knee issues": "Right_knee_issues",
+    "Left toe joint issues": "Left_toe_joint_issues",
+    "Left big toe issues": "Left_big_toe_issues",
+    "Right big toe issues": "Right_big_toe_issues",
+    "Left foot issues": "Left_foot_issues",
+    "Left ankle issues": "Left_ankle_issues",
+    "Right ankle issues": "Right_ankle_issues",
+    "Left foot arch issues": "Left_foot_arch_issues",
+    "Right foot arch issues": "Right_foot_arch_issues",
+    "Right Morton\u2019s neuroma": "Right_Morton_s_neuroma",
+    "Right toe joint issues": "Right_toe_joint_issues",
+    "Left sciatica": "Left_sciatica",
+    "Right sciatica": "Right_sciatica",
+    "Left buttock issues": "Left_buttock_issues",
+    "Left calf issues": "Left_calf_issues",
+    "Right buttock issues": "Right_buttock_issues",
+    "Left toe issues": "Left_toe_issues",
+    "Right foot issues": "Right_foot_issues",
+    "Right toe issues": "Right_toe_issues",
+    "Right calf issues": "Right_calf_issues",
+    "Right dorsal knee issues": "Right_dorsal_knee_issues",
+    "Left dorsal knee issues": "Left_dorsal_knee_issues",
+    "Left lateral knee issues": "Left_lateral_knee_issues",
+    "Right lateral knee issues": "Right_lateral_knee_issues",
+    "Left little toe issues": "Left_little_toe_issues",
+    "Left lateral foot issues": "Left_lateral_foot_issues",
+    "Right lateral foot issues": "Right_lateral_foot_issues",
+    "Right heel issues": "Right_heel_issues",
+    "Heel issues": "Heel_issues",
+    "Left heel issues": "Left_heel_issues",
+    "Coccyx pain": "Coccyx_pain",
+    "Left posterior thigh issues": "Left_posterior_thigh_issues",
+    "Right posterior thigh issues": "Right_posterior_thigh_issues",
+    "Left Achilles issues": "Left_Achilles_issues",
+    "Left Achilles tendinopathy": "Left_Achilles_tendinopathy",
+    "Left Achilles pain": "Left_Achilles_pain",
+    "Right Achilles issues": "Right_Achilles_issues",
+    "Right Achilles tendinopathy": "Right_Achilles_tendinopathy",
+    "Right Achilles pain": "Right_Achilles_pain",
+    "Thoracic back issues": "Thoracic_back_issues",
+    "Chest issues": "Chest_issues",
+    "Left chest issues": "Left_chest_issues",
+    "Right chest issues": "Right_chest_issues",
+    "Thoracic dysfunction": "Thoracic_dysfunction",
+    "Upper abdominal issues": "Upper_abdominal_issues",
+    "Lateral abdominal issues": "Lateral_abdominal_issues",
+    "Abdominal issues": "Abdominal_issues",
+    "Left lower abdominal issues": "Left_lower_abdominal_issues",
+    "Lower abdominal issues": "Lower_abdominal_issues"
+  },
+  "state_ids": {
+    "Injury C1-C2 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury C2-C3 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury C3-C4 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury C4-C5 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury C5-C6 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury C6-C7 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury C7-C8 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury C8-T1 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury L1-L2 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury L2-L3 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury L3-L4 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury L4-L5 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury L5-S1 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury S1-S2 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T1-T2 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T10-T11 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T11-T12 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T12-L1 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T2-T3 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T3-T4 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T4-T5 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T5-T6 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T6-T7 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T7-T8 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T8-T9 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Injury T9-T10 region": {
+      "false": "false",
+      "true": "true"
+    },
+    "Craniocervical joint injury": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left C2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right C2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left C3 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right C3 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left C4 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right C4 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left C5 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right C5 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left C6 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right C6 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left C7 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right C7 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left C8 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right C8 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T1 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T1 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T3 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T3 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T4 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T4 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T5 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T5 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T6 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T6 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T7 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T7 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T8 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T8 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T9 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T9 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T10 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T10 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T11 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T11 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left T12 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right T12 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left L1 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right L1 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left L2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right L2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left L3 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right L3 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left L4 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right L4 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left L5 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right L5 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left S1 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right S1 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left S2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right S2 radiculopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Irritable bowel syndrome": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left neck problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Neck pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right neck pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left tinnitus": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left eye problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left ear problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right tinnitus": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right eye problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right ear problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Headache": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left jaw problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left forehead headache": {
+      "false": "false",
+      "true": "true"
+    },
+    "Mouth problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Forehead headache": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right forehead headache": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right Patellofemoral syndrome": {
+      "false": "false",
+      "true": "true"
+    },
+    "Pharyngeal discomfort": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right jaw problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Back headache": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right back headache": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left collarbone pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right collarbone pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Central chest pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left central chest pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left central chest disorders": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right front shoulder issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left shoulder impingement": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right shoulder impingement": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left shoulder issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left shoulder trouble": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right shoulder issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right shoulder trouble": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left upper arm issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left upper elbow pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Inter-scapular problems": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left inter-scapular issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right inter-scapular issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lateral elbow issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lateral arm issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right lateral elbow issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left elbow issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right elbow issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left arm issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left thumb issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right thumb issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left wrist issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right wrist issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left forearm issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right forearm issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left hand issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right hand issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left arm fold issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right arm issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right arm fold issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left medial elbow issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right medial elbow issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left finger issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right finger issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left little finger issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right little finger issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left groin issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left medial groin issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lateral groin issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Central groin issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right lateral groin issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right groin issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left adductor tendinopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right adductor tendinopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left hip issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left back headache": {
+      "false": "false",
+      "true": "true"
+    },
+    "Back issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lower back pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Lower back pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right lower back pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left front thigh issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right front thigh issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right thigh issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left leg issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left thigh issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right leg issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right medial calf issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left Patellofemoral syndrome": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left iliac crest issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right hip issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right iliac crest issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left medial knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left front knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right medial knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right front knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left tibial periostalgia": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right tibial periostalgia": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lateral calf issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left toe joint issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left big toe issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right big toe issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left foot issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left ankle issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right ankle issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left foot arch issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right foot arch issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right Morton\u2019s neuroma": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right toe joint issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left sciatica": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right sciatica": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left buttock issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left calf issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right buttock issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left toe issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right foot issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right toe issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right calf issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right dorsal knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left dorsal knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lateral knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right lateral knee issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left little toe issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lateral foot issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right lateral foot issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right heel issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Heel issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left heel issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Coccyx pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left posterior thigh issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right posterior thigh issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left Achilles issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left Achilles tendinopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left Achilles pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right Achilles issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right Achilles tendinopathy": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right Achilles pain": {
+      "false": "false",
+      "true": "true"
+    },
+    "Thoracic back issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Chest issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left chest issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Right chest issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Thoracic dysfunction": {
+      "false": "false",
+      "true": "true"
+    },
+    "Upper abdominal issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Lateral abdominal issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Abdominal issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Left lower abdominal issues": {
+      "false": "false",
+      "true": "true"
+    },
+    "Lower abdominal issues": {
+      "false": "false",
+      "true": "true"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [
+    "Injury C1-C2 region",
+    "Injury C2-C3 region",
+    "Injury C3-C4 region",
+    "Injury C4-C5 region",
+    "Injury C5-C6 region",
+    "Injury C6-C7 region",
+    "Injury C7-C8 region",
+    "Injury C8-T1 region",
+    "Injury L1-L2 region",
+    "Injury L2-L3 region",
+    "Injury L3-L4 region",
+    "Injury L4-L5 region",
+    "Injury L5-S1 region",
+    "Injury S1-S2 region",
+    "Injury T1-T2 region",
+    "Injury T10-T11 region",
+    "Injury T11-T12 region",
+    "Injury T12-L1 region",
+    "Injury T2-T3 region",
+    "Injury T3-T4 region",
+    "Injury T4-T5 region",
+    "Injury T5-T6 region",
+    "Injury T6-T7 region",
+    "Injury T7-T8 region",
+    "Injury T8-T9 region",
+    "Injury T9-T10 region",
+    "Craniocervical joint injury",
+    "Left C2 radiculopathy",
+    "Right C2 radiculopathy",
+    "Left C3 radiculopathy",
+    "Right C3 radiculopathy",
+    "Left C4 radiculopathy",
+    "Right C4 radiculopathy",
+    "Left C5 radiculopathy",
+    "Right C5 radiculopathy",
+    "Left C6 radiculopathy",
+    "Right C6 radiculopathy",
+    "Left C7 radiculopathy",
+    "Right C7 radiculopathy",
+    "Left C8 radiculopathy",
+    "Right C8 radiculopathy",
+    "Left T1 radiculopathy",
+    "Right T1 radiculopathy",
+    "Left T2 radiculopathy",
+    "Right T2 radiculopathy",
+    "Left T3 radiculopathy",
+    "Right T3 radiculopathy",
+    "Left T4 radiculopathy",
+    "Right T4 radiculopathy",
+    "Left T5 radiculopathy",
+    "Right T5 radiculopathy",
+    "Left T6 radiculopathy",
+    "Right T6 radiculopathy",
+    "Left T7 radiculopathy",
+    "Right T7 radiculopathy",
+    "Left T8 radiculopathy",
+    "Right T8 radiculopathy",
+    "Left T9 radiculopathy",
+    "Right T9 radiculopathy",
+    "Left T10 radiculopathy",
+    "Right T10 radiculopathy",
+    "Left T11 radiculopathy",
+    "Right T11 radiculopathy",
+    "Left T12 radiculopathy",
+    "Right T12 radiculopathy",
+    "Left L1 radiculopathy",
+    "Right L1 radiculopathy",
+    "Left L2 radiculopathy",
+    "Right L2 radiculopathy",
+    "Left L3 radiculopathy",
+    "Right L3 radiculopathy",
+    "Left L4 radiculopathy",
+    "Right L4 radiculopathy",
+    "Left L5 radiculopathy",
+    "Right L5 radiculopathy",
+    "Left S1 radiculopathy",
+    "Right S1 radiculopathy",
+    "Left S2 radiculopathy",
+    "Right S2 radiculopathy",
+    "Irritable bowel syndrome",
+    "Left neck problems",
+    "Neck pain",
+    "Right neck pain",
+    "Left tinnitus",
+    "Left eye problems",
+    "Left ear problems",
+    "Right tinnitus",
+    "Right eye problems",
+    "Right ear problems",
+    "Headache",
+    "Left jaw problems",
+    "Left forehead headache",
+    "Mouth problems",
+    "Forehead headache",
+    "Right forehead headache",
+    "Right Patellofemoral syndrome",
+    "Pharyngeal discomfort",
+    "Right jaw problems",
+    "Back headache",
+    "Right back headache",
+    "Left collarbone pain",
+    "Right collarbone pain",
+    "Central chest pain",
+    "Left central chest pain",
+    "Left central chest disorders",
+    "Right front shoulder issues",
+    "Left shoulder impingement",
+    "Right shoulder impingement",
+    "Left shoulder issues",
+    "Left shoulder trouble",
+    "Right shoulder issues",
+    "Right shoulder trouble",
+    "Left upper arm issues",
+    "Left upper elbow pain",
+    "Inter-scapular problems",
+    "Left inter-scapular issues",
+    "Right inter-scapular issues",
+    "Left lateral elbow issues",
+    "Left lateral arm issues",
+    "Right lateral elbow issues",
+    "Left elbow issues",
+    "Right elbow issues",
+    "Left arm issues",
+    "Left thumb issues",
+    "Right thumb issues",
+    "Left wrist issues",
+    "Right wrist issues",
+    "Left forearm issues",
+    "Right forearm issues",
+    "Left hand issues",
+    "Right hand issues",
+    "Left arm fold issues",
+    "Right arm issues",
+    "Right arm fold issues",
+    "Left medial elbow issues",
+    "Right medial elbow issues",
+    "Left finger issues",
+    "Right finger issues",
+    "Left little finger issues",
+    "Right little finger issues",
+    "Left groin issues",
+    "Left medial groin issues",
+    "Left lateral groin issues",
+    "Central groin issues",
+    "Right lateral groin issues",
+    "Right groin issues",
+    "Left adductor tendinopathy",
+    "Right adductor tendinopathy",
+    "Left hip issues",
+    "Left back headache",
+    "Back issues",
+    "Left lower back pain",
+    "Lower back pain",
+    "Right lower back pain",
+    "Left front thigh issues",
+    "Right front thigh issues",
+    "Right thigh issues",
+    "Left leg issues",
+    "Left thigh issues",
+    "Right leg issues",
+    "Right medial calf issues",
+    "Left Patellofemoral syndrome",
+    "Left iliac crest issues",
+    "Right hip issues",
+    "Right iliac crest issues",
+    "Left medial knee issues",
+    "Left front knee issues",
+    "Right medial knee issues",
+    "Right front knee issues",
+    "Left tibial periostalgia",
+    "Right tibial periostalgia",
+    "Left lateral calf issues",
+    "Left knee issues",
+    "Right knee issues",
+    "Left toe joint issues",
+    "Left big toe issues",
+    "Right big toe issues",
+    "Left foot issues",
+    "Left ankle issues",
+    "Right ankle issues",
+    "Left foot arch issues",
+    "Right foot arch issues",
+    "Right Morton\u2019s neuroma",
+    "Right toe joint issues",
+    "Left sciatica",
+    "Right sciatica",
+    "Left buttock issues",
+    "Left calf issues",
+    "Right buttock issues",
+    "Left toe issues",
+    "Right foot issues",
+    "Right toe issues",
+    "Right calf issues",
+    "Right dorsal knee issues",
+    "Left dorsal knee issues",
+    "Left lateral knee issues",
+    "Right lateral knee issues",
+    "Left little toe issues",
+    "Left lateral foot issues",
+    "Right lateral foot issues",
+    "Right heel issues",
+    "Heel issues",
+    "Left heel issues",
+    "Coccyx pain",
+    "Left posterior thigh issues",
+    "Right posterior thigh issues",
+    "Left Achilles issues",
+    "Left Achilles tendinopathy",
+    "Left Achilles pain",
+    "Right Achilles issues",
+    "Right Achilles tendinopathy",
+    "Right Achilles pain",
+    "Thoracic back issues",
+    "Chest issues",
+    "Left chest issues",
+    "Right chest issues",
+    "Thoracic dysfunction",
+    "Upper abdominal issues",
+    "Lateral abdominal issues",
+    "Abdominal issues",
+    "Left lower abdominal issues",
+    "Lower abdominal issues"
+  ],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

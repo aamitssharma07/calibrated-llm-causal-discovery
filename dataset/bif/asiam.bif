@@ -1,0 +1,78 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/asiam.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network asiam {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/asiam.json";
+  property "source_paper=Local Computation with Probabilities on Graphical Structures and their Application to Expert Systems (with discussion).";
+  property "source_website=https://www.bnlearn.com/bnrepository/discrete-small.html#asia";
+}
+
+variable asia {
+  type discrete [ 2 ] { false, true };
+  property "original_name=asia";
+  property "description=The patient has recently travelled to Asian country";
+}
+
+variable tub {
+  type discrete [ 2 ] { false, true };
+  property "original_name=tub";
+  property "description=The patient has tuberculosis";
+}
+
+variable smoke {
+  type discrete [ 2 ] { false, true };
+  property "original_name=smoke";
+  property "description=The patient is a smoker";
+}
+
+variable lung {
+  type discrete [ 2 ] { false, true };
+  property "original_name=lung";
+  property "description=The patient has lung cancer";
+}
+
+variable bronc {
+  type discrete [ 2 ] { false, true };
+  property "original_name=bronc";
+  property "description=The patient has bronchitis";
+}
+
+variable xray {
+  type discrete [ 2 ] { false, true };
+  property "original_name=xray";
+  property "description=The patient has an abnormal X-ray";
+}
+
+variable dysp {
+  type discrete [ 2 ] { false, true };
+  property "original_name=dysp";
+  property "description=The patient has dyspnoea";
+}
+
+probability ( asia ) {
+  table 0.5, 0.5;
+}
+
+probability ( tub | asia ) {
+  default 0.5, 0.5;
+}
+
+probability ( smoke ) {
+  table 0.5, 0.5;
+}
+
+probability ( lung | smoke ) {
+  default 0.5, 0.5;
+}
+
+probability ( bronc | smoke ) {
+  default 0.5, 0.5;
+}
+
+probability ( xray | tub, lung ) {
+  default 0.5, 0.5;
+}
+
+probability ( dysp | tub, lung, bronc ) {
+  default 0.5, 0.5;
+}

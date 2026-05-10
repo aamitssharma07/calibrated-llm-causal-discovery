@@ -1,0 +1,397 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/medium/coal_gasifier_risk.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network coal_gasifier_risk {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/medium/coal_gasifier_risk.json";
+  property "source_paper=Failure Risk Assessment of Coal Gasifier Based on the Integration of Bayesian Network and Trapezoidal Intuitionistic Fuzzy Number-Based Similarity Aggregation Method (TpIFN-SAM)";
+}
+
+variable T {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=T";
+  property "description=Gasifier failure";
+}
+
+variable T1 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=T1";
+  property "description=Gasifier abnormality";
+}
+
+variable T2 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=T2";
+  property "description=Corrosion failure";
+}
+
+variable T3 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=T3";
+  property "description=Human organization factors";
+}
+
+variable I1 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I1";
+  property "description=Pressure fluctuation";
+}
+
+variable I2 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I2";
+  property "description=Abnormal liquid level";
+}
+
+variable I3 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I3";
+  property "description=Abnormal temperature";
+}
+
+variable I4 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I4";
+  property "description=Too-high temperature";
+}
+
+variable I5 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I5";
+  property "description=Too-low temperature";
+}
+
+variable I6 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I6";
+  property "description=Internal corrosion";
+}
+
+variable I7 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I7";
+  property "description=Medium content";
+}
+
+variable I8 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I8";
+  property "description=External corrosion";
+}
+
+variable I9 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=I9";
+  property "description=Unintentional destruction";
+}
+
+variable X1 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X1";
+  property "description=Slag opening blocked by large pieces of slag";
+}
+
+variable X2 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X2";
+  property "description=Slag opening blocked by molten furnace bricks";
+}
+
+variable X3 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X3";
+  property "description=Low liquid level in quench chamber";
+}
+
+variable X4 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X4";
+  property "description=Cracking in the quench ring or vertical pipe";
+}
+
+variable X5 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X5";
+  property "description=Abnormal flow rate of quench water";
+}
+
+variable X6 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X6";
+  property "description=Abnormal flow rate of coal water";
+}
+
+variable X7 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X7";
+  property "description=Leakage of drain valve of quench water";
+}
+
+variable X8 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X8";
+  property "description=Liquid-level gauge damaged by blockage";
+}
+
+variable X9 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X9";
+  property "description=High oxygen-flow rate";
+}
+
+variable X10 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X10";
+  property "description=Low flow rate of coal slurry";
+}
+
+variable X11 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X11";
+  property "description=Low concentration of coal slurry";
+}
+
+variable X12 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X12";
+  property "description=Burner damaged";
+}
+
+variable X13 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X13";
+  property "description=Temperature sensor damaged";
+}
+
+variable X14 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X14";
+  property "description=Low oxygen-flow rate";
+}
+
+variable X15 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X15";
+  property "description=High flow rate of coal slurry";
+}
+
+variable X16 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X16";
+  property "description=High concentration of coal slurry";
+}
+
+variable X18 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X18";
+  property "description=High H2S content";
+}
+
+variable X19 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X19";
+  property "description=High CO2content";
+}
+
+variable X20 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X20";
+  property "description=High H2O content";
+}
+
+variable X21 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X21";
+  property "description=High flow rate";
+}
+
+variable X22 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X22";
+  property "description=Anti-corrosion layer damaged";
+}
+
+variable X23 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X23";
+  property "description=Insulation layer damaged";
+}
+
+variable X24 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X24";
+  property "description=Pre-job training is not up to standard";
+}
+
+variable X25 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X25";
+  property "description=Improper operation";
+}
+
+variable X26 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X26";
+  property "description=Unattended (unsafe supervision)";
+}
+
+variable X27 {
+  type discrete [ 2 ] { Occur, No };
+  property "original_name=X27";
+  property "description=Deliberate destruction";
+}
+
+probability ( T | T1, T3, T2 ) {
+  default 0.5, 0.5;
+}
+
+probability ( T1 | I1, I2, I3 ) {
+  default 0.5, 0.5;
+}
+
+probability ( T2 | I6, I8 ) {
+  default 0.5, 0.5;
+}
+
+probability ( T3 | X27, I9 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I1 | X1, X2, X3, X4 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I2 | X5, X6, X7, X8 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I3 | I4, I5 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I4 | X9, X10, X11, X12, X13 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I5 | X13, X14, X15, X16 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I6 | X21, I7 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I7 | X18, X19, X20 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I8 | X22, X23 ) {
+  default 0.5, 0.5;
+}
+
+probability ( I9 | X24, X25, X26 ) {
+  default 0.5, 0.5;
+}
+
+probability ( X1 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X2 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X3 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X4 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X5 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X6 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X7 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X8 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X9 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X10 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X11 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X12 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X13 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X14 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X15 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X16 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X18 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X19 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X20 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X21 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X22 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X23 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X24 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X25 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X26 ) {
+  table 0.5, 0.5;
+}
+
+probability ( X27 ) {
+  table 0.5, 0.5;
+}

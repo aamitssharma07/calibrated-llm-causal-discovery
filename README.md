@@ -77,6 +77,91 @@ models:
 The dummy dataset has two ordered pairs, so each model/prompt combination writes
 two rows.
 
+## Dataset Inputs
+
+Each dataset JSON provides three pieces of information that matter directly to
+the LLM:
+
+- a short natural-language **domain context**
+- a dictionary of **variable names and definitions**
+- a ground-truth directed **edge list**
+
+In JSON form, the main fields look like:
+
+```json
+{
+  "BN_IDEA_EXPLANATION": "domain-level description of the system",
+  "short2clear_nodes_dict": {
+    "A": "definition of variable A",
+    "B": "definition of variable B"
+  },
+  "structure": [
+    ["A", "B"]
+  ]
+}
+```
+
+At inference time, each prompt is built from:
+
+- the dataset context from `BN_IDEA_EXPLANATION`
+- the variable names `A` and `B`
+- the variable definitions from `short2clear_nodes_dict`
+
+The model never sees the ground-truth graph directly. The graph is used only to
+label whether `A -> B` is a true direct edge.
+
+### Active Benchmark Datasets
+
+The current benchmark covers multiple domains and graph sizes:
+
+- `river_status`: ecological quality of rivers and streams
+- `covid`: risks and benefits of the AstraZeneca COVID-19 vaccine
+- `coal_gasifier_risk`: industrial coal gasifier failure and risk analysis
+- `hepar2`: diagnosis of liver disorders
+- `munin1`: electromyography assistance and neuromuscular diagnosis
+
+Other JSON datasets are also stored under `dataset/`, but only the files listed
+in `config.yaml` are used in a run.
+
+## Dataset Preprocessing
+
+There are two light preprocessing choices in this project.
+
+### 1. Remove explicit Bayesian-network wording from context
+
+[dataset.py](/home/akumar3/ResearchProjects/CausalDiscovery/dataset.py)
+normalizes the dataset context before prompting the LLM. In particular, it
+replaces terms such as `Bayesian Network`, `Bayesian Networks`, and `BN` with a
+more generic phrase like `system`.
+
+The reason is simple: we want the model to reason from the domain description
+and variable definitions, not from a strong hint that the source object is
+already a graphical causal model. This reduces leakage from dataset metadata
+into the causal-edge classification task.
+
+### 2. Exclude Gaussian-style benchmarks from the main study
+
+The main benchmark is focused on datasets where variables have interpretable
+natural-language meanings and can be presented cleanly as pairwise causal
+questions.
+
+Purely Gaussian or primarily continuous covariance-style benchmarks are not part
+of the main experimental set. The reason is that this project asks LLMs to make
+direct edge judgments from **context plus variable definitions**, not from raw
+numeric distributions or linear-Gaussian assumptions. Excluding those datasets
+keeps the benchmark aligned with the central research question:
+
+```text
+Can an LLM infer direct causal structure from semantic descriptions of variables
+and domain context?
+```
+
+So in short:
+
+- the code preprocesses context text to remove explicit Bayesian-network cues
+- the benchmark curation avoids Gaussian-only datasets that are a poor match for
+  this semantic prompting setup
+
 ### Two-GPU Model Parallelism
 
 If you have two GPUs and want to run two models at the same time, enable this in

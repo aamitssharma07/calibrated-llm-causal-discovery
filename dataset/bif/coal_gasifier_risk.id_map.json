@@ -1,0 +1,209 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/medium/coal_gasifier_risk.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/coal_gasifier_risk.bif",
+  "node_ids": {
+    "T": "T",
+    "T1": "T1",
+    "T2": "T2",
+    "T3": "T3",
+    "I1": "I1",
+    "I2": "I2",
+    "I3": "I3",
+    "I4": "I4",
+    "I5": "I5",
+    "I6": "I6",
+    "I7": "I7",
+    "I8": "I8",
+    "I9": "I9",
+    "X1": "X1",
+    "X2": "X2",
+    "X3": "X3",
+    "X4": "X4",
+    "X5": "X5",
+    "X6": "X6",
+    "X7": "X7",
+    "X8": "X8",
+    "X9": "X9",
+    "X10": "X10",
+    "X11": "X11",
+    "X12": "X12",
+    "X13": "X13",
+    "X14": "X14",
+    "X15": "X15",
+    "X16": "X16",
+    "X18": "X18",
+    "X19": "X19",
+    "X20": "X20",
+    "X21": "X21",
+    "X22": "X22",
+    "X23": "X23",
+    "X24": "X24",
+    "X25": "X25",
+    "X26": "X26",
+    "X27": "X27"
+  },
+  "state_ids": {
+    "T": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "T1": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "T2": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "T3": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I1": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I2": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I3": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I4": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I5": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I6": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I7": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I8": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "I9": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X1": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X2": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X3": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X4": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X5": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X6": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X7": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X8": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X9": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X10": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X11": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X12": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X13": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X14": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X15": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X16": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X18": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X19": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X20": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X21": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X22": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X23": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X24": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X25": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X26": {
+      "Occur": "Occur",
+      "No": "No"
+    },
+    "X27": {
+      "Occur": "Occur",
+      "No": "No"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

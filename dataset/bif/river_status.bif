@@ -1,0 +1,157 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/river_status.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network river_status {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/river_status.json";
+  property "source_paper=Predicting the ecological status of rivers and streams under different climatic and socioeconomic scenarios using Bayesian Belief Networks";
+}
+
+variable Scenarios {
+  type discrete [ 7 ] { Present_Land_Use_PLU, Techno_World_2030_TW_2030, Techno_World_2060_TW_2060, Consensus_World_2030_CW_2030, Consensus_World_2060_CW_2060, Fragmented_World_2030_FW_2030, Fragmented_World_2060_FW_2060 };
+  property "original_name=Scenarios";
+  property "description=Future environmental changes";
+}
+
+variable River_slope {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=River slope";
+  property "description=River slope";
+}
+
+variable Agriculture_upstream {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=Agriculture upstream (%)";
+  property "description=Agricultural land use in upstream area";
+}
+
+variable Irrigation_upstream {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=Irrigation upstream (%)";
+  property "description=Irrigated areas influence in upstream area";
+}
+
+variable Urban_upstream {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=Urban upstream (%)";
+  property "description=Urbanized land use in upstream area";
+}
+
+variable Duration_low_flows {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=Duration low flows";
+  property "description=Time of low water";
+}
+
+variable Number_low_flows {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=Number low flows";
+  property "description=Frequency of low flows";
+}
+
+variable Flow_alteration {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=Flow alteration";
+  property "description=Changes in flow regime";
+}
+
+variable TN {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=TN";
+  property "description=Total nitrogen levels";
+}
+
+variable Temperature {
+  type discrete [ 3 ] { Low, Medium, High };
+  property "original_name=Temperature";
+  property "description=Average annual temperature";
+}
+
+variable Phytobentos_EQR {
+  type discrete [ 3 ] { Poor_Bad, Moderate, High_Good };
+  property "original_name=Phytobentos EQR";
+  property "description=Quality of phytobenthos";
+}
+
+variable Macrophytes_EQR {
+  type discrete [ 3 ] { Poor_Bad, Moderate, High_Good };
+  property "original_name=Macrophytes EQR";
+  property "description=Quality of macrophytes";
+}
+
+variable Macroinvertebrates_EQR {
+  type discrete [ 3 ] { Poor_Bad, Moderate, High_Good };
+  property "original_name=Macroinvertebrates EQR";
+  property "description=Quality of invertebrates";
+}
+
+variable Fish_EQR {
+  type discrete [ 3 ] { Poor_Bad, Moderate, High_Good };
+  property "original_name=Fish EQR";
+  property "description=Quality of fish";
+}
+
+variable Final_Ecological_Status {
+  type discrete [ 3 ] { Poor_Bad, Moderate, High_Good };
+  property "original_name=Final Ecological Status";
+  property "description=Overall ecological health";
+}
+
+probability ( Scenarios ) {
+  table 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857, 0.142857142857;
+}
+
+probability ( River_slope ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Agriculture_upstream | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Irrigation_upstream | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Urban_upstream | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Duration_low_flows | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Number_low_flows | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Flow_alteration | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( TN | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Temperature | Scenarios ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Phytobentos_EQR | River_slope, Agriculture_upstream, Urban_upstream ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Macrophytes_EQR | River_slope, Number_low_flows, TN ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Macroinvertebrates_EQR | Agriculture_upstream, Irrigation_upstream, Flow_alteration, Temperature ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Fish_EQR | Duration_low_flows, TN, Temperature ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Final_Ecological_Status | Phytobentos_EQR, Macrophytes_EQR, Macroinvertebrates_EQR, Fish_EQR ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}

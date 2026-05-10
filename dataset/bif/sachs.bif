@@ -1,0 +1,118 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/sachs.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network sachs {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/sachs.json";
+  property "source_paper=Sachs, K., Perez, O., Pe'er, D., Lauffenburger, D. A., & Nolan, G. P. (2005). Causal protein-signaling networks derived from multiparameter single-cell data. Science, 308(5721), 523-529.";
+  property "source_website=https://www.bnlearn.com/bnrepository/discrete-small.html#sachs";
+}
+
+variable Erk {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=Erk";
+  property "description=Extracellular signal-regulated kinase";
+}
+
+variable PKA {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=PKA";
+  property "description=Protein kinase A";
+}
+
+variable Akt {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=Akt";
+  property "description=Protein Kinase B";
+}
+
+variable Mek {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=Mek";
+  property "description=Mitogen-activated protein kinase kinase";
+}
+
+variable PKC {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=PKC";
+  property "description=Protein kinase C";
+}
+
+variable Jnk {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=Jnk";
+  property "description=c-Jun N-terminal kinase";
+}
+
+variable Raf {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=Raf";
+  property "description=RAF kinases";
+}
+
+variable P38 {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=P38";
+  property "description=p38 mitogen-activated protein kinases";
+}
+
+variable PIP3 {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=PIP3";
+  property "description=Phosphatidylinositol (3,4,5)-trisphosphate";
+}
+
+variable Plcg {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=Plcg";
+  property "description=Phospholipase C gamma";
+}
+
+variable PIP2 {
+  type discrete [ 3 ] { LOW, AVG, HIGH };
+  property "original_name=PIP2";
+  property "description=Phosphatidylinositol 4,5-bisphosphate";
+}
+
+probability ( Erk | Mek, PKA ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( PKA | PKC ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Akt | Erk, PKA ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Mek | PKA, PKC, Raf ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( PKC ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Jnk | PKA, PKC ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Raf | PKA, PKC ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( P38 | PKA, PKC ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( PIP3 | Plcg ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Plcg ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( PIP2 | PIP3, Plcg ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}

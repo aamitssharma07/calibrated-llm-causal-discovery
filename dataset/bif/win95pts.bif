@@ -1,0 +1,767 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/large/win95pts.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network win95pts {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/large/win95pts.json";
+  property "source_website=https://www.bnlearn.com/bnrepository/discrete-large.html#win95pts";
+}
+
+variable AppOK {
+  type discrete [ 2 ] { Correct, Incorrect_Corrupt };
+  property "original_name=AppOK";
+  property "description=Application Status";
+}
+
+variable DataFile {
+  type discrete [ 2 ] { Correct, Incorrect_Corrupt };
+  property "original_name=DataFile";
+  property "description=Application Data Files";
+}
+
+variable AppData {
+  type discrete [ 2 ] { Correct, Incorrect_or_corrupt };
+  property "original_name=AppData";
+  property "description=Application Data Integrity";
+}
+
+variable PrtSpool {
+  type discrete [ 2 ] { Enabled, Disabled };
+  property "original_name=PrtSpool";
+  property "description=Print Spooler Status";
+}
+
+variable AppDtGnTm {
+  type discrete [ 2 ] { Fast_Enough, Too_Long };
+  property "original_name=AppDtGnTm";
+  property "description=Application Data Generation Time";
+}
+
+variable PrtPScript {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtPScript";
+  property "description=PostScript Printing Enabled";
+}
+
+variable AvlblVrtlMmry {
+  type discrete [ 2 ] { Adequate_1Mb, Inadequate_1_Mb };
+  property "original_name=AvlblVrtlMmry";
+  property "description=Available Virtual Memory";
+}
+
+variable CblPrtHrdwrOK {
+  type discrete [ 2 ] { Operational, Not_Operational };
+  property "original_name=CblPrtHrdwrOK";
+  property "description=Printer Cable Hardware Status";
+}
+
+variable PrtMem {
+  type discrete [ 2 ] { Greater_than_2_Mb, Less_than_2Mb };
+  property "original_name=PrtMem";
+  property "description=Printer Memory Size";
+}
+
+variable PgOrnttnOK {
+  type discrete [ 2 ] { Correct, Incorrect };
+  property "original_name=PgOrnttnOK";
+  property "description=Page Orientation Status";
+}
+
+variable PrntngArOK {
+  type discrete [ 2 ] { Correct, Incorrect };
+  property "original_name=PrntngArOK";
+  property "description=Printing Area Configuration";
+}
+
+variable CmpltPgPrntd {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=CmpltPgPrntd";
+  property "description=Complete Page Printed Status";
+}
+
+variable DSApplctn {
+  type discrete [ 2 ] { DOS, Windows };
+  property "original_name=DSApplctn";
+  property "description=Application Type";
+}
+
+variable PrtCbl {
+  type discrete [ 2 ] { Connected, Loose };
+  property "original_name=PrtCbl";
+  property "description=Printer Cable Connection";
+}
+
+variable PrtPort {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtPort";
+  property "description=Printer Port Availability";
+}
+
+variable DS_LCLOK {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=DS_LCLOK";
+  property "description=Local Connectivity Status";
+}
+
+variable PrtPath {
+  type discrete [ 2 ] { Correct, Incorrect };
+  property "original_name=PrtPath";
+  property "description=Printer Path Configuration";
+}
+
+variable PrtMpTPth {
+  type discrete [ 2 ] { Correct, Incorrect };
+  property "original_name=PrtMpTPth";
+  property "description=Mapped Printer Path Configuration";
+}
+
+variable NtwrkCnfg {
+  type discrete [ 2 ] { Correct, Incorrect };
+  property "original_name=NtwrkCnfg";
+  property "description=Network Configuration";
+}
+
+variable PTROFFLINE {
+  type discrete [ 2 ] { Online, Offline };
+  property "original_name=PTROFFLINE";
+  property "description=Printer Online Status";
+}
+
+variable DS_NTOK {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=DS_NTOK";
+  property "description=Device Spooler Network Token";
+}
+
+variable PrntPrcssTm {
+  type discrete [ 2 ] { Fast_Enough, Too_Long };
+  property "original_name=PrntPrcssTm";
+  property "description=Printer Process Time";
+}
+
+variable DeskPrntSpd {
+  type discrete [ 2 ] { OK, Too_Slow };
+  property "original_name=DeskPrntSpd";
+  property "description=Desktop Printer Speed";
+}
+
+variable DrvOK {
+  type discrete [ 2 ] { Reinstalled, Corrupt };
+  property "original_name=DrvOK";
+  property "description=Driver Status";
+}
+
+variable DrvSet {
+  type discrete [ 2 ] { Correct, Incorrect };
+  property "original_name=DrvSet";
+  property "description=Driver Setting";
+}
+
+variable DskLocal {
+  type discrete [ 2 ] { Greater_than_2_Mb, Less_than_2_Mb };
+  property "original_name=DskLocal";
+  property "description=Disk Space Local";
+}
+
+variable PrtThread {
+  type discrete [ 2 ] { OK, Corrupt_Buggy };
+  property "original_name=PrtThread";
+  property "description=Printer Thread Status";
+}
+
+variable EMFOK {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=EMFOK";
+  property "description=Enhanced Metafile Format Status";
+}
+
+variable EPSGrphc {
+  type discrete [ 2 ] { No_TIF_WMF_BMP, Yes_EPS };
+  property "original_name=EPSGrphc";
+  property "description=EPS Graphics Support";
+}
+
+variable FllCrrptdBffr {
+  type discrete [ 2 ] { Intact_not_Corrupt, Full_or_Corrupt };
+  property "original_name=FllCrrptdBffr";
+  property "description=File Corrupted Buffer";
+}
+
+variable FntInstlltn {
+  type discrete [ 2 ] { Verified, Faulty };
+  property "original_name=FntInstlltn";
+  property "description=Font Installation";
+}
+
+variable GDIIN {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=GDIIN";
+  property "description=Graphics Device Interface Input";
+}
+
+variable PrtDriver {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtDriver";
+  property "description=Printer Driver";
+}
+
+variable GDIOUT {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=GDIOUT";
+  property "description=Graphics Device Interface Output";
+}
+
+variable NetPrint {
+  type discrete [ 2 ] { No_Local_printer, Yes_Network_printer };
+  property "original_name=NetPrint";
+  property "description=Network Printer Connection";
+}
+
+variable LclGrbld {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=LclGrbld";
+  property "description=Local Garbled Output";
+}
+
+variable NtGrbld {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=NtGrbld";
+  property "description=Network Garbled Output";
+}
+
+variable GrbldOtpt {
+  type discrete [ 2 ] { No, Yes };
+  property "original_name=GrbldOtpt";
+  property "description=Overall Garbled Output";
+}
+
+variable GrbldPS {
+  type discrete [ 2 ] { No, Yes };
+  property "original_name=GrbldPS";
+  property "description=Garbled PostScript Output";
+}
+
+variable GrphcsRltdDrvrSttngs {
+  type discrete [ 2 ] { Correct, Incorrect };
+  property "original_name=GrphcsRltdDrvrSttngs";
+  property "description=Graphics Related Driver Settings";
+}
+
+variable HrglssDrtnAftrPrnt {
+  type discrete [ 2 ] { Fast_Enough, Too_Long };
+  property "original_name=HrglssDrtnAftrPrnt";
+  property "description=Hourglass Duration After Print";
+}
+
+variable IncmpltPS {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=IncmpltPS";
+  property "description=Incomplete PostScript";
+}
+
+variable LclOK {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=LclOK";
+  property "description=Local Connection Status";
+}
+
+variable NetOK {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=NetOK";
+  property "description=Network Connection Status";
+}
+
+variable NnPSGrphc {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=NnPSGrphc";
+  property "description=Non-PostScript Graphic";
+}
+
+variable ScrnFntNtPrntrFnt {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=ScrnFntNtPrntrFnt";
+  property "description=Screen Font Not Printer Font";
+}
+
+variable NnTTOK {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=NnTTOK";
+  property "description=Non-TrueType Font OK";
+}
+
+variable PrtQueue {
+  type discrete [ 2 ] { Short, Long };
+  property "original_name=PrtQueue";
+  property "description=Print Queue Length";
+}
+
+variable NtSpd {
+  type discrete [ 2 ] { OK, Slow };
+  property "original_name=NtSpd";
+  property "description=Network Speed";
+}
+
+variable PrtDataOut {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtDataOut";
+  property "description=Printer Data Output";
+}
+
+variable PC2PRT {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PC2PRT";
+  property "description=PC to Printer Communication";
+}
+
+variable PSERRMEM {
+  type discrete [ 2 ] { No_Error, Low_Memory };
+  property "original_name=PSERRMEM";
+  property "description=PostScript Error Memory";
+}
+
+variable PSGRAPHIC {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PSGRAPHIC";
+  property "description=PostScript Graphics";
+}
+
+variable PrntrAccptsTrtyp {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrntrAccptsTrtyp";
+  property "description=Printer Accepts TrueType";
+}
+
+variable PrtData {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtData";
+  property "description=Print Data Available";
+}
+
+variable Problem1 {
+  type discrete [ 2 ] { Normal_Output, No_Output };
+  property "original_name=Problem1";
+  property "description=Primary Output Problem";
+}
+
+variable Problem2 {
+  type discrete [ 2 ] { OK, Too_Long };
+  property "original_name=Problem2";
+  property "description=Secondary Processing Problem";
+}
+
+variable Problem3 {
+  type discrete [ 2 ] { No, Yes };
+  property "original_name=Problem3";
+  property "description=Paper Jam or Stuck Paper";
+}
+
+variable Problem4 {
+  type discrete [ 2 ] { No, Yes };
+  property "original_name=Problem4";
+  property "description=Toner or Ink Low";
+}
+
+variable TrTypFnts {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=TrTypFnts";
+  property "description=TrueType Fonts Enabled";
+}
+
+variable TTOK {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=TTOK";
+  property "description=Printer_Connection_Status";
+}
+
+variable Problem5 {
+  type discrete [ 2 ] { No, Yes };
+  property "original_name=Problem5";
+  property "description=Problem_Type_5";
+}
+
+variable Problem6 {
+  type discrete [ 2 ] { No, Yes };
+  property "original_name=Problem6";
+  property "description=Problem_Type_6";
+}
+
+variable PrtOn {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtOn";
+  property "description=Printer_Power_Status";
+}
+
+variable PrtPaper {
+  type discrete [ 2 ] { Has_Paper, No_Paper };
+  property "original_name=PrtPaper";
+  property "description=Printer_Paper_Status";
+}
+
+variable PrtTimeOut {
+  type discrete [ 2 ] { Long_Enough, Too_Short };
+  property "original_name=PrtTimeOut";
+  property "description=Printer_Timeout_Status";
+}
+
+variable TnrSpply {
+  type discrete [ 2 ] { Adequate, Low };
+  property "original_name=TnrSpply";
+  property "description=Toner_Supply_Status";
+}
+
+variable PrtSel {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtSel";
+  property "description=Printer_Selection_Status";
+}
+
+variable PrtFile {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=PrtFile";
+  property "description=Print_To_File_Status";
+}
+
+variable PrtIcon {
+  type discrete [ 2 ] { Normal, Grayed_Out };
+  property "original_name=PrtIcon";
+  property "description=Printer_Icon_Status";
+}
+
+variable PrtStatMem {
+  type discrete [ 2 ] { No_Error, Out_of_Memory };
+  property "original_name=PrtStatMem";
+  property "description=Printer_Status_Memory";
+}
+
+variable PrtStatOff {
+  type discrete [ 2 ] { No_Error, OFFLINE_OFF };
+  property "original_name=PrtStatOff";
+  property "description=Printer_Status_Offline";
+}
+
+variable PrtStatPaper {
+  type discrete [ 2 ] { No_Error, Jam_Out_Bin_Full };
+  property "original_name=PrtStatPaper";
+  property "description=Printer_Status_Paper";
+}
+
+variable PrtStatToner {
+  type discrete [ 2 ] { No_Error, Low_None };
+  property "original_name=PrtStatToner";
+  property "description=Printer_Status_Toner";
+}
+
+variable REPEAT {
+  type discrete [ 2 ] { Yes_Always_the_Same, No_Different_Each_Time };
+  property "original_name=REPEAT";
+  property "description=Issue_Consistency";
+}
+
+variable TstpsTxt {
+  type discrete [ 2 ] { x_1_Mb_Available_VM, x_1_Mb_Available_VM2 };
+  property "original_name=TstpsTxt";
+  property "description=Available_Virtual_Memory";
+}
+
+probability ( AppOK ) {
+  table 0.5, 0.5;
+}
+
+probability ( DataFile ) {
+  table 0.5, 0.5;
+}
+
+probability ( AppData | AppOK, DataFile ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtSpool ) {
+  table 0.5, 0.5;
+}
+
+probability ( AppDtGnTm | PrtSpool ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtPScript ) {
+  table 0.5, 0.5;
+}
+
+probability ( AvlblVrtlMmry | PrtPScript ) {
+  default 0.5, 0.5;
+}
+
+probability ( CblPrtHrdwrOK ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtMem ) {
+  table 0.5, 0.5;
+}
+
+probability ( PgOrnttnOK ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrntngArOK ) {
+  table 0.5, 0.5;
+}
+
+probability ( CmpltPgPrntd | PrtMem, PgOrnttnOK, PrntngArOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( DSApplctn ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtCbl ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtPort ) {
+  table 0.5, 0.5;
+}
+
+probability ( DS_LCLOK | AppData, PrtCbl, PrtPort, CblPrtHrdwrOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtPath ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtMpTPth ) {
+  table 0.5, 0.5;
+}
+
+probability ( NtwrkCnfg ) {
+  table 0.5, 0.5;
+}
+
+probability ( PTROFFLINE ) {
+  table 0.5, 0.5;
+}
+
+probability ( DS_NTOK | AppData, PrtPath, NtwrkCnfg, PTROFFLINE, PrtMpTPth ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrntPrcssTm | PrtSpool ) {
+  default 0.5, 0.5;
+}
+
+probability ( DeskPrntSpd | PrtMem, AppDtGnTm, PrntPrcssTm ) {
+  default 0.5, 0.5;
+}
+
+probability ( DrvOK ) {
+  table 0.5, 0.5;
+}
+
+probability ( DrvSet ) {
+  table 0.5, 0.5;
+}
+
+probability ( DskLocal ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtThread ) {
+  table 0.5, 0.5;
+}
+
+probability ( EMFOK | AppData, DskLocal, PrtThread ) {
+  default 0.5, 0.5;
+}
+
+probability ( EPSGrphc ) {
+  table 0.5, 0.5;
+}
+
+probability ( FllCrrptdBffr ) {
+  table 0.5, 0.5;
+}
+
+probability ( FntInstlltn ) {
+  table 0.5, 0.5;
+}
+
+probability ( GDIIN | AppData, PrtSpool, EMFOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtDriver ) {
+  table 0.5, 0.5;
+}
+
+probability ( GDIOUT | PrtDriver, GDIIN, DrvSet, DrvOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( NetPrint ) {
+  table 0.5, 0.5;
+}
+
+probability ( LclGrbld | AppData, PrtDriver, CblPrtHrdwrOK, PrtMem ) {
+  default 0.5, 0.5;
+}
+
+probability ( NtGrbld | AppData, PrtDriver, NtwrkCnfg, PrtMem ) {
+  default 0.5, 0.5;
+}
+
+probability ( GrbldOtpt | NetPrint, LclGrbld, NtGrbld ) {
+  default 0.5, 0.5;
+}
+
+probability ( GrbldPS | GrbldOtpt, AvlblVrtlMmry ) {
+  default 0.5, 0.5;
+}
+
+probability ( GrphcsRltdDrvrSttngs ) {
+  table 0.5, 0.5;
+}
+
+probability ( HrglssDrtnAftrPrnt | AppDtGnTm ) {
+  default 0.5, 0.5;
+}
+
+probability ( IncmpltPS | CmpltPgPrntd, AvlblVrtlMmry ) {
+  default 0.5, 0.5;
+}
+
+probability ( LclOK | PrtCbl, PrtPort, CblPrtHrdwrOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( NetOK | PrtPath, NtwrkCnfg, PTROFFLINE ) {
+  default 0.5, 0.5;
+}
+
+probability ( NnPSGrphc | PrtMem, GrphcsRltdDrvrSttngs, EPSGrphc ) {
+  default 0.5, 0.5;
+}
+
+probability ( ScrnFntNtPrntrFnt ) {
+  table 0.5, 0.5;
+}
+
+probability ( NnTTOK | PrtMem, ScrnFntNtPrntrFnt, FntInstlltn ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtQueue ) {
+  table 0.5, 0.5;
+}
+
+probability ( NtSpd | NtwrkCnfg, DeskPrntSpd, PrtQueue ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtDataOut | GDIOUT, PrtSel ) {
+  default 0.5, 0.5;
+}
+
+probability ( PC2PRT | NetPrint, PrtDataOut, NetOK, LclOK, DSApplctn, DS_NTOK, DS_LCLOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( PSERRMEM | PrtPScript, AvlblVrtlMmry ) {
+  default 0.5, 0.5;
+}
+
+probability ( PSGRAPHIC | PrtMem, GrphcsRltdDrvrSttngs, EPSGrphc ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrntrAccptsTrtyp ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtData | PrtOn, PrtPaper, PC2PRT, PrtMem, PrtTimeOut, FllCrrptdBffr, TnrSpply ) {
+  default 0.5, 0.5;
+}
+
+probability ( Problem1 | PrtData ) {
+  default 0.5, 0.5;
+}
+
+probability ( Problem2 | NetPrint, DeskPrntSpd, NtSpd ) {
+  default 0.5, 0.5;
+}
+
+probability ( Problem3 | CmpltPgPrntd, PrtPScript, IncmpltPS ) {
+  default 0.5, 0.5;
+}
+
+probability ( Problem4 | NnPSGrphc, PrtPScript, PSGRAPHIC ) {
+  default 0.5, 0.5;
+}
+
+probability ( TrTypFnts ) {
+  table 0.5, 0.5;
+}
+
+probability ( TTOK | PrtMem, FntInstlltn, PrntrAccptsTrtyp ) {
+  default 0.5, 0.5;
+}
+
+probability ( Problem5 | TrTypFnts, TTOK, NnTTOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( Problem6 | PrtPScript, GrbldOtpt, GrbldPS ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtOn ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtPaper ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtTimeOut ) {
+  table 0.5, 0.5;
+}
+
+probability ( TnrSpply ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtSel ) {
+  table 0.5, 0.5;
+}
+
+probability ( PrtFile | PrtDataOut ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtIcon | NtwrkCnfg, PTROFFLINE ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtStatMem | PrtMem ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtStatOff | PrtOn ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtStatPaper | PrtPaper ) {
+  default 0.5, 0.5;
+}
+
+probability ( PrtStatToner | TnrSpply ) {
+  default 0.5, 0.5;
+}
+
+probability ( REPEAT | NtwrkCnfg, CblPrtHrdwrOK ) {
+  default 0.5, 0.5;
+}
+
+probability ( TstpsTxt | PrtPScript, AvlblVrtlMmry ) {
+  default 0.5, 0.5;
+}

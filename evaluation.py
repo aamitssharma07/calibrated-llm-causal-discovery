@@ -280,7 +280,7 @@ def graph_metrics(rows: list[dict]) -> dict:
 
     remaining_true = true_edges - matched_true
     remaining_pred = pred_edges - matched_pred
-    shd = len(remaining_true - remaining_pred) + len(remaining_pred - remaining_true) + 2 * reversed_edges
+    shd = len(remaining_true - remaining_pred) + len(remaining_pred - remaining_true) + reversed_edges
 
     return {
         "n_nodes": len(nodes),

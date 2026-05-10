@@ -6,9 +6,14 @@
 import yaml
 import traceback
 from datetime import datetime
-from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
-import multiprocessing as mp
 import os
+import argparse
+import pickle
+import subprocess
+import sys
+import tempfile
+import time
+from tqdm.auto import tqdm
 
 from models   import MODEL_REGISTRY
 from prompts  import PROMPT_REGISTRY
@@ -166,6 +171,13 @@ def run_model_for_dataset(
             all_prompts = [format_prompt(template, p) for p in pairs]
             result_rows = []
             pair_idx = 0
+            progress = tqdm(
+                total=len(pairs),
+                desc=f"{model_name} | {prompt_name}",
+                unit="pair",
+                dynamic_ncols=True,
+                leave=False,
+            )
 
             try:
                 for batch_outputs in batched_inference(all_prompts, tokenizer, model, model_info, inference_cfg, max_new_tokens):
@@ -211,6 +223,7 @@ def run_model_for_dataset(
                             **out_row,
                         })
                         pair_idx += 1
+                        progress.update(1)
 
             except Exception as e:
                 print(f"    [ERROR] Inference failed at pair {pair_idx}: {e}", flush=True)
@@ -227,6 +240,9 @@ def run_model_for_dataset(
                         "ground_truth": pair["ground_truth"],
                         **empty_output(f"inference_error: {e}"),
                     })
+                    progress.update(1)
+            finally:
+                progress.close()
 
             append_rows(run_csv, result_rows)
             errors = sum(1 for row in result_rows if row["error"])
@@ -293,6 +309,7 @@ def run_dataset_parallel(
     run_id: str,
     run_dir,
     output_dir: str,
+    config_path: str,
 ):
     try:
         ds = load_dataset(dataset_path)
@@ -308,53 +325,117 @@ def run_dataset_parallel(
         raise ValueError("parallel_models.enabled is true but no devices were configured.")
 
     master_csv = None
-    ctx = mp.get_context("spawn")
+    pending: dict = {}
+    model_iter = iter(model_names)
 
-    with ProcessPoolExecutor(max_workers=len(devices), mp_context=ctx) as executor:
-        pending: dict = {}
-        model_iter = iter(model_names)
+    def submit_next(device: str) -> bool:
+        try:
+            model_name = next(model_iter)
+        except StopIteration:
+            return False
 
-        def submit_next(device: str) -> bool:
+        fd, result_path = tempfile.mkstemp(prefix=f"{model_name}_", suffix=".pkl")
+        os.close(fd)
+
+        env = os.environ.copy()
+        if device.startswith("cuda:"):
+            env["CUDA_VISIBLE_DEVICES"] = device.split(":", 1)[1]
+
+        cmd = [
+            sys.executable,
+            "experiment.py",
+            "--config",
+            config_path,
+            "--worker-model",
+            model_name,
+            "--worker-dataset",
+            dataset_path,
+            "--worker-run-id",
+            run_id,
+            "--worker-output-dir",
+            output_dir,
+            "--worker-result-path",
+            result_path,
+        ]
+
+        proc = subprocess.Popen(cmd, cwd=os.getcwd(), env=env)
+        pending[proc.pid] = {
+            "process": proc,
+            "model_name": model_name,
+            "device": device,
+            "result_path": result_path,
+        }
+        print(f"  Scheduled {model_name} on {device}")
+        return True
+
+    for device in devices:
+        if not submit_next(device):
+            break
+
+    while pending:
+        finished_pids = []
+        finished_devices = []
+        for pid, info in list(pending.items()):
+            proc = info["process"]
+            returncode = proc.poll()
+            if returncode is None:
+                continue
+
+            finished_pids.append(pid)
+            finished_devices.append(info["device"])
+            model_name = info["model_name"]
+            device = info["device"]
+            result_path = info["result_path"]
+
             try:
-                model_name = next(model_iter)
-            except StopIteration:
-                return False
-
-            future = executor.submit(
-                run_model_for_dataset,
-                dataset_path,
-                model_name,
-                prompt_names,
-                config,
-                run_id,
-                output_dir,
-                device,
-            )
-            pending[future] = (model_name, device)
-            print(f"  Scheduled {model_name} on {device}")
-            return True
-
-        for device in devices:
-            if not submit_next(device):
-                break
-
-        while pending:
-            done, _ = wait(set(pending.keys()), return_when=FIRST_COMPLETED)
-            for future in done:
-                model_name, device = pending.pop(future)
-                try:
-                    result = future.result()
-                except Exception as e:
-                    print(f"[ERROR] Parallel worker failed for {model_name} on {device}: {e}")
-                    print(traceback.format_exc())
+                if returncode != 0:
+                    print(f"[ERROR] Parallel worker failed for {model_name} on {device} with exit code {returncode}")
                 else:
+                    with open(result_path, "rb") as fh:
+                        result = pickle.load(fh)
                     for summary in result["prompt_summaries"]:
                         print(f"    Saved {summary['rows']} rows ({summary['errors']} errors) -> {summary['run_csv']}")
                     master_csv = append_to_master(output_dir, result["result_rows"])
+            except Exception as e:
+                print(f"[ERROR] Failed to collect worker result for {model_name} on {device}: {e}")
+                print(traceback.format_exc())
+            finally:
+                if os.path.exists(result_path):
+                    os.remove(result_path)
 
-                submit_next(device)
+        for pid in finished_pids:
+            pending.pop(pid, None)
+
+        for device in finished_devices:
+            submit_next(device)
+
+        if pending:
+            time.sleep(1.0)
 
     return master_csv
+
+
+def run_worker(
+    config_path: str,
+    dataset_path: str,
+    model_name: str,
+    run_id: str,
+    output_dir: str,
+    result_path: str,
+):
+    config = load_config(config_path)
+    validate_config(config)
+    prompt_names = config["prompts"]
+    result = run_model_for_dataset(
+        dataset_path=dataset_path,
+        model_name=model_name,
+        prompt_names=prompt_names,
+        config=config,
+        run_id=run_id,
+        output_dir=output_dir,
+    )
+    with open(result_path, "wb") as fh:
+        pickle.dump(result, fh)
 
 
 def run_experiment(config_path: str = "config.yaml"):
@@ -391,6 +472,7 @@ def run_experiment(config_path: str = "config.yaml"):
                 run_id,
                 run_dir,
                 output_dir,
+                config_path,
             )
         else:
             master_csv = run_dataset_sequential(
@@ -408,4 +490,23 @@ def run_experiment(config_path: str = "config.yaml"):
 
 
 if __name__ == "__main__":
-    run_experiment()
+    cli = argparse.ArgumentParser(description="Run causal discovery experiments.")
+    cli.add_argument("--config", default="config.yaml", help="Path to config file")
+    cli.add_argument("--worker-model", help="Internal worker mode: single model name")
+    cli.add_argument("--worker-dataset", help="Internal worker mode: dataset path")
+    cli.add_argument("--worker-run-id", help="Internal worker mode: run id")
+    cli.add_argument("--worker-output-dir", help="Internal worker mode: output directory")
+    cli.add_argument("--worker-result-path", help="Internal worker mode: pickle file for returning results")
+    args = cli.parse_args()
+
+    if args.worker_model:
+        run_worker(
+            config_path=args.config,
+            dataset_path=args.worker_dataset,
+            model_name=args.worker_model,
+            run_id=args.worker_run_id,
+            output_dir=args.worker_output_dir,
+            result_path=args.worker_result_path,
+        )
+    else:
+        run_experiment(args.config)

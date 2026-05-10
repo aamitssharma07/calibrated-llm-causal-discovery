@@ -1,0 +1,108 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/river_status.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/river_status.bif",
+  "node_ids": {
+    "Scenarios": "Scenarios",
+    "River slope": "River_slope",
+    "Agriculture upstream (%)": "Agriculture_upstream",
+    "Irrigation upstream (%)": "Irrigation_upstream",
+    "Urban upstream (%)": "Urban_upstream",
+    "Duration low flows": "Duration_low_flows",
+    "Number low flows": "Number_low_flows",
+    "Flow alteration": "Flow_alteration",
+    "TN": "TN",
+    "Temperature": "Temperature",
+    "Phytobentos EQR": "Phytobentos_EQR",
+    "Macrophytes EQR": "Macrophytes_EQR",
+    "Macroinvertebrates EQR": "Macroinvertebrates_EQR",
+    "Fish EQR": "Fish_EQR",
+    "Final Ecological Status": "Final_Ecological_Status"
+  },
+  "state_ids": {
+    "Scenarios": {
+      "Present Land Use (PLU)": "Present_Land_Use_PLU",
+      "Techno World 2030 (TW 2030)": "Techno_World_2030_TW_2030",
+      "Techno World 2060 (TW 2060)": "Techno_World_2060_TW_2060",
+      "Consensus World 2030 (CW 2030)": "Consensus_World_2030_CW_2030",
+      "Consensus World 2060 (CW 2060)": "Consensus_World_2060_CW_2060",
+      "Fragmented World 2030 (FW 2030)": "Fragmented_World_2030_FW_2030",
+      "Fragmented World 2060 (FW 2060)": "Fragmented_World_2060_FW_2060"
+    },
+    "River slope": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Agriculture upstream (%)": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Irrigation upstream (%)": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Urban upstream (%)": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Duration low flows": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Number low flows": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Flow alteration": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "TN": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Temperature": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "Phytobentos EQR": {
+      "Poor/Bad": "Poor_Bad",
+      "Moderate": "Moderate",
+      "High/Good": "High_Good"
+    },
+    "Macrophytes EQR": {
+      "Poor/Bad": "Poor_Bad",
+      "Moderate": "Moderate",
+      "High/Good": "High_Good"
+    },
+    "Macroinvertebrates EQR": {
+      "Poor/Bad": "Poor_Bad",
+      "Moderate": "Moderate",
+      "High/Good": "High_Good"
+    },
+    "Fish EQR": {
+      "Poor/Bad": "Poor_Bad",
+      "Moderate": "Moderate",
+      "High/Good": "High_Good"
+    },
+    "Final Ecological Status": {
+      "Poor/Bad": "Poor_Bad",
+      "Moderate": "Moderate",
+      "High/Good": "High_Good"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

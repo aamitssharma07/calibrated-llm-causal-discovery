@@ -12,8 +12,8 @@ datasets:
   # - dataset/small/dummy_two_node.json
 
   # Small (4 datasets)
-  # - dataset/small/sachs.json
-  # - dataset/small/aircraft_vulnerability.json
+  - dataset/small/sachs.json
+  - dataset/small/aircraft_vulnerability.json
   - dataset/small/asiam.json
   - dataset/small/river_status.json
 
@@ -23,11 +23,11 @@ datasets:
 
   # # # Large (2 datasets)
   - dataset/large/hepar2.json
-  - dataset/large/win95pts.json
+  # - dataset/large/win95pts.json
 
   # # # Very large (2 datasets) — comment out if compute is limited
   - dataset/very_large/munin1.json
-  - dataset/very_large/neuro.json
+  # - dataset/very_large/neuro.json
 
 # ---------------------------------------------------------------------------
 # Prompts
@@ -45,7 +45,7 @@ prompts:
 # Options match the "name" field in models.py
 # ---------------------------------------------------------------------------
 models:
-  # Small models (≤ 14B)
+  # # Small models (≤ 14B)
   - Qwen3-4B-Instruct
   - Qwen3-8B-Instruct
   - Gemma-4-E4B-IT
@@ -53,12 +53,13 @@ models:
   - Ministral-8B-Instruct-2410
   - Phi-4-Mini-Instruct
   - Phi-4
-  # Large models (≥ 27B) — comment out if GPU memory is limited
-  # - Qwen3-32B-Instruct
-  # - Qwen2.5-72B-Instruct
-  # - Gemma-4-31B-IT
-  # - Mixtral-8x7B-Instruct
-  # - Llama-3.3-70B-Instruct
+
+  # # Large models (≥ 27B) 
+  - Qwen3-32B-Instruct
+  - Qwen2.5-72B-Instruct
+  - Gemma-4-31B-IT
+  - Mixtral-8x7B-Instruct
+  - Llama-3.3-70B-Instruct
 
 # ---------------------------------------------------------------------------
 # Inference settings
@@ -111,7 +112,9 @@ output_dir: results/
 # ---------------------------------------------------------------------------
 evaluation:
   run_ids:
-    - "20260426_062205"
+    - "20260427_041729"
+    - "20260428_114907"
+    - "20260429_192717"
   output_dir: results/evaluated_results/
 
 # ---------------------------------------------------------------------------
@@ -122,5 +125,7 @@ evaluation:
 # ---------------------------------------------------------------------------
 calibration:
   run_ids:
-    - "20260426_062205"
+    - "20260427_041729"
+    - "20260428_114907"
+    - "20260429_192717"
   output_dir: results/calibrated_results/

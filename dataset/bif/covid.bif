@@ -1,0 +1,208 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/medium/covid.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network covid {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/medium/covid.json";
+  property "source_website=https://repo.bayesfusion.com/bayesbox.html";
+  property "source_paper=Mayfiedl et.al. Designing an evidence based Bayesian network for estimating the risk versus benefits of AstraZeneca COVID-10 vaccine";
+}
+
+variable AZ_vaccine_doses_n1 {
+  type discrete [ 3 ] { None, One, Two };
+  property "original_name=AZ vaccine doses (n1)";
+  property "description=AZ vaccine doses";
+}
+
+variable Age_distribution_of_population_n2 {
+  type discrete [ 8 ] { age_0_9, age_10_19, age_20_29, Age_30_39, age_40_49, age_50_59, age_60_69, age_70plus };
+  property "original_name=Age distribution of population (n2)";
+  property "description=age distribution of population";
+}
+
+variable Background_CSVT_over_6_weeks_n7 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Background CSVT over 6 weeks (n7)";
+  property "description=background cerebral venous sinus thrombosis over 6 weeks";
+}
+
+variable Background_PVT_over_6_weeks_n8 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Background PVT over 6 weeks (n8)";
+  property "description=background portal vein thrombosis over 6 weeks";
+}
+
+variable COVID_19_associated_CSVT_n13 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=COVID-19 associated CSVT (n13)";
+  property "description=COVID-19 associated cerebral venous sinus thrombosis";
+}
+
+variable COVID_19_associated_PVT_n14 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=COVID-19 associated PVT (n14)";
+  property "description=COVID-19 associated portal vein thrombosis";
+}
+
+variable Die_from_COVID_19_n18 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Die from COVID-19 (n18)";
+  property "description=death from COVID-19";
+}
+
+variable Die_from_COVID_19_associated_CSVT_n19 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Die from COVID-19 associated CSVT (n19)";
+  property "description=death from COVID-19 associated cerebral venous sinus thrombosis";
+}
+
+variable Die_from_COVID_19_associated_PVT_n20 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Die from COVID-19 associated PVT (n20)";
+  property "description=death from COVID-19 associated portal vein thrombosis";
+}
+
+variable Die_from_background_CSVT_n16 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Die from background CSVT (n16)";
+  property "description=death from background cerebral venous sinus thrombosis";
+}
+
+variable Die_from_background_PVT_n17 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Die from background PVT (n17)";
+  property "description=death from background portal vein thrombosis";
+}
+
+variable Die_from_vaccine_associated_TTS_n15 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Die from vaccine-associated TTS (n15)";
+  property "description=death from vaccine-associated thrombosis with thrombocytopenia syndrome";
+}
+
+variable Intensity_of_community_transmission_x_over_6_months_n4 {
+  type discrete [ 10 ] { None, ATAGI_Low, ATAGI_Med, ATAGI_High, One_percent, Two_percent, NSW_200_daily, NSW_1000_daily, VIC_1000_daily, QLD_1000_daily };
+  property "original_name=Intensity of community transmission - x% over 6 months (n4)";
+  property "description=information about intensity of community transmission of COVID over last 6 months";
+}
+
+variable Risk_of_symptomatic_infection_by_age_and_variant_if_overall_risk_10_n11 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Risk of symptomatic infection by age and variant (if overall risk 10%) (n11)";
+  property "description=risk of symptomatic infection by age and variant (if overall risk 10%)";
+}
+
+variable Risk_of_symptomatic_infection_under_current_transmission_and_vaccination_status_n12 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Risk of symptomatic infection under current transmission and vaccination status (n12)";
+  property "description=risk of symptomatic infection under current transmission and vaccination status";
+}
+
+variable SARS_CoV_2_variant_n3 {
+  type discrete [ 2 ] { Alpha_Wild, Delta };
+  property "original_name=SARS CoV-2 variant (n3)";
+  property "description=SARS CoV-2 variant";
+}
+
+variable Sex_n5 {
+  type discrete [ 2 ] { Male, Female };
+  property "original_name=Sex (n5)";
+  property "description=Gender of the patient";
+}
+
+variable Vaccine_effectiveness_against_death_if_infected_n10 {
+  type discrete [ 2 ] { Effective, Not_effective };
+  property "original_name=Vaccine effectiveness against death if infected (n10)";
+  property "description=Vaccine effectiveness against death if infected";
+}
+
+variable Vaccine_effectiveness_against_symptomatic_infection_n9 {
+  type discrete [ 2 ] { Effective, Not_effective };
+  property "original_name=Vaccine effectiveness against symptomatic infection (n9)";
+  property "description=Vaccine effectiveness against symptomatic infection";
+}
+
+variable Vaccine_associated_TTS_n6 {
+  type discrete [ 2 ] { Yes, No };
+  property "original_name=Vaccine-associated TTS (n6)";
+  property "description=Vaccine-associated thrombosis with thrombocytopenia syndrome";
+}
+
+probability ( AZ_vaccine_doses_n1 ) {
+  table 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( Age_distribution_of_population_n2 ) {
+  table 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125, 0.125;
+}
+
+probability ( Background_CSVT_over_6_weeks_n7 | Age_distribution_of_population_n2 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Background_PVT_over_6_weeks_n8 | Age_distribution_of_population_n2 ) {
+  default 0.5, 0.5;
+}
+
+probability ( COVID_19_associated_CSVT_n13 | Risk_of_symptomatic_infection_under_current_transmission_and_vaccination_status_n12, Sex_n5 ) {
+  default 0.5, 0.5;
+}
+
+probability ( COVID_19_associated_PVT_n14 | Risk_of_symptomatic_infection_under_current_transmission_and_vaccination_status_n12, Sex_n5 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Die_from_COVID_19_n18 | Risk_of_symptomatic_infection_under_current_transmission_and_vaccination_status_n12, Sex_n5, Age_distribution_of_population_n2, Vaccine_effectiveness_against_death_if_infected_n10 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Die_from_COVID_19_associated_CSVT_n19 | COVID_19_associated_CSVT_n13 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Die_from_COVID_19_associated_PVT_n20 | COVID_19_associated_PVT_n14 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Die_from_background_CSVT_n16 | Background_CSVT_over_6_weeks_n7 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Die_from_background_PVT_n17 | Background_PVT_over_6_weeks_n8 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Die_from_vaccine_associated_TTS_n15 | Vaccine_associated_TTS_n6 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Intensity_of_community_transmission_x_over_6_months_n4 ) {
+  table 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1;
+}
+
+probability ( Risk_of_symptomatic_infection_by_age_and_variant_if_overall_risk_10_n11 | Age_distribution_of_population_n2, SARS_CoV_2_variant_n3 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Risk_of_symptomatic_infection_under_current_transmission_and_vaccination_status_n12 | Intensity_of_community_transmission_x_over_6_months_n4, Risk_of_symptomatic_infection_by_age_and_variant_if_overall_risk_10_n11, Vaccine_effectiveness_against_symptomatic_infection_n9 ) {
+  default 0.5, 0.5;
+}
+
+probability ( SARS_CoV_2_variant_n3 ) {
+  table 0.5, 0.5;
+}
+
+probability ( Sex_n5 ) {
+  table 0.5, 0.5;
+}
+
+probability ( Vaccine_effectiveness_against_death_if_infected_n10 | SARS_CoV_2_variant_n3, AZ_vaccine_doses_n1 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Vaccine_effectiveness_against_symptomatic_infection_n9 | SARS_CoV_2_variant_n3, AZ_vaccine_doses_n1 ) {
+  default 0.5, 0.5;
+}
+
+probability ( Vaccine_associated_TTS_n6 | AZ_vaccine_doses_n1, Age_distribution_of_population_n2 ) {
+  default 0.5, 0.5;
+}

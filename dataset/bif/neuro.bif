@@ -1,0 +1,2228 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/very_large/neuro.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network neuro {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/very_large/neuro.json";
+  property "source_paper=Neuropathic Pain Diagnosis Simulator for Causal Discovery Algorithm Evaluation";
+  property "source_website=https://observablehq.com/@turuibo/the-complete-causal-graph-of-neuropathic-pain-diagnosis";
+}
+
+variable Injury_C1_C2_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C1-C2 region";
+  property "description=Injury C1-C2 region";
+}
+
+variable Injury_C2_C3_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C2-C3 region";
+  property "description=Injury C2-C3 region";
+}
+
+variable Injury_C3_C4_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C3-C4 region";
+  property "description=Injury C3-C4 region";
+}
+
+variable Injury_C4_C5_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C4-C5 region";
+  property "description=Injury C4-C5 region";
+}
+
+variable Injury_C5_C6_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C5-C6 region";
+  property "description=Injury C5-C6 region";
+}
+
+variable Injury_C6_C7_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C6-C7 region";
+  property "description=Injury C6-C7 region";
+}
+
+variable Injury_C7_C8_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C7-C8 region";
+  property "description=Injury C7-C8 region";
+}
+
+variable Injury_C8_T1_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury C8-T1 region";
+  property "description=Injury C8-T1 region";
+}
+
+variable Injury_L1_L2_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury L1-L2 region";
+  property "description=Injury L1-L2 region";
+}
+
+variable Injury_L2_L3_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury L2-L3 region";
+  property "description=Injury L2-L3 region";
+}
+
+variable Injury_L3_L4_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury L3-L4 region";
+  property "description=Injury L3-L4 region";
+}
+
+variable Injury_L4_L5_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury L4-L5 region";
+  property "description=Injury L4-L5 region";
+}
+
+variable Injury_L5_S1_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury L5-S1 region";
+  property "description=Injury L5-S1 region";
+}
+
+variable Injury_S1_S2_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury S1-S2 region";
+  property "description=Injury S1-S2 region";
+}
+
+variable Injury_T1_T2_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T1-T2 region";
+  property "description=Injury T1-T2 region";
+}
+
+variable Injury_T10_T11_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T10-T11 region";
+  property "description=Injury T10-T11 region";
+}
+
+variable Injury_T11_T12_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T11-T12 region";
+  property "description=Injury T11-T12 region";
+}
+
+variable Injury_T12_L1_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T12-L1 region";
+  property "description=Injury T12-L1 region";
+}
+
+variable Injury_T2_T3_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T2-T3 region";
+  property "description=Injury T2-T3 region";
+}
+
+variable Injury_T3_T4_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T3-T4 region";
+  property "description=Injury T3-T4 region";
+}
+
+variable Injury_T4_T5_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T4-T5 region";
+  property "description=Injury T4-T5 region";
+}
+
+variable Injury_T5_T6_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T5-T6 region";
+  property "description=Injury T5-T6 region";
+}
+
+variable Injury_T6_T7_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T6-T7 region";
+  property "description=Injury T6-T7 region";
+}
+
+variable Injury_T7_T8_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T7-T8 region";
+  property "description=Injury T7-T8 region";
+}
+
+variable Injury_T8_T9_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T8-T9 region";
+  property "description=Injury T8-T9 region";
+}
+
+variable Injury_T9_T10_region {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Injury T9-T10 region";
+  property "description=Injury T9-T10 region";
+}
+
+variable Craniocervical_joint_injury {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Craniocervical joint injury";
+  property "description=Craniocervical joint injury";
+}
+
+variable Left_C2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left C2 radiculopathy";
+  property "description=Left C2 radiculopathy";
+}
+
+variable Right_C2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right C2 radiculopathy";
+  property "description=Right C2 radiculopathy";
+}
+
+variable Left_C3_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left C3 radiculopathy";
+  property "description=Left C3 radiculopathy";
+}
+
+variable Right_C3_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right C3 radiculopathy";
+  property "description=Right C3 radiculopathy";
+}
+
+variable Left_C4_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left C4 radiculopathy";
+  property "description=Left C4 radiculopathy";
+}
+
+variable Right_C4_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right C4 radiculopathy";
+  property "description=Right C4 radiculopathy";
+}
+
+variable Left_C5_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left C5 radiculopathy";
+  property "description=Left C5 radiculopathy";
+}
+
+variable Right_C5_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right C5 radiculopathy";
+  property "description=Right C5 radiculopathy";
+}
+
+variable Left_C6_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left C6 radiculopathy";
+  property "description=Left C6 radiculopathy";
+}
+
+variable Right_C6_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right C6 radiculopathy";
+  property "description=Right C6 radiculopathy";
+}
+
+variable Left_C7_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left C7 radiculopathy";
+  property "description=Left C7 radiculopathy";
+}
+
+variable Right_C7_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right C7 radiculopathy";
+  property "description=Right C7 radiculopathy";
+}
+
+variable Left_C8_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left C8 radiculopathy";
+  property "description=Left C8 radiculopathy";
+}
+
+variable Right_C8_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right C8 radiculopathy";
+  property "description=Right C8 radiculopathy";
+}
+
+variable Left_T1_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T1 radiculopathy";
+  property "description=Left T1 radiculopathy";
+}
+
+variable Right_T1_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T1 radiculopathy";
+  property "description=Right T1 radiculopathy";
+}
+
+variable Left_T2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T2 radiculopathy";
+  property "description=Left T2 radiculopathy";
+}
+
+variable Right_T2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T2 radiculopathy";
+  property "description=Right T2 radiculopathy";
+}
+
+variable Left_T3_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T3 radiculopathy";
+  property "description=Left T3 radiculopathy";
+}
+
+variable Right_T3_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T3 radiculopathy";
+  property "description=Right T3 radiculopathy";
+}
+
+variable Left_T4_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T4 radiculopathy";
+  property "description=Left T4 radiculopathy";
+}
+
+variable Right_T4_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T4 radiculopathy";
+  property "description=Right T4 radiculopathy";
+}
+
+variable Left_T5_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T5 radiculopathy";
+  property "description=Left T5 radiculopathy";
+}
+
+variable Right_T5_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T5 radiculopathy";
+  property "description=Right T5 radiculopathy";
+}
+
+variable Left_T6_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T6 radiculopathy";
+  property "description=Left T6 radiculopathy";
+}
+
+variable Right_T6_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T6 radiculopathy";
+  property "description=Right T6 radiculopathy";
+}
+
+variable Left_T7_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T7 radiculopathy";
+  property "description=Left T7 radiculopathy";
+}
+
+variable Right_T7_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T7 radiculopathy";
+  property "description=Right T7 radiculopathy";
+}
+
+variable Left_T8_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T8 radiculopathy";
+  property "description=Left T8 radiculopathy";
+}
+
+variable Right_T8_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T8 radiculopathy";
+  property "description=Right T8 radiculopathy";
+}
+
+variable Left_T9_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T9 radiculopathy";
+  property "description=Left T9 radiculopathy";
+}
+
+variable Right_T9_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T9 radiculopathy";
+  property "description=Right T9 radiculopathy";
+}
+
+variable Left_T10_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T10 radiculopathy";
+  property "description=Left T10 radiculopathy";
+}
+
+variable Right_T10_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T10 radiculopathy";
+  property "description=Right T10 radiculopathy";
+}
+
+variable Left_T11_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T11 radiculopathy";
+  property "description=Left T11 radiculopathy";
+}
+
+variable Right_T11_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T11 radiculopathy";
+  property "description=Right T11 radiculopathy";
+}
+
+variable Left_T12_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left T12 radiculopathy";
+  property "description=Left T12 radiculopathy";
+}
+
+variable Right_T12_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right T12 radiculopathy";
+  property "description=Right T12 radiculopathy";
+}
+
+variable Left_L1_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left L1 radiculopathy";
+  property "description=Left L1 radiculopathy";
+}
+
+variable Right_L1_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right L1 radiculopathy";
+  property "description=Right L1 radiculopathy";
+}
+
+variable Left_L2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left L2 radiculopathy";
+  property "description=Left L2 radiculopathy";
+}
+
+variable Right_L2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right L2 radiculopathy";
+  property "description=Right L2 radiculopathy";
+}
+
+variable Left_L3_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left L3 radiculopathy";
+  property "description=Left L3 radiculopathy";
+}
+
+variable Right_L3_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right L3 radiculopathy";
+  property "description=Right L3 radiculopathy";
+}
+
+variable Left_L4_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left L4 radiculopathy";
+  property "description=Left L4 radiculopathy";
+}
+
+variable Right_L4_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right L4 radiculopathy";
+  property "description=Right L4 radiculopathy";
+}
+
+variable Left_L5_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left L5 radiculopathy";
+  property "description=Left L5 radiculopathy";
+}
+
+variable Right_L5_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right L5 radiculopathy";
+  property "description=Right L5 radiculopathy";
+}
+
+variable Left_S1_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left S1 radiculopathy";
+  property "description=Left S1 radiculopathy";
+}
+
+variable Right_S1_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right S1 radiculopathy";
+  property "description=Right S1 radiculopathy";
+}
+
+variable Left_S2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left S2 radiculopathy";
+  property "description=Left S2 radiculopathy";
+}
+
+variable Right_S2_radiculopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right S2 radiculopathy";
+  property "description=Right S2 radiculopathy";
+}
+
+variable Irritable_bowel_syndrome {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Irritable bowel syndrome";
+  property "description=Irritable bowel syndrome";
+}
+
+variable Left_neck_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left neck problems";
+  property "description=Left neck problems";
+}
+
+variable Neck_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Neck pain";
+  property "description=Neck pain";
+}
+
+variable Right_neck_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right neck pain";
+  property "description=Right neck pain";
+}
+
+variable Left_tinnitus {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left tinnitus";
+  property "description=Left tinnitus";
+}
+
+variable Left_eye_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left eye problems";
+  property "description=Left eye problems";
+}
+
+variable Left_ear_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left ear problems";
+  property "description=Left ear problems";
+}
+
+variable Right_tinnitus {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right tinnitus";
+  property "description=Right tinnitus";
+}
+
+variable Right_eye_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right eye problems";
+  property "description=Right eye problems";
+}
+
+variable Right_ear_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right ear problems";
+  property "description=Right ear problems";
+}
+
+variable Headache {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Headache";
+  property "description=Headache";
+}
+
+variable Left_jaw_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left jaw problems";
+  property "description=Left jaw problems";
+}
+
+variable Left_forehead_headache {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left forehead headache";
+  property "description=Left forehead headache";
+}
+
+variable Mouth_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Mouth problems";
+  property "description=Mouth problems";
+}
+
+variable Forehead_headache {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Forehead headache";
+  property "description=Forehead headache";
+}
+
+variable Right_forehead_headache {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right forehead headache";
+  property "description=Right forehead headache";
+}
+
+variable Right_Patellofemoral_syndrome {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right Patellofemoral syndrome";
+  property "description=Right Patellofemoral syndrome";
+}
+
+variable Pharyngeal_discomfort {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Pharyngeal discomfort";
+  property "description=Pharyngeal discomfort";
+}
+
+variable Right_jaw_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right jaw problems";
+  property "description=Right jaw problems";
+}
+
+variable Back_headache {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Back headache";
+  property "description=Back headache";
+}
+
+variable Right_back_headache {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right back headache";
+  property "description=Right back headache";
+}
+
+variable Left_collarbone_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left collarbone pain";
+  property "description=Left collarbone pain";
+}
+
+variable Right_collarbone_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right collarbone pain";
+  property "description=Right collarbone pain";
+}
+
+variable Central_chest_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Central chest pain";
+  property "description=Central chest pain";
+}
+
+variable Left_central_chest_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left central chest pain";
+  property "description=Left central chest pain";
+}
+
+variable Left_central_chest_disorders {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left central chest disorders";
+  property "description=Left central chest disorders";
+}
+
+variable Right_front_shoulder_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right front shoulder issues";
+  property "description=Right front shoulder issues";
+}
+
+variable Left_shoulder_impingement {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left shoulder impingement";
+  property "description=Left shoulder impingement";
+}
+
+variable Right_shoulder_impingement {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right shoulder impingement";
+  property "description=Right shoulder impingement";
+}
+
+variable Left_shoulder_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left shoulder issues";
+  property "description=Left shoulder issues";
+}
+
+variable Left_shoulder_trouble {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left shoulder trouble";
+  property "description=Left shoulder trouble";
+}
+
+variable Right_shoulder_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right shoulder issues";
+  property "description=Right shoulder issues";
+}
+
+variable Right_shoulder_trouble {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right shoulder trouble";
+  property "description=Right shoulder trouble";
+}
+
+variable Left_upper_arm_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left upper arm issues";
+  property "description=Left upper arm issues";
+}
+
+variable Left_upper_elbow_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left upper elbow pain";
+  property "description=Left upper elbow pain";
+}
+
+variable Inter_scapular_problems {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Inter-scapular problems";
+  property "description=Inter-scapular problems";
+}
+
+variable Left_inter_scapular_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left inter-scapular issues";
+  property "description=Left inter-scapular issues";
+}
+
+variable Right_inter_scapular_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right inter-scapular issues";
+  property "description=Right inter-scapular issues";
+}
+
+variable Left_lateral_elbow_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lateral elbow issues";
+  property "description=Left lateral elbow issues";
+}
+
+variable Left_lateral_arm_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lateral arm issues";
+  property "description=Left lateral arm issues";
+}
+
+variable Right_lateral_elbow_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right lateral elbow issues";
+  property "description=Right lateral elbow issues";
+}
+
+variable Left_elbow_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left elbow issues";
+  property "description=Left elbow issues";
+}
+
+variable Right_elbow_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right elbow issues";
+  property "description=Right elbow issues";
+}
+
+variable Left_arm_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left arm issues";
+  property "description=Left arm issues";
+}
+
+variable Left_thumb_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left thumb issues";
+  property "description=Left thumb issues";
+}
+
+variable Right_thumb_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right thumb issues";
+  property "description=Right thumb issues";
+}
+
+variable Left_wrist_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left wrist issues";
+  property "description=Left wrist issues";
+}
+
+variable Right_wrist_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right wrist issues";
+  property "description=Right wrist issues";
+}
+
+variable Left_forearm_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left forearm issues";
+  property "description=Left forearm issues";
+}
+
+variable Right_forearm_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right forearm issues";
+  property "description=Right forearm issues";
+}
+
+variable Left_hand_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left hand issues";
+  property "description=Left hand issues";
+}
+
+variable Right_hand_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right hand issues";
+  property "description=Right hand issues";
+}
+
+variable Left_arm_fold_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left arm fold issues";
+  property "description=Left arm fold issues";
+}
+
+variable Right_arm_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right arm issues";
+  property "description=Right arm issues";
+}
+
+variable Right_arm_fold_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right arm fold issues";
+  property "description=Right arm fold issues";
+}
+
+variable Left_medial_elbow_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left medial elbow issues";
+  property "description=Left medial elbow issues";
+}
+
+variable Right_medial_elbow_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right medial elbow issues";
+  property "description=Right medial elbow issues";
+}
+
+variable Left_finger_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left finger issues";
+  property "description=Left finger issues";
+}
+
+variable Right_finger_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right finger issues";
+  property "description=Right finger issues";
+}
+
+variable Left_little_finger_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left little finger issues";
+  property "description=Left little finger issues";
+}
+
+variable Right_little_finger_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right little finger issues";
+  property "description=Right little finger issues";
+}
+
+variable Left_groin_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left groin issues";
+  property "description=Left groin issues";
+}
+
+variable Left_medial_groin_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left medial groin issues";
+  property "description=Left medial groin issues";
+}
+
+variable Left_lateral_groin_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lateral groin issues";
+  property "description=Left lateral groin issues";
+}
+
+variable Central_groin_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Central groin issues";
+  property "description=Central groin issues";
+}
+
+variable Right_lateral_groin_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right lateral groin issues";
+  property "description=Right lateral groin issues";
+}
+
+variable Right_groin_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right groin issues";
+  property "description=Right groin issues";
+}
+
+variable Left_adductor_tendinopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left adductor tendinopathy";
+  property "description=Left adductor tendinopathy";
+}
+
+variable Right_adductor_tendinopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right adductor tendinopathy";
+  property "description=Right adductor tendinopathy";
+}
+
+variable Left_hip_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left hip issues";
+  property "description=Left hip issues";
+}
+
+variable Left_back_headache {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left back headache";
+  property "description=Left back headache";
+}
+
+variable Back_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Back issues";
+  property "description=Back issues";
+}
+
+variable Left_lower_back_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lower back pain";
+  property "description=Left lower back pain";
+}
+
+variable Lower_back_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Lower back pain";
+  property "description=Lower back pain";
+}
+
+variable Right_lower_back_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right lower back pain";
+  property "description=Right lower back pain";
+}
+
+variable Left_front_thigh_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left front thigh issues";
+  property "description=Left front thigh issues";
+}
+
+variable Right_front_thigh_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right front thigh issues";
+  property "description=Right front thigh issues";
+}
+
+variable Right_thigh_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right thigh issues";
+  property "description=Right thigh issues";
+}
+
+variable Left_leg_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left leg issues";
+  property "description=Left leg issues";
+}
+
+variable Left_thigh_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left thigh issues";
+  property "description=Left thigh issues";
+}
+
+variable Right_leg_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right leg issues";
+  property "description=Right leg issues";
+}
+
+variable Right_medial_calf_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right medial calf issues";
+  property "description=Right medial calf issues";
+}
+
+variable Left_Patellofemoral_syndrome {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left Patellofemoral syndrome";
+  property "description=Left Patellofemoral syndrome";
+}
+
+variable Left_iliac_crest_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left iliac crest issues";
+  property "description=Left iliac crest issues";
+}
+
+variable Right_hip_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right hip issues";
+  property "description=Right hip issues";
+}
+
+variable Right_iliac_crest_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right iliac crest issues";
+  property "description=Right iliac crest issues";
+}
+
+variable Left_medial_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left medial knee issues";
+  property "description=Left medial knee issues";
+}
+
+variable Left_front_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left front knee issues";
+  property "description=Left front knee issues";
+}
+
+variable Right_medial_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right medial knee issues";
+  property "description=Right medial knee issues";
+}
+
+variable Right_front_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right front knee issues";
+  property "description=Right front knee issues";
+}
+
+variable Left_tibial_periostalgia {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left tibial periostalgia";
+  property "description=Left tibial periostalgia";
+}
+
+variable Right_tibial_periostalgia {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right tibial periostalgia";
+  property "description=Right tibial periostalgia";
+}
+
+variable Left_lateral_calf_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lateral calf issues";
+  property "description=Left lateral calf issues";
+}
+
+variable Left_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left knee issues";
+  property "description=Left knee issues";
+}
+
+variable Right_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right knee issues";
+  property "description=Right knee issues";
+}
+
+variable Left_toe_joint_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left toe joint issues";
+  property "description=Left toe joint issues";
+}
+
+variable Left_big_toe_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left big toe issues";
+  property "description=Left big toe issues";
+}
+
+variable Right_big_toe_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right big toe issues";
+  property "description=Right big toe issues";
+}
+
+variable Left_foot_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left foot issues";
+  property "description=Left foot issues";
+}
+
+variable Left_ankle_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left ankle issues";
+  property "description=Left ankle issues";
+}
+
+variable Right_ankle_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right ankle issues";
+  property "description=Right ankle issues";
+}
+
+variable Left_foot_arch_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left foot arch issues";
+  property "description=Left foot arch issues";
+}
+
+variable Right_foot_arch_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right foot arch issues";
+  property "description=Right foot arch issues";
+}
+
+variable Right_Morton_s_neuroma {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right Morton\\u2019s neuroma";
+  property "description=Right Morton\\u2019s neuroma";
+}
+
+variable Right_toe_joint_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right toe joint issues";
+  property "description=Right toe joint issues";
+}
+
+variable Left_sciatica {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left sciatica";
+  property "description=Left sciatica";
+}
+
+variable Right_sciatica {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right sciatica";
+  property "description=Right sciatica";
+}
+
+variable Left_buttock_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left buttock issues";
+  property "description=Left buttock issues";
+}
+
+variable Left_calf_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left calf issues";
+  property "description=Left calf issues";
+}
+
+variable Right_buttock_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right buttock issues";
+  property "description=Right buttock issues";
+}
+
+variable Left_toe_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left toe issues";
+  property "description=Left toe issues";
+}
+
+variable Right_foot_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right foot issues";
+  property "description=Right foot issues";
+}
+
+variable Right_toe_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right toe issues";
+  property "description=Right toe issues";
+}
+
+variable Right_calf_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right calf issues";
+  property "description=Right calf issues";
+}
+
+variable Right_dorsal_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right dorsal knee issues";
+  property "description=Right dorsal knee issues";
+}
+
+variable Left_dorsal_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left dorsal knee issues";
+  property "description=Left dorsal knee issues";
+}
+
+variable Left_lateral_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lateral knee issues";
+  property "description=Left lateral knee issues";
+}
+
+variable Right_lateral_knee_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right lateral knee issues";
+  property "description=Right lateral knee issues";
+}
+
+variable Left_little_toe_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left little toe issues";
+  property "description=Left little toe issues";
+}
+
+variable Left_lateral_foot_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lateral foot issues";
+  property "description=Left lateral foot issues";
+}
+
+variable Right_lateral_foot_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right lateral foot issues";
+  property "description=Right lateral foot issues";
+}
+
+variable Right_heel_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right heel issues";
+  property "description=Right heel issues";
+}
+
+variable Heel_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Heel issues";
+  property "description=Heel issues";
+}
+
+variable Left_heel_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left heel issues";
+  property "description=Left heel issues";
+}
+
+variable Coccyx_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Coccyx pain";
+  property "description=Coccyx pain";
+}
+
+variable Left_posterior_thigh_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left posterior thigh issues";
+  property "description=Left posterior thigh issues";
+}
+
+variable Right_posterior_thigh_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right posterior thigh issues";
+  property "description=Right posterior thigh issues";
+}
+
+variable Left_Achilles_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left Achilles issues";
+  property "description=Left Achilles issues";
+}
+
+variable Left_Achilles_tendinopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left Achilles tendinopathy";
+  property "description=Left Achilles tendinopathy";
+}
+
+variable Left_Achilles_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left Achilles pain";
+  property "description=Left Achilles pain";
+}
+
+variable Right_Achilles_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right Achilles issues";
+  property "description=Right Achilles issues";
+}
+
+variable Right_Achilles_tendinopathy {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right Achilles tendinopathy";
+  property "description=Right Achilles tendinopathy";
+}
+
+variable Right_Achilles_pain {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right Achilles pain";
+  property "description=Right Achilles pain";
+}
+
+variable Thoracic_back_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Thoracic back issues";
+  property "description=Thoracic back issues";
+}
+
+variable Chest_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Chest issues";
+  property "description=Chest issues";
+}
+
+variable Left_chest_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left chest issues";
+  property "description=Left chest issues";
+}
+
+variable Right_chest_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Right chest issues";
+  property "description=Right chest issues";
+}
+
+variable Thoracic_dysfunction {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Thoracic dysfunction";
+  property "description=Thoracic dysfunction";
+}
+
+variable Upper_abdominal_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Upper abdominal issues";
+  property "description=Upper abdominal issues";
+}
+
+variable Lateral_abdominal_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Lateral abdominal issues";
+  property "description=Lateral abdominal issues";
+}
+
+variable Abdominal_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Abdominal issues";
+  property "description=Abdominal issues";
+}
+
+variable Left_lower_abdominal_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Left lower abdominal issues";
+  property "description=Left lower abdominal issues";
+}
+
+variable Lower_abdominal_issues {
+  type discrete [ 2 ] { false, true };
+  property "original_name=Lower abdominal issues";
+  property "description=Lower abdominal issues";
+}
+
+probability ( Injury_C1_C2_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_C2_C3_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_C3_C4_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_C4_C5_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_C5_C6_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_C6_C7_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_C7_C8_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_C8_T1_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_L1_L2_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_L2_L3_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_L3_L4_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_L4_L5_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_L5_S1_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_S1_S2_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T1_T2_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T10_T11_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T11_T12_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T12_L1_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T2_T3_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T3_T4_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T4_T5_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T5_T6_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T6_T7_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T7_T8_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T8_T9_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Injury_T9_T10_region ) {
+  table 0.5, 0.5;
+}
+
+probability ( Craniocervical_joint_injury ) {
+  table 0.5, 0.5;
+}
+
+probability ( Left_C2_radiculopathy | Injury_C1_C2_region, Craniocervical_joint_injury ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_C2_radiculopathy | Injury_C1_C2_region, Craniocervical_joint_injury ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_C3_radiculopathy | Injury_C2_C3_region, Craniocervical_joint_injury ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_C3_radiculopathy | Injury_C2_C3_region, Craniocervical_joint_injury ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_C4_radiculopathy | Injury_C3_C4_region, Craniocervical_joint_injury ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_C4_radiculopathy | Injury_C3_C4_region, Craniocervical_joint_injury ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_C5_radiculopathy | Injury_C4_C5_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_C5_radiculopathy | Injury_C4_C5_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_C6_radiculopathy | Injury_C5_C6_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_C6_radiculopathy | Injury_C5_C6_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_C7_radiculopathy | Injury_C6_C7_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_C7_radiculopathy | Injury_C6_C7_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_C8_radiculopathy | Injury_C7_C8_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_C8_radiculopathy | Injury_C7_C8_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T1_radiculopathy | Injury_C8_T1_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T1_radiculopathy | Injury_C8_T1_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T2_radiculopathy | Injury_T1_T2_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T2_radiculopathy | Injury_T1_T2_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T3_radiculopathy | Injury_T2_T3_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T3_radiculopathy | Injury_T2_T3_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T4_radiculopathy | Injury_T3_T4_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T4_radiculopathy | Injury_T3_T4_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T5_radiculopathy | Injury_T4_T5_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T5_radiculopathy | Injury_T4_T5_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T6_radiculopathy | Injury_T5_T6_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T6_radiculopathy | Injury_T5_T6_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T7_radiculopathy | Injury_T6_T7_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T7_radiculopathy | Injury_T6_T7_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T8_radiculopathy | Injury_T7_T8_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T8_radiculopathy | Injury_T7_T8_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T9_radiculopathy | Injury_T8_T9_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T9_radiculopathy | Injury_T8_T9_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T10_radiculopathy | Injury_T9_T10_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T10_radiculopathy | Injury_T9_T10_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T11_radiculopathy | Injury_T10_T11_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T11_radiculopathy | Injury_T10_T11_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_T12_radiculopathy | Injury_T11_T12_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_T12_radiculopathy | Injury_T11_T12_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_L1_radiculopathy | Injury_T12_L1_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_L1_radiculopathy | Injury_T12_L1_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_L2_radiculopathy | Injury_L1_L2_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_L2_radiculopathy | Injury_L1_L2_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_L3_radiculopathy | Injury_L2_L3_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_L3_radiculopathy | Injury_L2_L3_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_L4_radiculopathy | Injury_L3_L4_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_L4_radiculopathy | Injury_L3_L4_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_L5_radiculopathy | Injury_L4_L5_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_L5_radiculopathy | Injury_L4_L5_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_S1_radiculopathy | Injury_L5_S1_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_S1_radiculopathy | Injury_L5_S1_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_S2_radiculopathy | Injury_S1_S2_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_S2_radiculopathy | Injury_S1_S2_region ) {
+  default 0.5, 0.5;
+}
+
+probability ( Irritable_bowel_syndrome | Left_T10_radiculopathy, Right_T10_radiculopathy, Left_T11_radiculopathy, Right_T11_radiculopathy, Left_T12_radiculopathy, Right_T12_radiculopathy, Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_neck_problems | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Neck_pain | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_neck_pain | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_tinnitus | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_eye_problems | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_ear_problems | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_tinnitus | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_eye_problems | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_ear_problems | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Headache | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_jaw_problems | Left_C2_radiculopathy, Right_C2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_forehead_headache | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Mouth_problems | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Forehead_headache | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_forehead_headache | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_Patellofemoral_syndrome | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Pharyngeal_discomfort | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_jaw_problems | Left_C2_radiculopathy, Right_C2_radiculopathy, Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Back_headache | Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_back_headache | Left_C3_radiculopathy, Right_C3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_collarbone_pain | Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_collarbone_pain | Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Central_chest_pain | Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_central_chest_pain | Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_central_chest_disorders | Left_C3_radiculopathy, Right_C3_radiculopathy, Left_C4_radiculopathy, Right_C4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_front_shoulder_issues | Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_shoulder_impingement | Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_shoulder_impingement | Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_shoulder_issues | Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_shoulder_trouble | Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_shoulder_issues | Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_shoulder_trouble | Left_C4_radiculopathy, Right_C4_radiculopathy, Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_upper_arm_issues | Left_C5_radiculopathy, Right_C5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_upper_elbow_pain | Left_C5_radiculopathy, Right_C5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Inter_scapular_problems | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_inter_scapular_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_inter_scapular_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lateral_elbow_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lateral_arm_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_lateral_elbow_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_elbow_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_elbow_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_arm_issues | Left_C5_radiculopathy, Right_C5_radiculopathy, Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy, Left_T1_radiculopathy, Right_T1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_thumb_issues | Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_thumb_issues | Left_C6_radiculopathy, Right_C6_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_wrist_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_wrist_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_forearm_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_forearm_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_hand_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_hand_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_arm_fold_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy, Left_T1_radiculopathy, Right_T1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_arm_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy, Left_T1_radiculopathy, Right_T1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_arm_fold_issues | Left_C6_radiculopathy, Right_C6_radiculopathy, Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy, Left_T1_radiculopathy, Right_T1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_medial_elbow_issues | Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_medial_elbow_issues | Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_finger_issues | Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_finger_issues | Left_C7_radiculopathy, Right_C7_radiculopathy, Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_little_finger_issues | Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_little_finger_issues | Left_C8_radiculopathy, Right_C8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_groin_issues | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_medial_groin_issues | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lateral_groin_issues | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Central_groin_issues | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_lateral_groin_issues | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_groin_issues | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_adductor_tendinopathy | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy, Left_S2_radiculopathy, Right_S2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_adductor_tendinopathy | Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy, Left_S2_radiculopathy, Right_S2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_hip_issues | Left_L2_radiculopathy, Right_L2_radiculopathy, Left_L3_radiculopathy, Right_L3_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_back_headache | Left_L2_radiculopathy, Right_L2_radiculopathy, Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Back_issues | Left_L2_radiculopathy, Right_L2_radiculopathy, Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lower_back_pain | Left_L2_radiculopathy, Right_L2_radiculopathy, Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Lower_back_pain | Left_L2_radiculopathy, Right_L2_radiculopathy, Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_lower_back_pain | Left_L2_radiculopathy, Right_L2_radiculopathy, Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_front_thigh_issues | Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_front_thigh_issues | Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_thigh_issues | Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_leg_issues | Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_thigh_issues | Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_leg_issues | Left_L3_radiculopathy, Right_L3_radiculopathy, Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_medial_calf_issues | Left_L4_radiculopathy, Right_L4_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_Patellofemoral_syndrome | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_iliac_crest_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_hip_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_iliac_crest_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_medial_knee_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_front_knee_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_medial_knee_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_front_knee_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_tibial_periostalgia | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_tibial_periostalgia | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lateral_calf_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_knee_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_knee_issues | Left_L4_radiculopathy, Right_L4_radiculopathy, Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_toe_joint_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_big_toe_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_big_toe_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_foot_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_ankle_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_ankle_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_foot_arch_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_foot_arch_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_Morton_s_neuroma | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_toe_joint_issues | Left_L5_radiculopathy, Right_L5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_sciatica | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy, Left_S2_radiculopathy, Right_S2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_sciatica | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy, Left_S2_radiculopathy, Right_S2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_buttock_issues | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_calf_issues | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_buttock_issues | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_toe_issues | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_foot_issues | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_toe_issues | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_calf_issues | Left_L5_radiculopathy, Right_L5_radiculopathy, Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_dorsal_knee_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_dorsal_knee_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lateral_knee_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_lateral_knee_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_little_toe_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lateral_foot_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_lateral_foot_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_heel_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Heel_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_heel_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Coccyx_pain | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_posterior_thigh_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_posterior_thigh_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_Achilles_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_Achilles_tendinopathy | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_Achilles_pain | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_Achilles_issues | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_Achilles_tendinopathy | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_Achilles_pain | Left_S1_radiculopathy, Right_S1_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Thoracic_back_issues | Left_T1_radiculopathy, Right_T1_radiculopathy, Left_T2_radiculopathy, Right_T2_radiculopathy, Left_T3_radiculopathy, Right_T3_radiculopathy, Left_T4_radiculopathy, Right_T4_radiculopathy, Left_T5_radiculopathy, Right_T5_radiculopathy, Left_T6_radiculopathy, Right_T6_radiculopathy, Left_T7_radiculopathy, Right_T7_radiculopathy, Left_T8_radiculopathy, Right_T8_radiculopathy, Left_T9_radiculopathy, Right_T9_radiculopathy, Left_T10_radiculopathy, Right_T10_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Chest_issues | Left_T3_radiculopathy, Right_T3_radiculopathy, Left_T4_radiculopathy, Right_T4_radiculopathy, Left_T5_radiculopathy, Right_T5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_chest_issues | Left_T3_radiculopathy, Right_T3_radiculopathy, Left_T4_radiculopathy, Right_T4_radiculopathy, Left_T5_radiculopathy, Right_T5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Right_chest_issues | Left_T3_radiculopathy, Right_T3_radiculopathy, Left_T4_radiculopathy, Right_T4_radiculopathy, Left_T5_radiculopathy, Right_T5_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Thoracic_dysfunction | Left_T3_radiculopathy, Right_T3_radiculopathy, Left_T4_radiculopathy, Right_T4_radiculopathy, Left_T5_radiculopathy, Right_T5_radiculopathy, Left_T6_radiculopathy, Right_T6_radiculopathy, Left_T7_radiculopathy, Right_T7_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Upper_abdominal_issues | Left_T6_radiculopathy, Right_T6_radiculopathy, Left_T7_radiculopathy, Right_T7_radiculopathy, Left_T8_radiculopathy, Right_T8_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Lateral_abdominal_issues | Left_T6_radiculopathy, Right_T6_radiculopathy, Left_T7_radiculopathy, Right_T7_radiculopathy, Left_T8_radiculopathy, Right_T8_radiculopathy, Left_T9_radiculopathy, Right_T9_radiculopathy, Left_T10_radiculopathy, Right_T10_radiculopathy, Left_T11_radiculopathy, Right_T11_radiculopathy, Left_T12_radiculopathy, Right_T12_radiculopathy, Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Abdominal_issues | Left_T6_radiculopathy, Right_T6_radiculopathy, Left_T7_radiculopathy, Right_T7_radiculopathy, Left_T8_radiculopathy, Right_T8_radiculopathy, Left_T9_radiculopathy, Right_T9_radiculopathy, Left_T10_radiculopathy, Right_T10_radiculopathy, Left_T11_radiculopathy, Right_T11_radiculopathy, Left_T12_radiculopathy, Right_T12_radiculopathy, Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Left_lower_abdominal_issues | Left_T9_radiculopathy, Right_T9_radiculopathy, Left_T10_radiculopathy, Right_T10_radiculopathy, Left_T11_radiculopathy, Right_T11_radiculopathy, Left_T12_radiculopathy, Right_T12_radiculopathy, Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( Lower_abdominal_issues | Left_T9_radiculopathy, Right_T9_radiculopathy, Left_T10_radiculopathy, Right_T10_radiculopathy, Left_T11_radiculopathy, Right_T11_radiculopathy, Left_T12_radiculopathy, Right_T12_radiculopathy, Left_L1_radiculopathy, Right_L1_radiculopathy, Left_L2_radiculopathy, Right_L2_radiculopathy ) {
+  default 0.5, 0.5;
+}

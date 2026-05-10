@@ -1,0 +1,80 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/sachs.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/sachs.bif",
+  "node_ids": {
+    "Erk": "Erk",
+    "PKA": "PKA",
+    "Akt": "Akt",
+    "Mek": "Mek",
+    "PKC": "PKC",
+    "Jnk": "Jnk",
+    "Raf": "Raf",
+    "P38": "P38",
+    "PIP3": "PIP3",
+    "Plcg": "Plcg",
+    "PIP2": "PIP2"
+  },
+  "state_ids": {
+    "Erk": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "PKA": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "Akt": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "Mek": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "PKC": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "Jnk": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "Raf": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "P38": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "PIP3": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "Plcg": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    },
+    "PIP2": {
+      "LOW": "LOW",
+      "AVG": "AVG",
+      "HIGH": "HIGH"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

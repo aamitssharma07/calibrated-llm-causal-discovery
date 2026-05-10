@@ -196,7 +196,7 @@ def ece_10(items: list[dict]):
             continue
         avg_conf = sum(item["confidence_score"] for item in bucket) / len(bucket)
         avg_acc = sum(1 if item["is_correct"] else 0 for item in bucket) / len(bucket)
-        error += (len(bucket) / total) * abs(avg_conf - avg_acc)
+        error += (len(bucket) / total) * (avg_conf - avg_acc) ** 2
     return error
 
 

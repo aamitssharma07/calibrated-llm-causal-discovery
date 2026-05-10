@@ -1,0 +1,57 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/small/asiam.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/asiam.bif",
+  "node_ids": {
+    "asia": "asia",
+    "tub": "tub",
+    "smoke": "smoke",
+    "lung": "lung",
+    "bronc": "bronc",
+    "xray": "xray",
+    "dysp": "dysp"
+  },
+  "state_ids": {
+    "asia": {
+      "false": "false",
+      "true": "true"
+    },
+    "tub": {
+      "false": "false",
+      "true": "true"
+    },
+    "smoke": {
+      "false": "false",
+      "true": "true"
+    },
+    "lung": {
+      "false": "false",
+      "true": "true"
+    },
+    "bronc": {
+      "false": "false",
+      "true": "true"
+    },
+    "xray": {
+      "false": "false",
+      "true": "true"
+    },
+    "dysp": {
+      "false": "false",
+      "true": "true"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [
+    "asia",
+    "tub",
+    "smoke",
+    "lung",
+    "bronc",
+    "xray",
+    "dysp"
+  ],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

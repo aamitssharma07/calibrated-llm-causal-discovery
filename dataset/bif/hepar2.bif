@@ -1,0 +1,708 @@
+// Generated from /home/akumar3/ResearchProjects/CausalDiscovery/dataset/large/hepar2.json
+// CPT note: source JSON contains graph structure, not original CPTs.
+// Root tables and conditional defaults are uniform placeholders.
+network hepar2 {
+  property "source_json=/home/akumar3/ResearchProjects/CausalDiscovery/dataset/large/hepar2.json";
+  property "source_website=https://www.bnlearn.com/bnrepository/discrete-large.html#hepar2";
+  property "source_paper=A. Onisko. Probabilistic Causal Models in Medicine: Application to Diagnosis of Liver Disorders. Ph.D. Dissertation, Institute of Biocybernetics and Biomedical Engineering, Polish Academy of Science, Warsaw, March 2003.";
+}
+
+variable transfusion {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=transfusion";
+  property "description=patient has received a blood transfusion";
+}
+
+variable vh_amn {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=vh_amn";
+  property "description=viral hepatitis";
+}
+
+variable injections {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=injections";
+  property "description=patient has received injections";
+}
+
+variable ChHepatitis {
+  type discrete [ 3 ] { active, persistent, absent };
+  property "original_name=ChHepatitis";
+  property "description=status of chronic hepatitis";
+}
+
+variable fibrosis {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=fibrosis";
+  property "description=liver fibrosis";
+}
+
+variable Steatosis {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=Steatosis";
+  property "description=liver steatosis (fatty liver)";
+}
+
+variable Cirrhosis {
+  type discrete [ 3 ] { decompensate, compensate, absent };
+  property "original_name=Cirrhosis";
+  property "description=status of liver cirrhosis";
+}
+
+variable PBC {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=PBC";
+  property "description=primary biliary cholangitis";
+}
+
+variable Hyperbilirubinemia {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=Hyperbilirubinemia";
+  property "description=high levels of bilirubin in the blood";
+}
+
+variable ESR {
+  type discrete [ 3 ] { a200_50, a49_15, a14_0 };
+  property "original_name=ESR";
+  property "description=erythrocyte sedimentation rate";
+}
+
+variable age {
+  type discrete [ 4 ] { age65_100, age51_65, age31_50, age0_30 };
+  property "original_name=age";
+  property "description=age of the patient";
+}
+
+variable sex {
+  type discrete [ 2 ] { female, male };
+  property "original_name=sex";
+  property "description=gender of the patient";
+}
+
+variable hepatotoxic {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hepatotoxic";
+  property "description=exposure to liver-toxic substances";
+}
+
+variable RHepatitis {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=RHepatitis";
+  property "description=viral hepatitis caused by the R virus";
+}
+
+variable obesity {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=obesity";
+  property "description=obesity";
+}
+
+variable alcoholism {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=alcoholism";
+  property "description=alcoholism";
+}
+
+variable THepatitis {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=THepatitis";
+  property "description=toxic hepatitis";
+}
+
+variable albumin {
+  type discrete [ 3 ] { a70_50, a49_30, a29_0 };
+  property "original_name=albumin";
+  property "description=albumin";
+}
+
+variable alcohol {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=alcohol";
+  property "description=alcohol consumption";
+}
+
+variable alt {
+  type discrete [ 4 ] { a850_200, a199_100, a99_35, a34_0 };
+  property "original_name=alt";
+  property "description=level of alanine aminotransferase in the blood";
+}
+
+variable ama {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=ama";
+  property "description=antimitochondrial antibodies";
+}
+
+variable gallstones {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=gallstones";
+  property "description=gallstones";
+}
+
+variable amylase {
+  type discrete [ 3 ] { a1400_500, a499_300, a299_0 };
+  property "original_name=amylase";
+  property "description=level of amylase in the blood";
+}
+
+variable anorexia {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=anorexia";
+  property "description=anorexia";
+}
+
+variable proteins {
+  type discrete [ 2 ] { a10_6, a5_2 };
+  property "original_name=proteins";
+  property "description=total proteins in the blood";
+}
+
+variable ascites {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=ascites";
+  property "description=ascites (abdominal fluid accumulation)";
+}
+
+variable ast {
+  type discrete [ 4 ] { a700_400, a399_150, a149_40, a39_0 };
+  property "original_name=ast";
+  property "description=aspartate aminotransferase";
+}
+
+variable bilirubin {
+  type discrete [ 4 ] { a88_20, a19_7, a6_2, a1_0 };
+  property "original_name=bilirubin";
+  property "description=level of bilirubin in the blood";
+}
+
+variable platelet {
+  type discrete [ 4 ] { a597_300, a299_150, a149_100, a99_0 };
+  property "original_name=platelet";
+  property "description=evel of platelets in the blood";
+}
+
+variable inr {
+  type discrete [ 3 ] { a200_110, a109_70, a69_0 };
+  property "original_name=inr";
+  property "description=international normalized ratio";
+}
+
+variable bleeding {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=bleeding";
+  property "description=bleeding";
+}
+
+variable carcinoma {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=carcinoma";
+  property "description=liver carcinoma";
+}
+
+variable choledocholithotomy {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=choledocholithotomy";
+  property "description=patient has undergone choledocholithotomy";
+}
+
+variable cholesterol {
+  type discrete [ 3 ] { a999_350, a349_240, a239_0 };
+  property "original_name=cholesterol";
+  property "description=level of cholesterol in the blood";
+}
+
+variable encephalopathy {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=encephalopathy";
+  property "description=hepatic encephalopathy";
+}
+
+variable consciousness {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=consciousness";
+  property "description=altered consciousness";
+}
+
+variable density {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=density";
+  property "description=liver density changes";
+}
+
+variable diabetes {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=diabetes";
+  property "description=diabetes";
+}
+
+variable edema {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=edema";
+  property "description=edema";
+}
+
+variable edge {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=edge";
+  property "description=liver edge abnormalities";
+}
+
+variable fat {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=fat";
+  property "description=liver fat accumulation";
+}
+
+variable fatigue {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=fatigue";
+  property "description=fatigue";
+}
+
+variable flatulence {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=flatulence";
+  property "description=flatulence";
+}
+
+variable ggtp {
+  type discrete [ 4 ] { a640_70, a69_30, a29_10, a9_0 };
+  property "original_name=ggtp";
+  property "description=gamma-glutamyl transferase in the blood";
+}
+
+variable hbc_anti {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hbc_anti";
+  property "description=hepatitis B core antibodies";
+}
+
+variable hbeag {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hbeag";
+  property "description=hepatitis B e antigen";
+}
+
+variable hbsag {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hbsag";
+  property "description=hepatitis B surface antigen";
+}
+
+variable hbsag_anti {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hbsag_anti";
+  property "description=hepatitis B surface antibodies";
+}
+
+variable hcv_anti {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hcv_anti";
+  property "description=hepatitis C antibodies";
+}
+
+variable hepatomegaly {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hepatomegaly";
+  property "description=hepatomegaly (enlarged liver)";
+}
+
+variable hepatalgia {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hepatalgia";
+  property "description=liver pain (hepatalgia)";
+}
+
+variable hospital {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=hospital";
+  property "description=patient has been admitted to the hospital";
+}
+
+variable surgery {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=surgery";
+  property "description=patient has undergone surgery";
+}
+
+variable irregular_liver {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=irregular_liver";
+  property "description=irregular liver surface";
+}
+
+variable itching {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=itching";
+  property "description=itching";
+}
+
+variable jaundice {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=jaundice";
+  property "description=jaundice";
+}
+
+variable joints {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=joints";
+  property "description=joint symptoms";
+}
+
+variable le_cells {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=le_cells";
+  property "description=lupus erythematosus cells";
+}
+
+variable nausea {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=nausea";
+  property "description=nausea";
+}
+
+variable pain {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=pain";
+  property "description=generalized pain";
+}
+
+variable pain_ruq {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=pain_ruq";
+  property "description=pain in the right upper quadrant of the abdomen";
+}
+
+variable palms {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=palms";
+  property "description=palmar erythema";
+}
+
+variable phosphatase {
+  type discrete [ 3 ] { a4000_700, a699_240, a239_0 };
+  property "original_name=phosphatase";
+  property "description=level of alkaline phosphatase in the blood";
+}
+
+variable pressure_ruq {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=pressure_ruq";
+  property "description=pressure in the right upper quadrant of the abdomen";
+}
+
+variable skin {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=skin";
+  property "description=skin symptoms";
+}
+
+variable spiders {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=spiders";
+  property "description=spider angiomas";
+}
+
+variable spleen {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=spleen";
+  property "description=splenomegaly (enlarged spleen)";
+}
+
+variable triglycerides {
+  type discrete [ 3 ] { a17_4, a3_2, a1_0 };
+  property "original_name=triglycerides";
+  property "description=triglycerides in the blood";
+}
+
+variable upper_pain {
+  type discrete [ 2 ] { present, absent };
+  property "original_name=upper_pain";
+  property "description=abdominal pain";
+}
+
+variable urea {
+  type discrete [ 3 ] { a165_50, a49_40, a39_0 };
+  property "original_name=urea";
+  property "description=level of urea in the blood";
+}
+
+probability ( transfusion | hospital, surgery, choledocholithotomy ) {
+  default 0.5, 0.5;
+}
+
+probability ( vh_amn ) {
+  table 0.5, 0.5;
+}
+
+probability ( injections | hospital, surgery, choledocholithotomy ) {
+  default 0.5, 0.5;
+}
+
+probability ( ChHepatitis | vh_amn, injections, transfusion ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( fibrosis | ChHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( Steatosis | alcoholism, obesity ) {
+  default 0.5, 0.5;
+}
+
+probability ( Cirrhosis | fibrosis, Steatosis ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( PBC | sex, age ) {
+  default 0.5, 0.5;
+}
+
+probability ( Hyperbilirubinemia | sex, age ) {
+  default 0.5, 0.5;
+}
+
+probability ( ESR | ChHepatitis, PBC, Steatosis, Hyperbilirubinemia ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( age ) {
+  table 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( sex ) {
+  table 0.5, 0.5;
+}
+
+probability ( hepatotoxic ) {
+  table 0.5, 0.5;
+}
+
+probability ( RHepatitis | hepatotoxic ) {
+  default 0.5, 0.5;
+}
+
+probability ( obesity | diabetes ) {
+  default 0.5, 0.5;
+}
+
+probability ( alcoholism ) {
+  table 0.5, 0.5;
+}
+
+probability ( THepatitis | alcoholism, hepatotoxic ) {
+  default 0.5, 0.5;
+}
+
+probability ( albumin | Cirrhosis ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( alcohol | Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( alt | THepatitis, ChHepatitis, Steatosis, Cirrhosis, RHepatitis ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( ama | PBC ) {
+  default 0.5, 0.5;
+}
+
+probability ( gallstones ) {
+  table 0.5, 0.5;
+}
+
+probability ( amylase | gallstones ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( anorexia | THepatitis, RHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( proteins | Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( ascites | proteins ) {
+  default 0.5, 0.5;
+}
+
+probability ( ast | THepatitis, ChHepatitis, Steatosis, Cirrhosis, RHepatitis ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( bilirubin | gallstones, ChHepatitis, PBC, Cirrhosis, Hyperbilirubinemia ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( platelet | PBC, Cirrhosis ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( inr | THepatitis, ChHepatitis, Cirrhosis, Hyperbilirubinemia ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( bleeding | platelet, inr ) {
+  default 0.5, 0.5;
+}
+
+probability ( carcinoma | PBC, Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( choledocholithotomy | gallstones ) {
+  default 0.5, 0.5;
+}
+
+probability ( cholesterol | ChHepatitis, PBC, Steatosis ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( encephalopathy | PBC, Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( consciousness | encephalopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( density | encephalopathy ) {
+  default 0.5, 0.5;
+}
+
+probability ( diabetes ) {
+  table 0.5, 0.5;
+}
+
+probability ( edema | Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( edge | Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( fat | gallstones ) {
+  default 0.5, 0.5;
+}
+
+probability ( fatigue | THepatitis, ChHepatitis, RHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( flatulence | gallstones ) {
+  default 0.5, 0.5;
+}
+
+probability ( ggtp | THepatitis, ChHepatitis, PBC, Steatosis, Hyperbilirubinemia, RHepatitis ) {
+  default 0.25, 0.25, 0.25, 0.25;
+}
+
+probability ( hbc_anti | vh_amn, ChHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( hbeag | vh_amn, ChHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( hbsag | vh_amn, ChHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( hbsag_anti | vh_amn, ChHepatitis, hbsag ) {
+  default 0.5, 0.5;
+}
+
+probability ( hcv_anti | vh_amn, ChHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( hepatomegaly | THepatitis, Steatosis, Hyperbilirubinemia, RHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( hepatalgia | hepatomegaly ) {
+  default 0.5, 0.5;
+}
+
+probability ( hospital ) {
+  table 0.5, 0.5;
+}
+
+probability ( surgery ) {
+  table 0.5, 0.5;
+}
+
+probability ( irregular_liver | Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( itching | bilirubin ) {
+  default 0.5, 0.5;
+}
+
+probability ( jaundice | bilirubin ) {
+  default 0.5, 0.5;
+}
+
+probability ( joints | PBC ) {
+  default 0.5, 0.5;
+}
+
+probability ( le_cells | PBC ) {
+  default 0.5, 0.5;
+}
+
+probability ( nausea | THepatitis, RHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( pain | PBC, joints ) {
+  default 0.5, 0.5;
+}
+
+probability ( pain_ruq | Steatosis, Hyperbilirubinemia ) {
+  default 0.5, 0.5;
+}
+
+probability ( palms | Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( phosphatase | THepatitis, ChHepatitis, Cirrhosis, RHepatitis ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( pressure_ruq | gallstones, ChHepatitis, PBC ) {
+  default 0.5, 0.5;
+}
+
+probability ( skin | bilirubin ) {
+  default 0.5, 0.5;
+}
+
+probability ( spiders | Cirrhosis ) {
+  default 0.5, 0.5;
+}
+
+probability ( spleen | THepatitis, Cirrhosis, RHepatitis ) {
+  default 0.5, 0.5;
+}
+
+probability ( triglycerides | Steatosis ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}
+
+probability ( upper_pain | gallstones ) {
+  default 0.5, 0.5;
+}
+
+probability ( urea | encephalopathy ) {
+  default 0.333333333333, 0.333333333333, 0.333333333333;
+}

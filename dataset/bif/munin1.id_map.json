@@ -1,0 +1,1564 @@
+{
+  "source_json": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/very_large/munin1.json",
+  "bif_file": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/munin1.bif",
+  "node_ids": {
+    "DIFFN_DISTR": "DIFFN_DISTR",
+    "DIFFN_SEV": "DIFFN_SEV",
+    "DIFFN_TYPE": "DIFFN_TYPE",
+    "DIFFN_MOT_SEV": "DIFFN_MOT_SEV",
+    "DIFFN_M_SEV_DIST": "DIFFN_M_SEV_DIST",
+    "DIFFN_M_SEV_PROX": "DIFFN_M_SEV_PROX",
+    "DIFFN_PATHO": "DIFFN_PATHO",
+    "DIFFN_SENS_SEV": "DIFFN_SENS_SEV",
+    "DIFFN_S_SEV_DIST": "DIFFN_S_SEV_DIST",
+    "DIFFN_TIME": "DIFFN_TIME",
+    "R_APB_EFFMUS": "R_APB_EFFMUS",
+    "R_APB_MULOSS": "R_APB_MULOSS",
+    "R_APB_ALLAMP_WA": "R_APB_ALLAMP_WA",
+    "R_MUSCLE_APB_DENERV": "R_MUSCLE_APB_DENERV",
+    "R_LNL_DIFFN_APB_DENERV": "R_LNL_DIFFN_APB_DENERV",
+    "R_APB_DENERV": "R_APB_DENERV",
+    "R_LNL_DIFFN_APB_DE_REGEN": "R_LNL_DIFFN_APB_DE_REGEN",
+    "R_MYOP_MYDY_APB_DE_REGEN": "R_MYOP_MYDY_APB_DE_REGEN",
+    "R_APB_DE_REGEN": "R_APB_DE_REGEN",
+    "R_APB_NMT": "R_APB_NMT",
+    "R_APB_MUSIZE": "R_APB_MUSIZE",
+    "R_APB_VOL_ACT": "R_APB_VOL_ACT",
+    "R_APB_FORCE": "R_APB_FORCE",
+    "R_LNLT1_LP_BE_APB_MALOSS": "R_LNLT1_LP_BE_APB_MALOSS",
+    "R_DIFFN_LNLW_APB_MALOSS": "R_DIFFN_LNLW_APB_MALOSS",
+    "R_APB_MALOSS": "R_APB_MALOSS",
+    "R_LNL_DIFFN_APB_MUDENS": "R_LNL_DIFFN_APB_MUDENS",
+    "R_MUSCLE_APB_MUDENS": "R_MUSCLE_APB_MUDENS",
+    "R_APB_MUDENS": "R_APB_MUDENS",
+    "R_MED_BLOCK_WA": "R_MED_BLOCK_WA",
+    "R_APB_MUPAMP": "R_APB_MUPAMP",
+    "R_APB_MUPDUR": "R_APB_MUPDUR",
+    "R_APB_MUPINSTAB": "R_APB_MUPINSTAB",
+    "R_APB_MUPSATEL": "R_APB_MUPSATEL",
+    "R_APB_MUSCLE_VOL": "R_APB_MUSCLE_VOL",
+    "R_MYOP_MYDY_APB_MUSIZE": "R_MYOP_MYDY_APB_MUSIZE",
+    "R_LNL_DIFFN_APB_MUSIZE": "R_LNL_DIFFN_APB_MUSIZE",
+    "R_APB_MVA_AMP": "R_APB_MVA_AMP",
+    "R_APB_MVA_RECRUIT": "R_APB_MVA_RECRUIT",
+    "R_LNLT1_LP_BE_APB_NEUR_ACT": "R_LNLT1_LP_BE_APB_NEUR_ACT",
+    "R_DIFFN_LNLW_APB_NEUR_ACT": "R_DIFFN_LNLW_APB_NEUR_ACT",
+    "R_APB_NEUR_ACT": "R_APB_NEUR_ACT",
+    "R_DE_REGEN_APB_NMT": "R_DE_REGEN_APB_NMT",
+    "R_MYAS_APB_NMT": "R_MYAS_APB_NMT",
+    "R_APB_QUAL_MUPAMP": "R_APB_QUAL_MUPAMP",
+    "R_APB_QUAL_MUPDUR": "R_APB_QUAL_MUPDUR",
+    "R_APB_QUAN_MUPPOLY": "R_APB_QUAN_MUPPOLY",
+    "R_APB_QUAL_MUPPOLY": "R_APB_QUAL_MUPPOLY",
+    "R_APB_QUAN_MUPAMP": "R_APB_QUAN_MUPAMP",
+    "R_APB_QUAN_MUPDUR": "R_APB_QUAN_MUPDUR",
+    "R_APB_REPSTIM_CMAPAMP": "R_APB_REPSTIM_CMAPAMP",
+    "R_APB_REPSTIM_DECR": "R_APB_REPSTIM_DECR",
+    "R_APB_REPSTIM_FACILI": "R_APB_REPSTIM_FACILI",
+    "R_APB_REPSTIM_POST_DECR": "R_APB_REPSTIM_POST_DECR",
+    "R_APB_SF_DENSITY": "R_APB_SF_DENSITY",
+    "R_APB_SF_JITTER": "R_APB_SF_JITTER",
+    "R_APB_SPONT_DENERV_ACT": "R_APB_SPONT_DENERV_ACT",
+    "R_APB_SPONT_HF_DISCH": "R_APB_SPONT_HF_DISCH",
+    "R_APB_SPONT_INS_ACT": "R_APB_SPONT_INS_ACT",
+    "R_APB_SPONT_NEUR_DISCH": "R_APB_SPONT_NEUR_DISCH",
+    "R_APB_TA_CONCL": "R_APB_TA_CONCL",
+    "R_DIFFN_APB_DENERV": "R_DIFFN_APB_DENERV",
+    "R_DIFFN_APB_DE_REGEN": "R_DIFFN_APB_DE_REGEN",
+    "R_DIFFN_APB_MALOSS": "R_DIFFN_APB_MALOSS",
+    "R_DIFFN_APB_MUDENS": "R_DIFFN_APB_MUDENS",
+    "R_DIFFN_APB_MUSIZE": "R_DIFFN_APB_MUSIZE",
+    "R_DIFFN_APB_NEUR_ACT": "R_DIFFN_APB_NEUR_ACT",
+    "R_LNLW_APB_DENERV": "R_LNLW_APB_DENERV",
+    "R_DIFFN_LNLW_APB_DENERV": "R_DIFFN_LNLW_APB_DENERV",
+    "R_LNLW_APB_DE_REGEN": "R_LNLW_APB_DE_REGEN",
+    "R_DIFFN_LNLW_APB_DE_REGEN": "R_DIFFN_LNLW_APB_DE_REGEN",
+    "R_LNLW_APB_MALOSS": "R_LNLW_APB_MALOSS",
+    "R_LNLW_APB_MUDENS": "R_LNLW_APB_MUDENS",
+    "R_DIFFN_LNLW_APB_MUDENS": "R_DIFFN_LNLW_APB_MUDENS",
+    "R_LNLW_APB_MUSIZE": "R_LNLW_APB_MUSIZE",
+    "R_DIFFN_LNLW_APB_MUSIZE": "R_DIFFN_LNLW_APB_MUSIZE",
+    "R_LNLW_APB_NEUR_ACT": "R_LNLW_APB_NEUR_ACT",
+    "R_LNLW_MEDD2_DISP_WD": "R_LNLW_MEDD2_DISP_WD",
+    "R_DIFFN_MEDD2_DISP": "R_DIFFN_MEDD2_DISP",
+    "R_DIFFN_LNLW_MEDD2_DISP_WD": "R_DIFFN_LNLW_MEDD2_DISP_WD",
+    "R_LNLW_MEDD2_SALOSS_WD": "R_LNLW_MEDD2_SALOSS_WD",
+    "R_DIFFN_MEDD2_SALOSS": "R_DIFFN_MEDD2_SALOSS",
+    "R_DIFFN_LNLW_MEDD2_SALOSS": "R_DIFFN_LNLW_MEDD2_SALOSS",
+    "R_DIFFN_MEDD2_BLOCK": "R_DIFFN_MEDD2_BLOCK",
+    "R_DIFFN_MEDD2_DIFSLOW": "R_DIFFN_MEDD2_DIFSLOW",
+    "R_DIFFN_MED_BLOCK": "R_DIFFN_MED_BLOCK",
+    "R_DIFFN_MED_DIFSLOW": "R_DIFFN_MED_DIFSLOW",
+    "R_LNLBE_MED_SEV": "R_LNLBE_MED_SEV",
+    "R_LNLBE_MED_TIME": "R_LNLBE_MED_TIME",
+    "R_LNLBE_MED_PATHO": "R_LNLBE_MED_PATHO",
+    "R_LNLBE_APB_DENERV": "R_LNLBE_APB_DENERV",
+    "R_LNLBE_APB_DE_REGEN": "R_LNLBE_APB_DE_REGEN",
+    "R_LNLBE_APB_MALOSS": "R_LNLBE_APB_MALOSS",
+    "R_LNLBE_APB_MUDENS": "R_LNLBE_APB_MUDENS",
+    "R_LNLBE_APB_MUSIZE": "R_LNLBE_APB_MUSIZE",
+    "R_LNLBE_APB_NEUR_ACT": "R_LNLBE_APB_NEUR_ACT",
+    "R_LNLBE_MEDD2_BLOCK_EW": "R_LNLBE_MEDD2_BLOCK_EW",
+    "R_LNLBE_MEDD2_DIFSLOW_WD": "R_LNLBE_MEDD2_DIFSLOW_WD",
+    "R_LNLBE_MEDD2_DISP_EW": "R_LNLBE_MEDD2_DISP_EW",
+    "R_LNLBE_MEDD2_LD_EW": "R_LNLBE_MEDD2_LD_EW",
+    "R_LNLBE_MEDD2_RD_EW": "R_LNLBE_MEDD2_RD_EW",
+    "R_LNLBE_MEDD2_SALOSS_EW": "R_LNLBE_MEDD2_SALOSS_EW",
+    "R_LNLBE_MED_BLOCK": "R_LNLBE_MED_BLOCK",
+    "R_LNLBE_MED_DIFSLOW": "R_LNLBE_MED_DIFSLOW",
+    "R_LNLLP_APB_DENERV": "R_LNLLP_APB_DENERV",
+    "R_LNLLP_APB_DE_REGEN": "R_LNLLP_APB_DE_REGEN",
+    "R_LNLLP_APB_MALOSS": "R_LNLLP_APB_MALOSS",
+    "R_LNLLP_APB_MUDENS": "R_LNLLP_APB_MUDENS",
+    "R_LNLLP_APB_MUSIZE": "R_LNLLP_APB_MUSIZE",
+    "R_LNLLP_APB_NEUR_ACT": "R_LNLLP_APB_NEUR_ACT",
+    "R_LNLT1_APB_DENERV": "R_LNLT1_APB_DENERV",
+    "R_LNLT1_APB_DE_REGEN": "R_LNLT1_APB_DE_REGEN",
+    "R_LNLT1_APB_MALOSS": "R_LNLT1_APB_MALOSS",
+    "R_LNLT1_APB_MUDENS": "R_LNLT1_APB_MUDENS",
+    "R_LNLT1_APB_MUSIZE": "R_LNLT1_APB_MUSIZE",
+    "R_LNLT1_APB_NEUR_ACT": "R_LNLT1_APB_NEUR_ACT",
+    "R_LNLT1_LP_APB_DENERV": "R_LNLT1_LP_APB_DENERV",
+    "R_LNLT1_LP_APB_DE_REGEN": "R_LNLT1_LP_APB_DE_REGEN",
+    "R_LNLT1_LP_APB_MALOSS": "R_LNLT1_LP_APB_MALOSS",
+    "R_LNLT1_LP_APB_MUDENS": "R_LNLT1_LP_APB_MUDENS",
+    "R_LNLT1_LP_APB_MUSIZE": "R_LNLT1_LP_APB_MUSIZE",
+    "R_LNLT1_LP_APB_NEUR_ACT": "R_LNLT1_LP_APB_NEUR_ACT",
+    "R_LNLT1_LP_BE_APB_DENERV": "R_LNLT1_LP_BE_APB_DENERV",
+    "R_LNLT1_LP_BE_APB_DE_REGEN": "R_LNLT1_LP_BE_APB_DE_REGEN",
+    "R_LNLT1_LP_BE_APB_MUDENS": "R_LNLT1_LP_BE_APB_MUDENS",
+    "R_LNLT1_LP_BE_APB_MUSIZE": "R_LNLT1_LP_BE_APB_MUSIZE",
+    "R_LNLW_MED_SEV": "R_LNLW_MED_SEV",
+    "R_LNLW_MED_TIME": "R_LNLW_MED_TIME",
+    "R_LNLW_MED_PATHO": "R_LNLW_MED_PATHO",
+    "R_LNLW_MEDD2_BLOCK_WD": "R_LNLW_MEDD2_BLOCK_WD",
+    "R_LNLW_MEDD2_LD_WD": "R_LNLW_MEDD2_LD_WD",
+    "R_LNLW_MEDD2_RD_WD": "R_LNLW_MEDD2_RD_WD",
+    "R_LNLW_MED_BLOCK": "R_LNLW_MED_BLOCK",
+    "R_MEDD2_DISP_WD": "R_MEDD2_DISP_WD",
+    "R_MEDD2_EFFAXLOSS": "R_MEDD2_EFFAXLOSS",
+    "R_MEDD2_ALLAMP_WD": "R_MEDD2_ALLAMP_WD",
+    "R_MEDD2_LSLOW_EW": "R_MEDD2_LSLOW_EW",
+    "R_MEDD2_DSLOW_EW": "R_MEDD2_DSLOW_EW",
+    "R_MEDD2_ALLCV_EW": "R_MEDD2_ALLCV_EW",
+    "R_MEDD2_LSLOW_WD": "R_MEDD2_LSLOW_WD",
+    "R_MEDD2_DSLOW_WD": "R_MEDD2_DSLOW_WD",
+    "R_MEDD2_ALLCV_WD": "R_MEDD2_ALLCV_WD",
+    "R_MEDD2_DISP_EWD": "R_MEDD2_DISP_EWD",
+    "R_MEDD2_BLOCK_EW": "R_MEDD2_BLOCK_EW",
+    "R_MEDD2_AMPR_EW": "R_MEDD2_AMPR_EW",
+    "R_MEDD2_AMP_WD": "R_MEDD2_AMP_WD",
+    "R_MEDD2_BLOCK_WD": "R_MEDD2_BLOCK_WD",
+    "R_MEDD2_CV_EW": "R_MEDD2_CV_EW",
+    "R_MEDD2_CV_WD": "R_MEDD2_CV_WD",
+    "R_MEDD2_DIFSLOW_EW": "R_MEDD2_DIFSLOW_EW",
+    "R_MEDD2_DIFSLOW_WD": "R_MEDD2_DIFSLOW_WD",
+    "R_MEDD2_DISP_EW": "R_MEDD2_DISP_EW",
+    "R_MEDD2_SALOSS": "R_MEDD2_SALOSS",
+    "R_MEDD2_LD_EW": "R_MEDD2_LD_EW",
+    "R_MEDD2_LD_WD": "R_MEDD2_LD_WD",
+    "R_MEDD2_RD_EW": "R_MEDD2_RD_EW",
+    "R_MEDD2_RD_WD": "R_MEDD2_RD_WD",
+    "R_MED_DCV_EW": "R_MED_DCV_EW",
+    "R_MED_RDLDCV_EW": "R_MED_RDLDCV_EW",
+    "R_MED_ALLCV_EW": "R_MED_ALLCV_EW",
+    "R_MED_RDLDDEL": "R_MED_RDLDDEL",
+    "R_MED_DCV_WA": "R_MED_DCV_WA",
+    "R_MED_ALLDEL_WA": "R_MED_ALLDEL_WA",
+    "R_MED_BLOCK_EW": "R_MED_BLOCK_EW",
+    "R_MED_AMPR_EW": "R_MED_AMPR_EW",
+    "R_MED_AMP_WA": "R_MED_AMP_WA",
+    "R_MED_CV_EW": "R_MED_CV_EW",
+    "R_MED_DIFSLOW_EW": "R_MED_DIFSLOW_EW",
+    "R_MED_DIFSLOW_WA": "R_MED_DIFSLOW_WA",
+    "R_MED_LAT_WA": "R_MED_LAT_WA",
+    "R_MED_LD_EW": "R_MED_LD_EW",
+    "R_MED_LD_WA": "R_MED_LD_WA",
+    "R_MED_RD_EW": "R_MED_RD_EW",
+    "R_MED_RD_WA": "R_MED_RD_WA",
+    "R_MYOP_MYDY_APB_DENERV": "R_MYOP_MYDY_APB_DENERV",
+    "R_NMT_APB_DENERV": "R_NMT_APB_DENERV",
+    "R_MYOP_MYDY_APB_MUDENS": "R_MYOP_MYDY_APB_MUDENS",
+    "R_MYAS_APB_MUDENS": "R_MYAS_APB_MUDENS",
+    "R_MYDY_APB_DENERV": "R_MYDY_APB_DENERV",
+    "R_MYDY_APB_DE_REGEN": "R_MYDY_APB_DE_REGEN",
+    "R_MYDY_APB_MUDENS": "R_MYDY_APB_MUDENS",
+    "R_MYDY_APB_MUSIZE": "R_MYDY_APB_MUSIZE",
+    "R_MYOP_APB_DENERV": "R_MYOP_APB_DENERV",
+    "R_MYOP_APB_DE_REGEN": "R_MYOP_APB_DE_REGEN",
+    "R_MYOP_APB_MUDENS": "R_MYOP_APB_MUDENS",
+    "R_MYOP_APB_MUSIZE": "R_MYOP_APB_MUSIZE"
+  },
+  "state_ids": {
+    "DIFFN_DISTR": {
+      "DIST": "DIST",
+      "PROX": "PROX",
+      "RANDOM": "RANDOM"
+    },
+    "DIFFN_SEV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "DIFFN_TYPE": {
+      "MOTOR": "MOTOR",
+      "MIXED": "MIXED",
+      "SENS": "SENS"
+    },
+    "DIFFN_MOT_SEV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "DIFFN_M_SEV_DIST": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "DIFFN_M_SEV_PROX": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "DIFFN_PATHO": {
+      "DEMY": "DEMY",
+      "BLOCK": "BLOCK",
+      "AXONAL": "AXONAL",
+      "V_E_REIN": "V_E_REIN",
+      "E_REIN": "E_REIN"
+    },
+    "DIFFN_SENS_SEV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "DIFFN_S_SEV_DIST": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "DIFFN_TIME": {
+      "ACUTE": "ACUTE",
+      "SUBACUTE": "SUBACUTE",
+      "CHRONIC": "CHRONIC",
+      "OLD": "OLD"
+    },
+    "R_APB_EFFMUS": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE",
+      "OTHER": "OTHER"
+    },
+    "R_APB_MULOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL",
+      "OTHER": "OTHER"
+    },
+    "R_APB_ALLAMP_WA": {
+      "ZERO": "ZERO",
+      "A0_01": "A0_01",
+      "A0_10": "A0_10",
+      "A0_30": "A0_30",
+      "A0_70": "A0_70",
+      "A1_00": "A1_00",
+      "A2_00": "A2_00",
+      "A4_00": "A4_00",
+      "A8_00": "A8_00"
+    },
+    "R_MUSCLE_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNL_DIFFN_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNL_DIFFN_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_MYOP_MYDY_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_APB_NMT": {
+      "NO": "NO",
+      "MOD_PRE": "MOD_PRE",
+      "SEV_PRE": "SEV_PRE",
+      "MLD_POST": "MLD_POST",
+      "MOD_POST": "MOD_POST",
+      "SEV_POST": "SEV_POST",
+      "MIXED": "MIXED"
+    },
+    "R_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE",
+      "OTHER": "OTHER"
+    },
+    "R_APB_VOL_ACT": {
+      "NORMAL": "NORMAL",
+      "REDUCED": "REDUCED",
+      "V_RED": "V_RED",
+      "ABSENT": "ABSENT"
+    },
+    "R_APB_FORCE": {
+      "5": "n_5",
+      "4": "n_4",
+      "3": "n_3",
+      "2": "n_2",
+      "1": "n_1",
+      "0": "n_0"
+    },
+    "R_LNLT1_LP_BE_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_DIFFN_LNLW_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL",
+      "OTHER": "OTHER"
+    },
+    "R_LNL_DIFFN_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_MUSCLE_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_MED_BLOCK_WA": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_APB_MUPAMP": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE",
+      "OTHER": "OTHER"
+    },
+    "R_APB_MUPDUR": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE",
+      "OTHER": "OTHER"
+    },
+    "R_APB_MUPINSTAB": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_APB_MUPSATEL": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_APB_MUSCLE_VOL": {
+      "ATROPHIC": "ATROPHIC",
+      "NORMAL": "NORMAL"
+    },
+    "R_MYOP_MYDY_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_LNL_DIFFN_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_APB_MVA_AMP": {
+      "INCR": "INCR",
+      "NORMAL": "NORMAL",
+      "REDUCED": "REDUCED"
+    },
+    "R_APB_MVA_RECRUIT": {
+      "FULL": "FULL",
+      "REDUCED": "REDUCED",
+      "DISCRETE": "DISCRETE",
+      "NO_UNITS": "NO_UNITS"
+    },
+    "R_LNLT1_LP_BE_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_DIFFN_LNLW_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_DE_REGEN_APB_NMT": {
+      "NO": "NO",
+      "MOD_PRE": "MOD_PRE",
+      "SEV_PRE": "SEV_PRE",
+      "MLD_POST": "MLD_POST",
+      "MOD_POST": "MOD_POST",
+      "SEV_POST": "SEV_POST",
+      "MIXED": "MIXED"
+    },
+    "R_MYAS_APB_NMT": {
+      "NO": "NO",
+      "MOD_PRE": "MOD_PRE",
+      "SEV_PRE": "SEV_PRE",
+      "MLD_POST": "MLD_POST",
+      "MOD_POST": "MOD_POST",
+      "SEV_POST": "SEV_POST",
+      "MIXED": "MIXED"
+    },
+    "R_APB_QUAL_MUPAMP": {
+      "V_RED": "V_RED",
+      "REDUCED": "REDUCED",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_APB_QUAL_MUPDUR": {
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR"
+    },
+    "R_APB_QUAN_MUPPOLY": {
+      "__12_": "n_12",
+      "12_24_": "n_12_24",
+      "__24_": "n_24"
+    },
+    "R_APB_QUAL_MUPPOLY": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR"
+    },
+    "R_APB_QUAN_MUPAMP": {
+      "UV34": "UV34",
+      "UV44": "UV44",
+      "UV58": "UV58",
+      "UV74": "UV74",
+      "UV94": "UV94",
+      "UV122": "UV122",
+      "UV156": "UV156",
+      "UV200": "UV200",
+      "UV260": "UV260",
+      "UV330": "UV330",
+      "UV420": "UV420",
+      "UV540": "UV540",
+      "UV700": "UV700",
+      "UV900": "UV900",
+      "UV1150": "UV1150",
+      "UV1480": "UV1480",
+      "UV1900": "UV1900",
+      "UV2440": "UV2440",
+      "UV3130": "UV3130",
+      "UV4020": "UV4020"
+    },
+    "R_APB_QUAN_MUPDUR": {
+      "MS3": "MS3",
+      "MS4": "MS4",
+      "MS5": "MS5",
+      "MS6": "MS6",
+      "MS7": "MS7",
+      "MS8": "MS8",
+      "MS9": "MS9",
+      "MS10": "MS10",
+      "MS11": "MS11",
+      "MS12": "MS12",
+      "MS13": "MS13",
+      "MS14": "MS14",
+      "MS15": "MS15",
+      "MS16": "MS16",
+      "MS17": "MS17",
+      "MS18": "MS18",
+      "MS19": "MS19",
+      "MS20": "MS20",
+      "MS_20": "MS_20"
+    },
+    "R_APB_REPSTIM_CMAPAMP": {
+      "MV_000": "MV_000",
+      "MV_032": "MV_032",
+      "MV_044": "MV_044",
+      "MV_063": "MV_063",
+      "MV_088": "MV_088",
+      "MV_13": "MV_13",
+      "MV_18": "MV_18",
+      "MV_25": "MV_25",
+      "MV_35": "MV_35",
+      "MV_5": "MV_5",
+      "MV_71": "MV_71",
+      "MV1": "MV1",
+      "MV1_4": "MV1_4",
+      "MV2": "MV2",
+      "MV2_8": "MV2_8",
+      "MV4": "MV4",
+      "MV5_6": "MV5_6",
+      "MV8": "MV8",
+      "MV11_3": "MV11_3",
+      "MV16": "MV16",
+      "MV22_6": "MV22_6"
+    },
+    "R_APB_REPSTIM_DECR": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "INCON": "INCON"
+    },
+    "R_APB_REPSTIM_FACILI": {
+      "NO": "NO",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "REDUCED": "REDUCED"
+    },
+    "R_APB_REPSTIM_POST_DECR": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "INCON": "INCON"
+    },
+    "R_APB_SF_DENSITY": {
+      "__2SD": "n_2SD",
+      "2_4SD": "n_2_4SD",
+      "__4SD": "n_4SD"
+    },
+    "R_APB_SF_JITTER": {
+      "NORMAL": "NORMAL",
+      "2_5": "n_2_5",
+      "5_10": "n_5_10",
+      "__10": "n_10"
+    },
+    "R_APB_SPONT_DENERV_ACT": {
+      "NO": "NO",
+      "SOME": "SOME",
+      "MOD": "MOD",
+      "ABUNDANT": "ABUNDANT"
+    },
+    "R_APB_SPONT_HF_DISCH": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_APB_SPONT_INS_ACT": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR"
+    },
+    "R_APB_SPONT_NEUR_DISCH": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_APB_TA_CONCL": {
+      "__5ABOVE": "n_5ABOVE",
+      "2_5ABOVE": "n_2_5ABOVE",
+      "NORMAL": "NORMAL",
+      "2_5BELOW": "n_2_5BELOW",
+      "__5BELOW": "n_5BELOW",
+      "OTHER": "OTHER"
+    },
+    "R_DIFFN_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_DIFFN_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_DIFFN_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_DIFFN_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_DIFFN_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_DIFFN_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_LNLW_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_DIFFN_LNLW_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLW_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_DIFFN_LNLW_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_LNLW_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLW_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_DIFFN_LNLW_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_LNLW_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_DIFFN_LNLW_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_LNLW_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_LNLW_MEDD2_DISP_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_DIFFN_MEDD2_DISP": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_DIFFN_LNLW_MEDD2_DISP_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLW_MEDD2_SALOSS_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_DIFFN_MEDD2_SALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_DIFFN_LNLW_MEDD2_SALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_DIFFN_MEDD2_BLOCK": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_DIFFN_MEDD2_DIFSLOW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_DIFFN_MED_BLOCK": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_DIFFN_MED_DIFSLOW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLBE_MED_SEV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLBE_MED_TIME": {
+      "ACUTE": "ACUTE",
+      "SUBACUTE": "SUBACUTE",
+      "CHRONIC": "CHRONIC",
+      "OLD": "OLD"
+    },
+    "R_LNLBE_MED_PATHO": {
+      "DEMY": "DEMY",
+      "BLOCK": "BLOCK",
+      "AXONAL": "AXONAL",
+      "V_E_REIN": "V_E_REIN",
+      "E_REIN": "E_REIN"
+    },
+    "R_LNLBE_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLBE_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_LNLBE_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLBE_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_LNLBE_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_LNLBE_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_LNLBE_MEDD2_BLOCK_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLBE_MEDD2_DIFSLOW_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLBE_MEDD2_DISP_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLBE_MEDD2_LD_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLBE_MEDD2_RD_EW": {
+      "NO": "NO",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLBE_MEDD2_SALOSS_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLBE_MED_BLOCK": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLBE_MED_DIFSLOW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLLP_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLLP_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_LNLLP_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLLP_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_LNLLP_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_LNLLP_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_LNLT1_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLT1_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_LNLT1_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLT1_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_LNLT1_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_LNLT1_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_LNLT1_LP_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLT1_LP_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_LNLT1_LP_APB_MALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLT1_LP_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_LNLT1_LP_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_LNLT1_LP_APB_NEUR_ACT": {
+      "NO": "NO",
+      "FASCIC": "FASCIC",
+      "NEUROMYO": "NEUROMYO",
+      "MYOKYMIA": "MYOKYMIA",
+      "TETANUS": "TETANUS",
+      "OTHER": "OTHER"
+    },
+    "R_LNLT1_LP_BE_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLT1_LP_BE_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_LNLT1_LP_BE_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_LNLT1_LP_BE_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_LNLW_MED_SEV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLW_MED_TIME": {
+      "ACUTE": "ACUTE",
+      "SUBACUTE": "SUBACUTE",
+      "CHRONIC": "CHRONIC",
+      "OLD": "OLD"
+    },
+    "R_LNLW_MED_PATHO": {
+      "DEMY": "DEMY",
+      "BLOCK": "BLOCK",
+      "AXONAL": "AXONAL",
+      "V_E_REIN": "V_E_REIN",
+      "E_REIN": "E_REIN"
+    },
+    "R_LNLW_MEDD2_BLOCK_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_LNLW_MEDD2_LD_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLW_MEDD2_RD_WD": {
+      "NO": "NO",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_LNLW_MED_BLOCK": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_MEDD2_DISP_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MEDD2_EFFAXLOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_MEDD2_ALLAMP_WD": {
+      "ZERO": "ZERO",
+      "A0_01": "A0_01",
+      "A0_10": "A0_10",
+      "A0_30": "A0_30",
+      "A0_70": "A0_70",
+      "A1_00": "A1_00"
+    },
+    "R_MEDD2_LSLOW_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "V_SEV": "V_SEV"
+    },
+    "R_MEDD2_DSLOW_EW": {
+      "M_S60": "M_S60",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S36": "M_S36",
+      "M_S28": "M_S28",
+      "M_S20": "M_S20",
+      "M_S14": "M_S14",
+      "M_S08": "M_S08",
+      "M_S00": "M_S00"
+    },
+    "R_MEDD2_ALLCV_EW": {
+      "M_S60": "M_S60",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S36": "M_S36",
+      "M_S28": "M_S28",
+      "M_S20": "M_S20",
+      "M_S14": "M_S14",
+      "M_S08": "M_S08",
+      "M_S00": "M_S00"
+    },
+    "R_MEDD2_LSLOW_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "V_SEV": "V_SEV"
+    },
+    "R_MEDD2_DSLOW_WD": {
+      "M_S60": "M_S60",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S36": "M_S36",
+      "M_S28": "M_S28",
+      "M_S20": "M_S20",
+      "M_S14": "M_S14",
+      "M_S08": "M_S08",
+      "M_S00": "M_S00"
+    },
+    "R_MEDD2_ALLCV_WD": {
+      "M_S60": "M_S60",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S36": "M_S36",
+      "M_S28": "M_S28",
+      "M_S20": "M_S20",
+      "M_S14": "M_S14",
+      "M_S08": "M_S08",
+      "M_S00": "M_S00"
+    },
+    "R_MEDD2_DISP_EWD": {
+      "R0_15": "R0_15",
+      "R0_25": "R0_25",
+      "R0_35": "R0_35",
+      "R0_45": "R0_45",
+      "R0_55": "R0_55",
+      "R0_65": "R0_65",
+      "R0_75": "R0_75",
+      "R0_85": "R0_85",
+      "R0_95": "R0_95"
+    },
+    "R_MEDD2_BLOCK_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_MEDD2_AMPR_EW": {
+      "R0_0": "R0_0",
+      "R0_1": "R0_1",
+      "R0_2": "R0_2",
+      "R0_3": "R0_3",
+      "R0_4": "R0_4",
+      "R0_5": "R0_5",
+      "R0_6": "R0_6",
+      "R0_7": "R0_7",
+      "R0_8": "R0_8",
+      "R0_9": "R0_9",
+      "R1_0": "R1_0",
+      "R_1_1": "R_1_1"
+    },
+    "R_MEDD2_AMP_WD": {
+      "UV_0_63": "UV_0_63",
+      "UV0_88": "UV0_88",
+      "UV1_25": "UV1_25",
+      "UV1_77": "UV1_77",
+      "UV2_50": "UV2_50",
+      "UV3_50": "UV3_50",
+      "UV5_00": "UV5_00",
+      "UV7_10": "UV7_10",
+      "UV10_0": "UV10_0",
+      "UV14_0": "UV14_0",
+      "UV20_0": "UV20_0",
+      "UV28_0": "UV28_0",
+      "UV40_0": "UV40_0",
+      "UV57_0": "UV57_0",
+      "UV_80_0": "UV_80_0"
+    },
+    "R_MEDD2_BLOCK_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_MEDD2_CV_EW": {
+      "M_S00": "M_S00",
+      "M_S04": "M_S04",
+      "M_S08": "M_S08",
+      "M_S12": "M_S12",
+      "M_S16": "M_S16",
+      "M_S20": "M_S20",
+      "M_S24": "M_S24",
+      "M_S28": "M_S28",
+      "M_S32": "M_S32",
+      "M_S36": "M_S36",
+      "M_S40": "M_S40",
+      "M_S44": "M_S44",
+      "M_S48": "M_S48",
+      "M_S52": "M_S52",
+      "M_S56": "M_S56",
+      "M_S60": "M_S60",
+      "M_S64": "M_S64",
+      "M_S68": "M_S68",
+      "M_S72": "M_S72",
+      "M_S_76": "M_S_76"
+    },
+    "R_MEDD2_CV_WD": {
+      "M_S00": "M_S00",
+      "M_S04": "M_S04",
+      "M_S08": "M_S08",
+      "M_S12": "M_S12",
+      "M_S16": "M_S16",
+      "M_S20": "M_S20",
+      "M_S24": "M_S24",
+      "M_S28": "M_S28",
+      "M_S32": "M_S32",
+      "M_S36": "M_S36",
+      "M_S40": "M_S40",
+      "M_S44": "M_S44",
+      "M_S48": "M_S48",
+      "M_S52": "M_S52",
+      "M_S56": "M_S56",
+      "M_S60": "M_S60",
+      "M_S64": "M_S64",
+      "M_S68": "M_S68",
+      "M_S_72": "M_S_72"
+    },
+    "R_MEDD2_DIFSLOW_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MEDD2_DIFSLOW_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MEDD2_DISP_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MEDD2_SALOSS": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_MEDD2_LD_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MEDD2_LD_WD": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MEDD2_RD_EW": {
+      "NO": "NO",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MEDD2_RD_WD": {
+      "NO": "NO",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MED_DCV_EW": {
+      "M_S60": "M_S60",
+      "M_S56": "M_S56",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S36": "M_S36",
+      "M_S28": "M_S28",
+      "M_S20": "M_S20",
+      "M_S14": "M_S14",
+      "M_S08": "M_S08",
+      "M_S00": "M_S00"
+    },
+    "R_MED_RDLDCV_EW": {
+      "M_S60": "M_S60",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S27": "M_S27",
+      "M_S15": "M_S15",
+      "M_S07": "M_S07"
+    },
+    "R_MED_ALLCV_EW": {
+      "M_S60": "M_S60",
+      "M_S56": "M_S56",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S36": "M_S36",
+      "M_S28": "M_S28",
+      "M_S20": "M_S20",
+      "M_S14": "M_S14",
+      "M_S08": "M_S08",
+      "M_S00": "M_S00"
+    },
+    "R_MED_RDLDDEL": {
+      "MS3_1": "MS3_1",
+      "MS3_9": "MS3_9",
+      "MS4_7": "MS4_7",
+      "MS10_1": "MS10_1",
+      "MS20_1": "MS20_1"
+    },
+    "R_MED_DCV_WA": {
+      "M_S60": "M_S60",
+      "M_S52": "M_S52",
+      "M_S44": "M_S44",
+      "M_S36": "M_S36",
+      "M_S28": "M_S28",
+      "M_S20": "M_S20",
+      "M_S14": "M_S14",
+      "M_S08": "M_S08",
+      "M_S00": "M_S00"
+    },
+    "R_MED_ALLDEL_WA": {
+      "MS0_0": "MS0_0",
+      "MS0_4": "MS0_4",
+      "MS0_8": "MS0_8",
+      "MS1_6": "MS1_6",
+      "MS3_2": "MS3_2",
+      "MS6_4": "MS6_4",
+      "MS12_8": "MS12_8",
+      "MS25_6": "MS25_6",
+      "INFIN": "INFIN"
+    },
+    "R_MED_BLOCK_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV",
+      "TOTAL": "TOTAL"
+    },
+    "R_MED_AMPR_EW": {
+      "R_1_1": "R_1_1",
+      "R1_0": "R1_0",
+      "R0_9": "R0_9",
+      "R0_8": "R0_8",
+      "R0_7": "R0_7",
+      "R0_6": "R0_6",
+      "R0_5": "R0_5",
+      "R0_4": "R0_4",
+      "R0_3": "R0_3",
+      "R0_2": "R0_2",
+      "R0_1": "R0_1",
+      "R0_0": "R0_0"
+    },
+    "R_MED_AMP_WA": {
+      "MV_000": "MV_000",
+      "MV_13": "MV_13",
+      "MV_18": "MV_18",
+      "MV_25": "MV_25",
+      "MV_35": "MV_35",
+      "MV_5": "MV_5",
+      "MV_71": "MV_71",
+      "MV1": "MV1",
+      "MV1_4": "MV1_4",
+      "MV2": "MV2",
+      "MV2_8": "MV2_8",
+      "MV4": "MV4",
+      "MV5_6": "MV5_6",
+      "MV8": "MV8",
+      "MV11_3": "MV11_3",
+      "MV16": "MV16",
+      "MV22_6": "MV22_6"
+    },
+    "R_MED_CV_EW": {
+      "M_S00": "M_S00",
+      "M_S04": "M_S04",
+      "M_S08": "M_S08",
+      "M_S12": "M_S12",
+      "M_S16": "M_S16",
+      "M_S20": "M_S20",
+      "M_S24": "M_S24",
+      "M_S28": "M_S28",
+      "M_S32": "M_S32",
+      "M_S36": "M_S36",
+      "M_S40": "M_S40",
+      "M_S44": "M_S44",
+      "M_S48": "M_S48",
+      "M_S52": "M_S52",
+      "M_S56": "M_S56",
+      "M_S60": "M_S60",
+      "M_S64": "M_S64",
+      "M_S68": "M_S68",
+      "M_S72": "M_S72"
+    },
+    "R_MED_DIFSLOW_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MED_DIFSLOW_WA": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MED_LAT_WA": {
+      "MS2_3": "MS2_3",
+      "MS2_7": "MS2_7",
+      "MS3_1": "MS3_1",
+      "MS3_5": "MS3_5",
+      "MS3_9": "MS3_9",
+      "MS4_3": "MS4_3",
+      "MS4_7": "MS4_7",
+      "MS5_3": "MS5_3",
+      "MS5_9": "MS5_9",
+      "MS6_5": "MS6_5",
+      "MS7_1": "MS7_1",
+      "MS8_0": "MS8_0",
+      "MS9_0": "MS9_0",
+      "MS10_0": "MS10_0",
+      "MS12_0": "MS12_0",
+      "MS14_0": "MS14_0",
+      "MS16_0": "MS16_0",
+      "MS18_0": "MS18_0",
+      "INFIN": "INFIN"
+    },
+    "R_MED_LD_EW": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MED_LD_WA": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MED_RD_EW": {
+      "NO": "NO",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MED_RD_WA": {
+      "NO": "NO",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MYOP_MYDY_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_NMT_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MYOP_MYDY_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_MYAS_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_MYDY_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MYDY_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_MYDY_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_MYDY_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    },
+    "R_MYOP_APB_DENERV": {
+      "NO": "NO",
+      "MILD": "MILD",
+      "MOD": "MOD",
+      "SEV": "SEV"
+    },
+    "R_MYOP_APB_DE_REGEN": {
+      "NO": "NO",
+      "YES": "YES"
+    },
+    "R_MYOP_APB_MUDENS": {
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "V_INCR": "V_INCR"
+    },
+    "R_MYOP_APB_MUSIZE": {
+      "V_SMALL": "V_SMALL",
+      "SMALL": "SMALL",
+      "NORMAL": "NORMAL",
+      "INCR": "INCR",
+      "LARGE": "LARGE",
+      "V_LARGE": "V_LARGE"
+    }
+  },
+  "missing_states_filled_with": [
+    "false",
+    "true"
+  ],
+  "nodes_missing_states": [],
+  "cpt_note": "Uniform placeholder probabilities; original CPTs are not present in the JSON."
+}

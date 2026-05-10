@@ -1,0 +1,92 @@
+[
+  {
+    "dataset": "sachs",
+    "nodes": 11,
+    "edges": 17,
+    "states_from_json": 11,
+    "nodes_missing_states": 0,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/sachs.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/sachs.id_map.json"
+  },
+  {
+    "dataset": "aircraft_vulnerability",
+    "nodes": 8,
+    "edges": 7,
+    "states_from_json": 0,
+    "nodes_missing_states": 8,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/aircraft_vulnerability.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/aircraft_vulnerability.id_map.json"
+  },
+  {
+    "dataset": "asiam",
+    "nodes": 7,
+    "edges": 8,
+    "states_from_json": 0,
+    "nodes_missing_states": 7,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/asiam.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/asiam.id_map.json"
+  },
+  {
+    "dataset": "river_status",
+    "nodes": 15,
+    "edges": 25,
+    "states_from_json": 15,
+    "nodes_missing_states": 0,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/river_status.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/river_status.id_map.json"
+  },
+  {
+    "dataset": "covid",
+    "nodes": 20,
+    "edges": 26,
+    "states_from_json": 20,
+    "nodes_missing_states": 0,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/covid.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/covid.id_map.json"
+  },
+  {
+    "dataset": "coal_gasifier_risk",
+    "nodes": 39,
+    "edges": 39,
+    "states_from_json": 39,
+    "nodes_missing_states": 0,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/coal_gasifier_risk.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/coal_gasifier_risk.id_map.json"
+  },
+  {
+    "dataset": "hepar2",
+    "nodes": 70,
+    "edges": 123,
+    "states_from_json": 70,
+    "nodes_missing_states": 0,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/hepar2.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/hepar2.id_map.json"
+  },
+  {
+    "dataset": "win95pts",
+    "nodes": 76,
+    "edges": 112,
+    "states_from_json": 76,
+    "nodes_missing_states": 0,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/win95pts.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/win95pts.id_map.json"
+  },
+  {
+    "dataset": "munin1",
+    "nodes": 186,
+    "edges": 273,
+    "states_from_json": 186,
+    "nodes_missing_states": 0,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/munin1.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/munin1.id_map.json"
+  },
+  {
+    "dataset": "neuro",
+    "nodes": 222,
+    "edges": 770,
+    "states_from_json": 0,
+    "nodes_missing_states": 222,
+    "bif": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/neuro.bif",
+    "id_map": "/home/akumar3/ResearchProjects/CausalDiscovery/dataset/bif/neuro.id_map.json"
+  }
+]
