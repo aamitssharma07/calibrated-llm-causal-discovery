@@ -45,7 +45,7 @@ CROSS_PROMPT_FIELDS = [
 CROSS_MODEL_FIELDS = [
     "run_id", "dataset", "prompt", "var_a", "var_b", "ground_truth",
     "majority_answer", "prediction_binary", "confidence_score",
-    "valid_votes", "model_votes_used", "is_correct",
+    "valid_votes", "model_votes_used", "models_used", "is_correct",
 ]
 
 
@@ -327,31 +327,38 @@ def cross_prompt_items(rows: list[dict]) -> list[dict]:
     return items
 
 
-def cross_model_items(rows: list[dict]) -> list[dict]:
+def cross_model_items(rows: list[dict], run_id: str = "ALL_SELECTED_RUNS") -> list[dict]:
     groups = defaultdict(list)
     for row in rows:
-        key = (row["run_id"], row["dataset"], row["prompt"], row["var_a"], row["var_b"])
+        key = (row["dataset"], row["prompt"], row["var_a"], row["var_b"])
         groups[key].append(row)
 
     items = []
     for key, grouped in groups.items():
-        predictions = [row["prediction_binary"] for row in grouped if row["prediction_binary"] is not None]
+        predictions_by_model = {}
+        for row in grouped:
+            if row["prediction_binary"] is None:
+                continue
+            predictions_by_model.setdefault(row["model"], row["prediction_binary"])
+        models_used = sorted(predictions_by_model)
+        predictions = [predictions_by_model[model] for model in models_used]
         pred, confidence = majority_vote(predictions)
         if pred is None or confidence is None:
             continue
         sample = grouped[0]
         item = {
-            "run_id": key[0],
-            "dataset": key[1],
-            "prompt": key[2],
-            "var_a": key[3],
-            "var_b": key[4],
+            "run_id": run_id,
+            "dataset": key[0],
+            "prompt": key[1],
+            "var_a": key[2],
+            "var_b": key[3],
             "ground_truth": sample["ground_truth"],
             "majority_answer": answer_text(pred),
             "prediction_binary": pred,
             "confidence_score": confidence,
             "valid_votes": len(predictions),
             "model_votes_used": len(predictions),
+            "models_used": ";".join(models_used),
             "is_correct": pred == sample["ground_truth"] if sample["ground_truth"] in (0, 1) else None,
         }
         items.append(item)
@@ -438,20 +445,21 @@ def main():
     if not run_ids:
         raise SystemExit("No run IDs selected for calibration.")
 
+    all_rows = []
+
     for run_id in run_ids:
         raw_rows = load_run_rows(results_dir, run_id)
         rows = prepare_rows(raw_rows)
+        all_rows.extend(rows)
 
         verbal = verbalized_items(rows)
         logit = logit_items(rows)
         cross_prompt = cross_prompt_items(rows)
-        cross_model = cross_model_items(rows)
 
         summary_rows = []
         summary_rows.extend(summarize_verbalized(verbal, run_id))
         summary_rows.extend(summarize_logit(logit, run_id))
         summary_rows.extend(summarize_cross_prompt(cross_prompt, run_id))
-        summary_rows.extend(summarize_cross_model(cross_model, run_id))
         for row in summary_rows:
             for field in SUMMARY_FIELDS:
                 if isinstance(row.get(field), float):
@@ -462,14 +470,29 @@ def main():
         write_csv(run_dir / "verbalized_confidence.csv", verbal, VERBAL_FIELDS)
         write_csv(run_dir / "logit_based_confidence.csv", logit, LOGIT_FIELDS)
         write_csv(run_dir / "cross_prompt_agreement.csv", cross_prompt, CROSS_PROMPT_FIELDS)
-        write_csv(run_dir / "cross_model_agreement.csv", cross_model, CROSS_MODEL_FIELDS)
 
         print(f"Run {run_id} calibrated:")
         print(f"  verbalized rows   : {len(verbal)}")
         print(f"  logit rows        : {len(logit)}")
         print(f"  cross-prompt rows : {len(cross_prompt)}")
-        print(f"  cross-model rows  : {len(cross_model)}")
         print(f"  output            : {run_dir}")
+
+    combined_run_id = "ALL_SELECTED_RUNS"
+    cross_model = cross_model_items(all_rows, run_id=combined_run_id)
+    cross_model_summary = summarize_cross_model(cross_model, combined_run_id)
+    for row in cross_model_summary:
+        for field in SUMMARY_FIELDS:
+            if isinstance(row.get(field), float):
+                row[field] = round_or_nan(row[field])
+
+    combined_dir = output_dir / "all_runs"
+    write_csv(combined_dir / "cross_model_agreement.csv", cross_model, CROSS_MODEL_FIELDS)
+    write_csv(combined_dir / "cross_model_summary.csv", cross_model_summary, SUMMARY_FIELDS)
+
+    print("All selected runs calibrated for cross-model agreement:")
+    print(f"  selected runs     : {len(run_ids)}")
+    print(f"  cross-model rows  : {len(cross_model)}")
+    print(f"  output            : {combined_dir}")
 
 
 if __name__ == "__main__":

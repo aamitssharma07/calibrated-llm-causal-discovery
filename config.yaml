@@ -45,20 +45,20 @@ prompts:
 # Options match the "name" field in models.py
 # ---------------------------------------------------------------------------
 models:
-  # # Small models (≤ 14B)
-  - Qwen3-4B-Instruct
-  - Qwen3-8B-Instruct
-  - Gemma-4-E4B-IT
-  - Llama-3.1-8B-Instruct
-  - Ministral-8B-Instruct-2410
-  - Phi-4-Mini-Instruct
-  - Phi-4
+  # # # Small models (≤ 14B)
+  # - Qwen3-4B-Instruct
+  # - Qwen3-8B-Instruct
+  # - Gemma-4-E4B-IT
+  # - Llama-3.1-8B-Instruct
+  # - Ministral-8B-Instruct-2410
+  # - Phi-4-Mini-Instruct
+  # - Phi-4
 
   # # Large models (≥ 27B) 
   - Qwen3-32B-Instruct
   - Qwen2.5-72B-Instruct
   - Gemma-4-31B-IT
-  - Mixtral-8x7B-Instruct
+  - Llama-3.1-70B-Instruct
   - Llama-3.3-70B-Instruct
 
 # ---------------------------------------------------------------------------
@@ -112,9 +112,11 @@ output_dir: results/
 # ---------------------------------------------------------------------------
 evaluation:
   run_ids:
-    - "20260427_041729"
-    - "20260428_114907"
-    - "20260429_192717"
+    - "20260429_223330_pid763920"
+    - "20260429_223419_pid764171"
+    - "20260503_131451_pid1163853"
+    - "20260505_125206_pid1171078"
+    - "20260510_214200_pid1579063"
   output_dir: results/evaluated_results/
 
 # ---------------------------------------------------------------------------
@@ -125,7 +127,58 @@ evaluation:
 # ---------------------------------------------------------------------------
 calibration:
   run_ids:
-    - "20260427_041729"
-    - "20260428_114907"
-    - "20260429_192717"
+    - "20260429_223330_pid763920"
+    - "20260429_223419_pid764171"
+    - "20260503_131451_pid1163853"
+    - "20260505_125206_pid1171078"
+    - "20260510_214200_pid1579063"
   output_dir: results/calibrated_results/
+
+# ---------------------------------------------------------------------------
+# Contamination / memorization experiment
+# CausalGraphBench-style node recall, semantic node matching, and optional
+# structure recall on model-dataset pairs flagged as high risk.
+# ---------------------------------------------------------------------------
+contamination:
+  output_dir: results_contamination
+  model_set: config
+  judge_mode: llm
+  judge_model: Mixtral-8x7B-Instruct
+  node_max_new_tokens: 2048
+  judge_max_new_tokens: 512
+  judge_chunk_size: 40
+  structure_max_new_tokens: 4096
+  match_threshold: 0.55
+  count_deviation_threshold: 0.15
+  recall_threshold: 0.85
+  skip_structure: false
+
+  datasets:
+    - dataset/small/asiam.json
+    - dataset/small/river_status.json
+    - dataset/medium/covid.json
+    - dataset/medium/coal_gasifier_risk.json
+    - dataset/large/hepar2.json
+    - dataset/very_large/munin1.json
+
+  models:
+    - Qwen3-4B-Instruct
+    - Qwen3-8B-Instruct
+    - Gemma-4-E4B-IT
+    - Llama-3.1-8B-Instruct
+    - Ministral-8B-Instruct-2410
+    - Phi-4-Mini-Instruct
+    - Phi-4
+    - Qwen3-32B-Instruct
+    - Qwen2.5-72B-Instruct
+    - Gemma-4-31B-IT
+    - Llama-3.1-70B-Instruct
+    - Llama-3.3-70B-Instruct
+
+  inference:
+    batch_size: 1
+    temperature: 1
+    repetition_penalty: 1.1
+    device: auto
+    dtype: bfloat16
+    local_files_only: true

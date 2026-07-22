@@ -77,6 +77,13 @@ LARGE_MODELS = [
 
     # --- Meta / Llama family ---
     {
+        "name": "Llama-3.1-70B-Instruct",
+        "hf_id": "meta-llama/Llama-3.1-70B-Instruct",
+        "family": "Llama",
+        "size_b": 70,
+        "architecture": "dense",
+    },
+    {
         "name": "Llama-3.3-70B-Instruct",
         "hf_id": "meta-llama/Llama-3.3-70B-Instruct",
         "family": "Llama",
@@ -86,10 +93,26 @@ LARGE_MODELS = [
 ]
 
 # ---------------------------------------------------------------------------
+# External judge models
+# Not part of the reported evaluated model set; used only for auxiliary
+# semantic matching in contamination checks when selected in config.yaml.
+# ---------------------------------------------------------------------------
+
+JUDGE_MODELS = [
+    {
+        "name": "DeepSeek-R1-Distill-Llama-8B",
+        "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "family": "DeepSeek",
+        "size_b": 8,
+        "architecture": "dense",
+    },
+]
+
+# ---------------------------------------------------------------------------
 # Combined registry (used by experiment runner)
 # ---------------------------------------------------------------------------
 
-ALL_MODELS = SMALL_MODELS + LARGE_MODELS
+ALL_MODELS = SMALL_MODELS + LARGE_MODELS + JUDGE_MODELS
 
 # Quick lookup by short name
 MODEL_REGISTRY = {m["name"]: m for m in ALL_MODELS}

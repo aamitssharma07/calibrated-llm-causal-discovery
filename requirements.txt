@@ -10,3 +10,5 @@ tqdm>=4.66.0                # progress bars for long experiment runs
 
 # Data
 pandas>=2.0.0               # optional but useful for analysing result CSVs
+pillow>=10.0.0              # required by paper figure generation scripts
+matplotlib>=3.8.0           # publication-quality plots and vector figure export

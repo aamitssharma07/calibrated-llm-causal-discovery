@@ -74,10 +74,16 @@ def load_model(model_info: dict, inference_cfg: dict) -> tuple:
     hf_id      = model_info["hf_id"]
     device_map = get_device_map(inference_cfg.get("device", "auto"))
     dtype      = DTYPE_MAP.get(inference_cfg.get("dtype", "bfloat16"), torch.bfloat16)
+    local_files_only = bool(inference_cfg.get("local_files_only", False))
 
     print(f"    Loading {model_info['name']} | device_map={device_map} | dtype={inference_cfg.get('dtype', 'bfloat16')}")
 
-    tokenizer = AutoTokenizer.from_pretrained(hf_id, padding_side="left", token=HF_TOKEN)
+    tokenizer = AutoTokenizer.from_pretrained(
+        hf_id,
+        padding_side="left",
+        token=HF_TOKEN,
+        local_files_only=local_files_only,
+    )
 
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
@@ -87,6 +93,7 @@ def load_model(model_info: dict, inference_cfg: dict) -> tuple:
         torch_dtype=dtype,
         device_map=device_map,
         token=HF_TOKEN,
+        local_files_only=local_files_only,
     )
     model.eval()
 

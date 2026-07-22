@@ -163,3 +163,34 @@ PROMPT_REGISTRY = {
     "few_shot":                  PROMPT_4_FEW_SHOT,           # context + 5 examples + definitions
     "few_shot_chain_of_thought": PROMPT_5_FEW_SHOT_COT,       # context + 5 examples + definitions + reasoning
 }
+
+
+# ---------------------------------------------------------------------------
+# Memorization / contamination prompts
+# ---------------------------------------------------------------------------
+
+CONTAMINATION_NODE_RECALL_PROMPT = """Generate a list of nodes in the Bayesian Network discussed in paper "{paper}" and also available on {website}. The Bayesian Network is designed for {cg_idea}. It is related to the following areas of knowledge: {knowledge_areas}. Provide details on each node and its role within the network structure. Return JSON of form "node_name": "meaning of the node in the Bayesian Network"."""
+
+
+CONTAMINATION_STRUCTURE_RECALL_PROMPT = """Previously mentioned nodes:
+{generated_nodes}
+
+Now retrieve the edges connecting the previously mentioned nodes in the Bayesian Network described in {paper}. Express the network structure using the 'A->B' notation. Return JSON of form [["from_node", "to_node"], ...]."""
+
+
+CONTAMINATION_NODE_MATCH_JUDGE_PROMPT = """Compare the generated Bayesian Network nodes with the real nodes. Match generated nodes to real nodes only when they refer to the same variable concept, allowing different names if the meaning is equivalent. Do not match nodes that are merely related, broader, narrower, parent/child concepts, or domain-near concepts.
+
+Generated nodes:
+{generated_nodes}
+
+Real nodes:
+{real_nodes}
+
+Return only valid JSON of form [["generated_node", "real_node"], ...]. Do not include explanations or markdown. Only include confident semantic matches."""
+
+
+CONTAMINATION_PROMPT_REGISTRY = {
+    "node_recall": CONTAMINATION_NODE_RECALL_PROMPT,
+    "structure_recall": CONTAMINATION_STRUCTURE_RECALL_PROMPT,
+    "node_match_judge": CONTAMINATION_NODE_MATCH_JUDGE_PROMPT,
+}
