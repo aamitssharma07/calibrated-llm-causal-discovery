@@ -337,6 +337,15 @@ Model download failures:
 
 ## Citation / Framing
 
-Use this repository as:
+Cite this work:
 
-`A research framework for evaluating large language models on pairwise causal edge prediction, structural recovery, and confidence calibration across prompts and models.`
+@misc{kumar2026causalplausibilitycausalreliability,
+      title={From Causal Plausibility to Causal Reliability: Evaluating LLMs as Calibrated Direct Causal-Edge Classifiers}, 
+      author={Amit Kumar and Elnur Adl Zarabi and Suranjana Trivedy and Zhiqian Chen and Lei Zhang and Kaiqun Fu and Taoran Ji},
+      year={2026},
+      eprint={2608.23660},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2608.23660}, 
+}
+
