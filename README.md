@@ -3,6 +3,8 @@
 Research pipeline for evaluating LLMs on pairwise causal edge detection and
 confidence calibration.
 
+<img width="3168" height="1344" alt="calibration_pipeline_2" src="https://github.com/user-attachments/assets/958e22dd-20ee-4f61-903d-6febd220a51b" />
+
 For each selected causal graph dataset, the pipeline generates ordered variable
 pairs `(A, B)`, asks whether `A` directly causes `B`, parses the model answer and
 confidence, records Yes/No token probabilities, then computes evaluation and
